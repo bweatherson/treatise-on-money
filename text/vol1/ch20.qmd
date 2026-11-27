@@ -1,0 +1,216 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# An Exercise in the Pure Theory of the Credit Cycle {#ch-20}
+
+[305]{#v1p305 .pagenum}
+
+[I propose]{.smallcaps} in this chapter to take a particular type of Credit Cycle and to work it out in full detail. Owing to the simplifying assumptions which have to be introduced in order to rule out the various complexities which are usually present in actual life, the example taken is somewhat artificial. Since, moreover, it does not add to the previous argument but only illustrates it, some readers may prefer to leave this chapter out. The method and the ideas of the preceding chapters will, however, be better illustrated in this way than if I were to cover more ground less intensively.
+
+The type taken is one at the inception of which some of the factors of production are unemployed. It is then assumed that the banks adopt a lending policy which allows the production of consumption-goods to increase, accompanied by a building up of an additional stock of working capital inadequately compensated by additional saving, sufficient to permit all the unemployed factors of production to return gradually to work. The chapter is, therefore, an essay in the internal mechanics of the price-wage-employment structure during the course of a Cycle which represents a recovery in the volume of employment from a preceding slump which has reached an equilibrium between prices and costs of production, but is still characterised by unemployment.
+
+[306]{#v1p306 .pagenum}
+
+## (i.) The Standard Case {.unnumbered}
+
+Let us begin by simplifying the problem so as to set out the essential mechanism (which, as we shall find, is substantially similar in the more generalised cases) in a manner which is free from non-essential complications. Our initial assumptions, which will be removed later on, are as follows:
+
+*Assumption Alpha.* It is assumed that current savings, exclusive of additions to the Income Deposits, are equal to the amount of net new investment other than the addition to working capital required to provide for the additional volume of employment; so that the additional working capital corresponds exactly to the amount of entrepreneurs' profits *plus* any additions to Income Deposits.[^v1p306n1]
+
+*Assumption Beta.* It is assumed that the banks create just enough additional money for the Industrial Circulation, after allowing for any fluctuations in the amount of the Financial Circulation, to allow the absorption of the unemployed factors of production into employment at a steady rate, so that the last unemployed factors will just have been brought into employment when one production-period has passed by. This amounts to the bank's supplying the entrepreneurs with whatever they require, over and above their profits, to pay wages on the gradually increasing scale which is assumed and to increase their Business-deposits A.
+
+*Assumption Gamma.* It is assumed that the whole of the increased employment is directed to the production of consumption-goods, and that the stocks, if any, of liquid capital are constant.
+
+[307]{#v1p307 .pagenum}*Assumption Delta.* It is assumed that there is no Income Inflation, so that the rates of efficiency-wages of the factors of production are unchanged throughout: *i.e.* that the money-costs of production are constant.
+
+*Assumption Epsilon.* It is assumed that the duration of the productive process is the same for all commodities, and that the process is a steady process.
+
+*Assumption Zeta.* It is assumed that wages are paid at the end of regular intervals, which we will call "weeks", in respect of work done during each week; that the wages thus paid are only available for expenditure by the recipients in the following week; and that expenditure during any week is at a steady rate; that is to say, the expenditure in any week is governed by the income of the previous week, the income earned in respect of work done during the current week not being received in time to affect expenditure during that week. It is assumed further that consumers carry forward in their income-deposits over the week-end an amount equal to their incomes just received in respect of the current week *plus* a constant proportion of their incomes in the previous week.
+
+When money-incomes are unchanged or are changing at a constant rate, the above means that the income-deposits carried forward at the end of each week are a constant proportion of the week's income and that the velocity of circulation of the income deposits is constant. But when money-incomes are changing, the position is not so simple. For if $k_1$ stands, as before, for the inverse of the velocity of circulation of the income-deposits, $w_1$ and $w_2$ for the income of two successive weeks, and $m \cdot w_1 + w_2$ for the carry-forward at the end of the second week (in accordance with the above assumption), then the expenditure in the third [308]{#v1p308 .pagenum}week is $w_2 + m(w_1 - w_2)$ and the average level of income-deposits is $m \cdot w_1 + w_2 - \frac{1}{2}\{w_2 + m(w_1 - w_2)\}$, which is the balance at the middle of the week, *i.e.* $\frac{1}{2}\{w_2 + m(w_1 + w_2)\}$, so that $k_1 = \frac{1}{2} \frac{w_2 + m(w_1 + w_2)}{w_2 + m(w_1 - w_2)}$, which is only constant if wages are stable or are increasing at a steady (geometrical) rate.
+
+*Assumption Eta.* It is assumed that, whatever mistakes may have been made in the past, all those concerned accurately forecast the subsequent course of the Credit Cycle.
+
+Let the length of the production period (assumed uniform in length and steady in intensity in accordance with assumption Epsilon) be equal to $2r - 1$ of these units of time or "weeks".
+
+| Then if $a =$ the flow of earnings in terms of money per unit of time, and
+|         $t =$ the proportion of earnings spent on consumption, and also—in virtue of Assumption Alpha—the proportion of output emerging in a form available for consumption,
+
+we have initially,
+
+|         $a \cdot r =$ cost of production of working capital;[^v1p308n1]
+|                 and
+|         $t \cdot a =$ the flow of consumption.
+
+Let $p$ be the price-level of goods available for consumption.
+
+Now let us suppose that the proportion of the factors of production out of work to those in work is $x$, and that a movement starts to increase employment up to capacity and therefore working capital in the proportion $x$. We will assume, in accordance with [309]{#v1p309 .pagenum}assumption Beta, that this is done not in one jump but by steady equal increments, so that the rate of in-put $\frac{a}{2r - 1}$ into the machine of process per week is increased in the proportion $x$ and is then maintained at the level $\frac{a}{2r - 1}(1 + x)$. Thus after $2r - 1$ weeks the earnings will be increased to $a(1 + x)$ and will be maintained thereafter at this steady level.
+
+This means that in the first week earnings will be increased to $a\left(1 + \frac{x}{2r - 1}\right)$, in the second to $a\left(1 + \frac{2x}{2r - 1}\right)$, in the third to $a\left(1 + \frac{3x}{2r - 1}\right)$; until in the $2r - 1$th week they have reached $a(1 + x)$ and employment is at full capacity.
+
+The increased earnings will not affect the price-level in the first time-interval, because we have assumed wages to be paid at the end of the week, so that the additional earnings do not come on to the market as buying power until the second week. During the second week, however, the buying power, which will come on to the market against the same amount of available real output as before, will be increased to $a\left(t + \frac{x(1 - m)}{2r - 1}\right)$, since $\frac{ax}{2r - 1}$ is the increase of income and $\frac{axm}{2r - 1}$ is the proportion of this added to the carry-forward and not spent, so as to satisfy Assumption Zeta.[^v1p309n1] The result is that the price-level will rise to $p\left(1 + \frac{x(1 - m)}{t(2r - 1)}\right)$.
+
+[310]{#v1p310 .pagenum}Thus the consumers lose a proportion $\frac{x(1 - m)}{t(2r - 1)}$ of the purchasing power of their money incomes, and those entrepreneurs whose goods have emerged in available form during the time-interval in question, and so fetch price $p\left(1 + \frac{x(1 - m)}{t(2r - 1)}\right)$ instead of $p$, have gained a profit of the same amount.
+
+The volume of earnings in the second week is $a\left(1 + \frac{2x}{(2r - 1)}\right)$, and the new price-level in the third week will be, by the same reasoning as before, $p\left(1 + \frac{x(2 - m)}{t(2r - 1)}\right)$. This process then continues until $2r - 1$ weeks have passed, at the end of which time the volume of earnings will be $a(1 + x)$, and the price-level during the $(2r - 1)$th interval will be $p\left(1 + \frac{x(2r - 2 - m)}{t(2r - 1)}\right)$, which—if $2r - 1$ represents a substantial number of weeks—is practically equal to $p\left(1 + \frac{x}{t}\right)$. That is to say, if $r$ is large,[^v1p310n1] both absolutely and relatively to $m$, the rise of prices is retarded very little by the consumers maintaining the ratio of their income-deposits to their money incomes. Such retardation of the rise of prices as occurs is due partly to the earners being paid one week late, and partly to their increasing the unspent income carried forward from one week to another so as to keep their income-deposits in the appropriate relation to their money-incomes.
+
+The increase in the volume of income-deposits will have amounted by this time (*i.e.* carried over at the end of the $(2r - 1)$th week) to $a \cdot x \left(1 + \frac{2r - 2}{2r - 1} \cdot m\right)$. Meanwhile the whole body of consumers, including [311]{#v1p311 .pagenum}those responsible for the new volume of production, will have consumed exactly the same amount as before, namely, at the rate of $a \cdot t$ per week. For although rates of real wages will have been falling steadily throughout, so that the old producers, excluding those responsible for the new volume of production, will have had their consumption curtailed, the new producers will have increased their consumption by the same amount.[^v1p311n1] Thus these new producers will have increased their aggregate earnings by $a \cdot x \cdot r$, and their income-deposits by $a \cdot x \left(1 + \frac{2r - 2}{2r - 1}m\right)$; and the aggregate profit accruing to the entrepreneurs will have amounted to $a \cdot x \left\{r - \left(1 + \frac{2r - 2}{2r - 1}\right)m\right\}$, since this represents the excess of the value of investment over the volume of saving. As we shall see below (p. 312 footnote), entrepreneurs will sacrifice a small part of their surplus in the $2r$th week; so that the total surplus accruing to them in the end will be $a \cdot x\{r - (1 + m)\}$.
+
+Working capital, output and employment have now all been raised to their maxima with such rise of prices as is compatible with our assumptions, in particular the assumption that the rates of money-wages are maintained at their previous levels.
+
+This is the height of the boom and prices are at their maximum. If the percentage of unemployment amongst the factors of production requiring to be absorbed was originally 10 per cent and $t$ is 90 per cent, prices will have risen by about 11 per cent. The second act of the drama now begins—namely, the slump.
+
+In the $2r$th time-interval from the beginning of the revival in employment, available output begins to emerge at the rate $a(t + x)$ instead of at the rate $a \cdot t$, [312]{#v1p312 .pagenum}and continues steadily thereafter at this increased rate. The price-level is, therefore, diminished in the proportion $\frac{x}{t}$ by which the available goods on the market are now increased. That is to say, since in the $2r$th interval the expenditure is $a(t + x)$ and the available goods coming on to the market $\frac{a}{p}(t + x)$, the price-level abruptly falls to its initial value $p$.[^v1p312n1]
+
+It will be noticed that the increase in the flow of available output just balances the fall in prices, so that income-deposits, at their increased figure of $k_1 \cdot a(1 + x)$, are still in equilibrium with the new situation.
+
+Under our present assumptions the slump is purely a price slump and carries with it no reaction in the volume of employment. The new position is one of equilibrium at the same price-level and the same wages-level as before the expansion of production, but with working capital, production and employment all increased in the proportion $x$.
+
+## (ii.) Eight Epilogues {.unnumbered}
+
+Before we abate the rigour of our assumptions, there are several points, most of them already made in previous chapters, which are worth repeating with special reference to the present case:
+
+\(1) The same result could have been brought about by keeping prices stable and progressively reducing money-wages in the same proportion as, in the above, prices have been supposed to rise; except that in this [313]{#v1p313 .pagenum}case the increment of wealth would accrue more to the new entrepreneurs entering into production and less to those with goods already in process when the increased production begins—with the result that this alternative cannot occur in competitive conditions.
+
+\(2) The same result could also have been brought about without any transference of wealth from consumers to entrepreneurs if the factors of production would accept a proportion of their money-wages in a deferred form, only to be exchanged for available output as and when new saving is available from other sources. For example, if the wage-interval is equal to the production-interval so that $r = 1$, or if the carry-forward is increased at every wage-interval by the appropriate amount, or if savings are sufficiently increased in some other way, there will be no rise in the price-level.
+
+\(3) The pre-cycle bank depositors will, if they sit tight throughout the credit cycle, suffer neither gain nor loss; their bank-deposits are worth the same amount at the end as at the beginning. The increment in working capital, most of which on the assumptions so far made belongs to the entrepreneurs, has accrued entirely at the expense of current incomes, which have diminished in purchasing power, and not at all at the expense of depositors.
+
+\(4) Whilst it is the producers who have to accept a smaller real income per unit of productive effort in the interests of raising the fund of working capital so as to enable the whole population to be fully employed, almost the whole of the resulting increment of wealth accrues, as a pure windfall, to the entrepreneurs.
+
+If, however, we were to suppose that the Society under observation is a completely socialised State in which the State fixes wages, determines the volume of saving and is the sole entrepreneur, then no question of inequity would arise as a concomitant of the process of increasing the fund of working capital. For in such [314]{#v1p314 .pagenum}a case the temporary reduction of the level of real wages, which is an inevitable accompaniment of the full employment of the factors of production (as it would be of saving for any other purpose), means an increment of wealth which accrues to the community as a whole.
+
+\(5) Furthermore the increment of wealth accruing to entrepreneurs as a class will accrue mainly to those entrepreneurs who already have goods in process at the moment when employment begins to increase, and not at all to those who set on foot the increased volume of production, since these will obtain only normal prices for their output when it becomes available; in other words the forward price for a date ahead corresponding to the length of process will remain normal throughout, showing a backwardation as compared with the spot price, *i.e.* the latter will have risen to a premium over the forward price.
+
+\(6) The price $p'$ of working capital, which is much the same as the index number of raw materials at wholesale, will, on the assumption of perfect forecasting, rise at once to a greater extent than $p$, which is the price-level of available output, *i.e.* of liquid consumption goods. For whilst the value of working capital, in the shape of goods which have been started into the productive process after the beginning of the credit cycle, will not rise, inasmuch as, when they are finished, they will only sell for the old price; nevertheless the value of working capital, in the shape of goods which, although still non-available, were already partly finished when the cycle began, will reflect the anticipated higher price for available output at the date when their process will be completed—that is to say $p'$, the price-level of raw materials and half-finished goods, will on the average, assuming correct forecasting, rise much more sharply than $p$, namely to a level intermediate between $p$ and $p\left(1 + \frac{x}{t}\right)$.
+
+[315]{#v1p315 .pagenum}\(7) The argument assumes that factors of production receive larger money incomes, and consume correspondingly more, when they are employed than when they are unemployed, so that an increase in the volume of employment by involving larger incomes for the units previously unemployed means, during a period of time equal to the length of process, smaller real incomes for the units already employed. In so far as this is not the case (*e.g.* as the result of unemployed benefit) the increment of working capital required may be partly made good from the source out of which the incomes of the unemployed were previously paid.[^v1p315n1] This does not affect the character of the argument, but means that the amount of the necessary price rise is correspondingly diminished. If, for example, unemployed pay is half of employed pay, the above equations will still hold good with $\frac{x}{2}$ substituted throughout for $x$. And if the Society under consideration is one in which the factors of production receive exactly the same rate of wages whether they are employed or unemployed ("Work or Maintenance"), then, obviously, there will be no rise of price at all. On the other hand, prices will in these cases slump below the initial level at the end of the production-period, unless the funds, formerly used to pay the dole and subsequently used to replenish working capital, are then employed to augment consumption or investment in some other direction.
+
+\(8) There is one paradoxical fact of outstanding importance—already mentioned, but worth repeating. The addition to the accumulated wealth of the community over any given period of time depends on the decisions which are taken, mainly by entrepreneurs [316]{#v1p316 .pagenum}and financiers, during that period as to the amount of output in the shape of fixed or working capital, and not on the decisions of the body of individual citizens as to what part of their money-incomes they will save. When the cost of production of the new investment differs from the amount which individuals have saved out of their money incomes, then certain price changes *must* result. When it is a case of inflation, as in the example just considered, the wealth of the community increases, though no one is deliberately saving more—the increased wealth coming out of the diminished consumption of individuals due to the rise of prices. When, on the other hand, a deflation is in process, individuals may appear to "save", and indeed are able to do so to their own complete satisfaction inasmuch as they are in fact individually richer by the amount of their savings, yet in spite of this there will be no net addition whatever to the national wealth—the increased wealth of the "savers" being balanced by an equal loss of wealth by a section of entrepreneurs, and the consumption forgone by the "savers" being balanced by an equal increment of consumption by consumers generally.
+
+Thus whether the earning and consuming public intend as individuals to be prudent or imprudent will not in fact make the slightest difference one way or the other to the amount of their aggregate consumption; for so far as current consumption is concerned, the intentions of individuals to reduce or to maintain consumption will always be defeated, in respect of any effect on the aggregate of current consumption as a whole, by an appropriate movement of prices upwards or downwards. Thus the net effect of the prudence or imprudence of individual members of the public will be seen, not in the aggregate consumption of the public, but in the price-level and in who owns the increased non-available wealth of the community. In short, "prudence" by the public [317]{#v1p317 .pagenum}will in such circumstances be, for them, cheap and useful; for it will, without diminishing their aggregate consumption, entitle them to wealth which would otherwise accrue to the entrepreneurs.
+
+## (iii.) The Generalised Case {.unnumbered}
+
+We must now endeavour to remove some of the limitations by assuming which we have been simplifying our argument.
+
+\(1) *Assumption Alpha.*
+
+If current savings are greater than is here assumed, the rise of prices is correspondingly less—since the increment of buying for consumption will be less than the amount of $\frac{ax}{2r - 1}$ per week which is assumed above; and correspondingly, if current savings are less. But this does not alter the character of the argument; it merely means that we must substitute for $\frac{ax}{2r - 1}$ in our calculations a term which is either less or greater than this.
+
+Similarly, if net new investment, apart from the addition to working capital, is diminished or increased without any corresponding change in savings, the effects on prices, etc., as given above, will be either mitigated or aggravated, without being changed in character. In so far, for example, as the growth of working capital can be offset by a diminution of the Foreign Balance, the mitigating effects come under this head.
+
+In short, the phenomena of the Credit Cycle are more or less violent than in the Standard Case, according as the actual disequilibrium between Savings and Investment exceeds or falls short of Assumption Alpha.
+
+The main difference, however, in the development [318]{#v1p318 .pagenum}of the Cycle, which results from the non-fulfilment of Assumption Alpha, is that the Cycle does not last for just one, and only one, production period. It becomes much more complicated, and one can only describe its exact course if one first makes an assumption as to its exact character.
+
+To take a particular case of the non-fulfilment of Assumption Alpha let us assume that the entrepreneurs increase their expenditure on personal consumption by the whole amount of their windfall profits in the previous "week", in which case their "savings" as defined above are negative. As before, the new purchasing power will effectively reach the consumers one week late, so that the situations in the first and second weeks are as before; but in each later successive week there will come on the market as purchasing power for finished goods not only the increased expenditure of the newly employed but also the equivalent of the windfall of the entrepreneurs in the previous week.[^v1p318n1] Thus in the third week prices will rise to $p\left(1 + \frac{x(2 - m)}{t(2r - 1)} + \frac{x(1 - m)}{t(2r - 1)}\right)$, *i.e.* to $p\left(1 + \frac{x(3 - 2m)}{t(2r - 1)}\right)$, in the fourth week to $p\left(1 + \frac{x(3 - m)}{t(2r - 1)} + \frac{x(3 - 2m)}{t(2r - 1)}\right)$, *i.e.* to $p\left(1 + \frac{x(6 - 3m)}{t(2r - 1)}\right)$, and so on, until (as is apparent by easy algebra[^v1p318n2]) in the $q$th week prices are
+
+$$
+p\left(1 + \frac{(q - 1)(q - 2m)}{2} \frac{x}{t(2r - 1)}\right)
+$$
+
+[319]{#v1p319 .pagenum}instead of $p\left(1 + \frac{(q - 1 - m)x}{t(2r - 1)}\right)$ as in the Standard Case; and finally in the $(2r - 1)$th week
+
+$$
+p\left\{1 + (r - 1)(2r - 1 - 2m)\frac{x}{t(2r - 1)}\right\}.
+$$
+
+If, intermediately, we assume that the old entrepreneurs in receipt of windfalls retain part of their windfalls but not all, then the rise of prices lies between the results of the two formulae compared above. Thus the increase of bank-credit and consequently of retail prices in the successive time-intervals must be greater than in the Standard Case—how much greater depending on how much of the windfalls is consumed by those receiving them; but the argument is not otherwise affected. The enforced diminution in the consumption of existing consumers must now be sufficient to equal the new consumption of the profiteers as well as the consumption of the new producers, and the fall in the real value of money-incomes must be proportionately greater. For this reason the absorption into production of 10 per cent unemployment is capable of requiring a much greater increase in the price-level than the 11 per cent which was the maximum required in the Standard Case. For example, if $x$ is 10 per cent, $t$ is 90 per cent, $m$ is 1 and $2r$ is 50, prices rise in the Standard Case from 100 to 110.6, and in the case where entrepreneurs consume their windfall, from 100 to 350. The result is the same if consumers try to do what it is impossible for them to accomplish as a body, namely, to maintain their former rate of consumption per unit of output by drawing on their savings.
+
+On the other hand, there is a way—apart from the increase of the Income Deposits—in which the phenomena of the Credit Cycle may stimulate increased saving which would not have occurred spontaneously. Since the value of money is falling during the upward [320]{#v1p320 .pagenum}phase of the cycle but will afterwards rise again to its previous level, any individual by postponing the date of his consumption and transferring the equivalent to his savings-deposits can gain not only the normal rate of money interest but, in addition, the equivalent of the prospective increase in the value of money calculated as a rate per cent per annum. Thus there may be a substantial motive in operation influencing individuals to modify the time-distribution of their consumption. In the earlier stages of the price rise this stimulus will be small, both because prices will not have risen much and because the date of the prospective fall of prices will still be remote. But in the later stages, when the prospective fall is both large in amount and near in time, it will become substantial. Thus, given correct forecasting, this factor may do something to smooth away the hump at the top of the price curve.
+
+\(2) *Assumption Beta.*
+
+In the same sort of way, various irregularities are introduced, which it would not be difficult to describe in any particular case, but which do not lend themselves to a generalised description, if the banking system facilitate the increase of employment and aggregate earnings, at a faster or a slower rate than that which has been assumed.
+
+\(3) *Assumption Gamma.*
+
+We assumed that all available income is purchased and consumed as it is produced, the volume of liquid consumption capital (if any) remaining constant; that is to say, that there can be no hoarding of ready retail goods and that there are no initial stocks of them. This assumption would be unreservedly valid if, and in so far as, available output is perishable and therefore incapable of being hoarded. But in so far as available output is not perishable, obviously the prospect[321]{#v1p321 .pagenum} of a rising price-level will tend to evoke hoarding—unless the rate of cost of hoarding is greater than the rate at which the price-level is expected to rise—and the prospect of the restoration of the price-level to its previous lower figure will cause stocks to be cleared off. The removal of the no-hoarding assumption is therefore important.
+
+If we assume that the course of the price-level is correctly foreseen, a certain proportion of the new bank-credit will be employed not to replenish working capital but to augment liquid hoards, with the result that the initial rise in the price-level will be greater than would otherwise be the case, because less liquid goods will be available for consumption. If hoarding cost nothing, the price-level would rise to its maximum in the first time-interval (instead of, as in the Standard Case, in the $(2r - 1)$th time-interval), and this maximum will be the price which can be maintained without change throughout the $2r - 1$ time-intervals. This price will be half-way between the initial price-level and the maximum price-level on our old no-hoarding hypothesis, that is to say approximately $p\left(1 + \frac{x}{2t}\right)$.[^v1p321n1] In this case the volume of hoarding will continue to increase up to the $r$th time-interval and will diminish thereafter until the hoards have been completely absorbed in the $(2r - 1)$th interval, after which, as before, the price-level falls back again to $p$.
+
+It will be seen that the possibility of hoarding (if done at no cost) halves the amplitude of the price fluctuation, and is in the general interest since it brings about a better distribution of consumption through time. For hoarding to be practicable along with the increase of employment at the rate we have stipulated, [322]{#v1p322 .pagenum}the supply of money will have to be increased in a slightly greater degree in the earlier weeks and in a slightly less degree in the later weeks, since the amount of profits requiring to be financed will be increased in the early stages and decreased later on.
+
+The above is what would occur if the course of the credit cycle is correctly foreseen. In practice, however, it may be that the initial price rise, so far from stimulating hoarding, will bring out into the market additional supplies, if this be possible, from such hoards or normal reserves as may already exist. The price rise may only provoke hoarding when it has lasted for some time and has thus created mistaken expectations about the prolonged continuance of rising prices. In this case the rise of prices will be less at first than in our Standard Case but subsequently it will be greater, and, since through their miscalculation the hoarders will still have stocks on hand at the $2r$th interval when the additional supplies come on the market, the collapse will bring prices in the first instance *below* the normal level $p$.
+
+We must next take account of the fact that hoarding normally costs something. If this cost is greater than the rate at which prices would rise in the absence of hoarding, then no hoarding will take place. That is to say, there will be no hoarding if the cost of hoarding per time-interval is greater than $\frac{px}{t(2r - 1)}$. If, on the other hand, the cost of hoarding per time-interval is less than $\frac{px}{t(2r - 1)}$, hoarding will take place. In this case prices will be higher in the earlier time-intervals after hoarding begins and lower in the later ones than in the Standard Case. As before, however, the maximum price-level will be reached immediately before the $2r$th interval and will slump back to $p$ in the $2r$th interval.
+
+[323]{#v1p323 .pagenum}\(4) *Assumption Delta.*
+
+We have assumed in the Standard Case that the rates of remuneration of the factors of production remain the same in terms of money throughout the cycle, *i.e.* that the Commodity Inflation is not accompanied by an Income Inflation. If this assumption is not fulfilled, there will be a further increase in the consumption price-level, superimposed on the rise due to the Commodity Inflation, to the precise extent and for the precise period that Income Inflation is present.
+
+\(5) *Assumption Epsilon.*
+
+Let us next dispense with the assumption that the length of process is the same for all commodities. In this case the price-level will be composed of commodities of which some have not yet reached their maximum price and some have already passed it. The curve of the composite price-level will then take on the familiar shape
+
+```{=html}
+<figure style="text-align: center; margin: 1em 0;">
+<svg width="320" height="140" viewBox="0 0 330 150" role="img" aria-label="Fig. 1: a curve rising from the base to a rounded peak and falling back to the base">
+<path d="M 8 145 C 40 -40, 290 -40, 322 140" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+<figcaption style="font-size: 0.85em;">Fig.1</figcaption>
+</figure>
+```
+
+instead of a straight line suddenly declining as in the Standard Case, where there is no hoarding:
+
+```{=html}
+<figure style="text-align: center; margin: 1em 0;">
+<svg width="264" height="108" viewBox="0 0 270 110" role="img" aria-label="Fig. 2: a straight line rising steadily, then dropping vertically">
+<path d="M 2 104 L 262 4 L 262 106" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+<figcaption style="font-size: 0.85em;">Fig.2</figcaption>
+</figure>
+```
+
+or a curve rising more rapidly at first, and then suddenly declining where there is hoarding:
+
+```{=html}
+<figure style="text-align: center; margin: 1em 0;">
+<svg width="280" height="102" viewBox="0 0 285 105" role="img" aria-label="Fig. 3: a curve rising steeply at first and then flattening, then dropping vertically">
+<path d="M 2 100 Q 110 15 278 4 L 278 98" fill="none" stroke="currentColor" stroke-width="1.5"/>
+</svg>
+<figcaption style="font-size: 0.85em;">Fig.3</figcaption>
+</figure>
+```
+
+[324]{#v1p324 .pagenum}For, as more and more commodities reach their peak and decline, the rate of increase of the composite price-level will be, in the case of Fig. 1, slower and slower, until a point comes when the commodities of which the price has declined outweigh those of which the price is still rising.
+
+There is also a further qualification to our previous conclusions, if we relax our assumption as to uniform length of process but not our assumption as to perfect forecasting. For if the rate of input of a commodity having a short production-period is increased in the same proportion as that of everything else, its price will fall below the normal at the end of its production-period, because the purchasing power available for it will not yet have increased in as large a proportion as its output. It follows that the rate of input of commodities having a relatively short production-period should be increased somewhat more slowly than that of the others. On the other hand, as a partially balancing factor to the above, there will be some diversion of consumption from articles of long production-period to articles of short production-period, to take advantage of the lower price of the latter.
+
+\(6) *Assumption Zeta.*
+
+Any departure from this assumption has the same effect as a variation of the rate of saving already considered with reference to Assumption Alpha.
+
+\(7) *Assumption Eta.*
+
+In practice Credit Cycles have a strong inherent tendency to be "overdone" as compared with the Standard Case.
+
+So far we have presumed accurate forecasting and have only made a few passing allusions to the results of imperfect forecasting. But in fact forecasting is certain to be imperfect, and likely, moreover, in the present state of ignorance, to have a bias in one direction. For, with the existing mentality of entrepreneurs[325]{#v1p325 .pagenum}, to-day's spot price for finished goods, which is certain, has far more influence in determining entrepreneurs' decisions as to the rate of new input into the machine of process than the prospective price at the end of the production-time, which is to them quite uncertain; whereas it is wholly the latter price and not at all the former which ought to influence them. The result is that, when spot prices are rising, especially if they have been rising steadily for some six months, the rate of input is unduly accelerated, and if they have been falling it is unduly retarded—with obvious subsequent consequences.
+
+Moreover, where there are a number of entrepreneurs making independent decisions, which they take pains to conceal from one another, involving an increased rate of input, it is quite impossible for any of them to foresee with accuracy the increased rate of output, and consequently the reaction on prices by the time that one production-period has passed by.
+
+Evidently the possible ramifications and extensions of the foregoing argument are so numerous that one could continue for many more pages amplifying, qualifying and generalising it. Perhaps, however, it has been carried far enough to enable a reader, who has entered into the general system of thought here exemplified, to apply it for himself to any further interesting cases which may occur to him.
+
+[^v1p306n1]: This implicitly assumes that entrepreneurs are, at the commencement of the period, making neither profits nor losses, but this assumption is not essential, and it is easy to adjust the argument to its absence.
+
+[^v1p308n1]: For $\frac{a}{2r - 1} + \frac{2a}{2r - 1} + \frac{3a}{2r - 1} + \dots + \frac{(2r - 1)a}{2r - 1} = a \cdot r$
+
+[^v1p309n1]: If $m$ is greater than one, *i.e.* if the carry-forward is more than a week's income, this assumption is not likely to be fulfilled except after a time-lag; for, in this case, when incomes are increasing, it is probable that the carry-forward will be raised in the same proportion only gradually, so that the velocity of circulation of the income-deposits will temporarily fall below its normal value.
+
+[^v1p310n1]: As to the probable magnitude of $r$, see Vol. ii., Chap. 28.
+
+[^v1p311n1]: The above argument excludes such contingencies as unemployed allowances, the effect of which is dealt with on p. 315 below.
+
+[^v1p312n1]: This is not strictly accurate. For the carry-forward at the end of the $2r$th interval, namely, $a(1 + x)(1 + m)$, will be greater than at the end of the $(2r - 1)$th interval, namely, $a(1 + m) + a \cdot x\left(1 + \frac{2r - 2}{2r - 1} \cdot m\right)$, so that this addition to the carry-forward will bring the fall of prices temporarily below $p$ in the $2r$th interval, so that they will not settle down at $p$ until the $(2r + 1)$th interval.
+
+[^v1p315n1]: If payments to the unemployed are charged against industry, then the effect of increased employment is to decrease efficiency-wages, assuming that wages per factor employed are unchanged. Alternatively we may regard the expenditure of the unemployed as negative saving.
+
+[^v1p318n1]: It is assumed that the recipients do not regard their successive windfalls as part of their regular income, and therefore do not increase the carry-forward of their income-deposits proportionately to them.
+
+[^v1p318n2]: For if prices in the $q$th interval are $p\left(1 + s_q \frac{x}{t(2r - 1)}\right)$, we have $s_q - s_{q-1} = q - 1 - m$. Therefore $s_q = \sum_{2}^{q}(q - 1 - m) = \frac{q - 1}{2}\{(1 - m) + (q - 1 - m)\} = \frac{(q - 1)(q - 2m)}{2}$.
+
+[^v1p321n1]: For if there were to be a greater rise than this it would only be possible to sell at a loss in subsequent time-intervals some of the stocks taken off the market in the first time-interval.

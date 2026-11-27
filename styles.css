@@ -1,0 +1,39 @@
+/* Page numbers of the 1930 edition, shown inline */
+.pagenum {
+  font-size: 0.7em;
+  color: #8a8a8a;
+  font-family: var(--bs-font-sans-serif, sans-serif);
+  vertical-align: super;
+  white-space: nowrap;
+  user-select: none;
+}
+.pagenum::before { content: "["; }
+.pagenum::after  { content: "]"; }
+
+/* Editorial notes added in this edition */
+.ed-note {
+  font-size: 0.9em;
+  color: #6c5a2e;
+}
+
+/* Keynes's section headings keep their roman numerals */
+h2 { font-variant: small-caps; letter-spacing: 0.02em; }
+
+/* Raw OCR of equations, tables and diagrams still to be rebuilt from the scans */
+.ocr-display {
+  border-left: 3px solid #d9a441;
+  background: #fbf6ea;
+  padding: 0.4em 0.8em;
+  margin: 1em 0;
+}
+.ocr-display::before {
+  content: "Unreconstructed OCR (equation, table or diagram); see the page scan";
+  display: block;
+  font-size: 0.75em;
+  color: #8a6d1f;
+  font-family: var(--bs-font-sans-serif, sans-serif);
+}
+.ocr-display pre { background: transparent; border: none; margin: 0; font-size: 0.8em; }
+
+/* Keynes's footnotes attached to a chapter title */
+.title-note { margin-top: -1.2em; margin-bottom: 0.5em; font-size: 0.9em; }

@@ -1,0 +1,213 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Alternative Forms of the Fundamental Equation {#ch-14}
+
+[221]{#v1p221 .pagenum}
+
+[The]{.smallcaps} Fundamental Equations of Chapter 10 are in themselves no more than identities, and therefore not intrinsically superior to other identities which have been propounded, connecting monetary factors. Indeed they have a disadvantage in that their elements are not those which it is easiest to determine statistically in the present state of our knowledge. They have, however, two principal advantages.
+
+The first advantage is that which we have already emphasised, namely, that they do lead up to what are generally our real *quaesita*, namely, the Purchasing Power of Money and the price-level of output as a whole, whereas the alternative methods lead up, as we shall see, to various hotch-potch price-levels which are of no great interest in themselves; and if we try to argue on from these price-levels to the Purchasing Power of Money, then we are faced with statistical difficulties at least as great as those which attend our own Equation. Thus when we approach the monetary problem quantitatively, the statistical difficulties which the Equations of Chapter 10 bring to the surface are really latent in any method which we can adopt. In fact the statistical advantages of the other methods only exist so long as we are content with a price-level which is by no means the price-level we want.
+
+The main advantage, however, to be claimed for the new Fundamental Equations is for the purposes [222]{#v1p222 .pagenum}of qualitative investigation. For they are, I think, a much more powerful instrument of analysis than their predecessors, when we are considering what kind of monetary and business events will produce what kind of consequences. The reader will find, as we have already found in dealing with the *modus operandi* of bank-rate, that we are compelled in any case to discard the alternatives when we advance to the later stages of the argument and attempt to analyse the actual monetary problems of the day—the problem of the Credit Cycle, for example—because we discover that they are quite ineffective for handling the elements which most matter. I must, however, leave the reader to judge whether or not the new instrument cuts better than the old, when he has become accustomed to the use of it in the various chapters of this Treatise. Meanwhile it will be useful to outline the older methods in their relation to the new.
+
+## (i.) The "Real-Balances" Quantity Equation {.unnumbered}
+
+The first of these is that which I used in my *Tract on Monetary Reform* and have since developed into a more accurate shape. This method sets out from the idea that what a holder of money requires is a quantity of Real-balances which bears the appropriate relationship to the quantity of real transactions upon which he employs his balances. Consequently, if this appropriate relationship remains unchanged, the quantity of Cash-balances which he needs will be equal to the quantity of Real-balances as determined by the above "appropriate relationship", multiplied by the Price-level corresponding to the prices applicable to the various real transactions against which the Cash-balances are held.
+
+In my *Tract on Monetary Reform* (Chapter III. § 1) I measured Real-balances by what I called "Consumption Units", namely units "made up of a [223]{#v1p223 .pagenum}collection of specified quantities of their (the public's) standard articles of consumption or other objects of expenditure"; and I designated by $k$ and $k'$ respectively the number of consumption units which the public required in cash and in bank-deposits respectively. I pointed out that "the amount of $k$ and $k'$ depends partly on the wealth of the community, partly on its habits", and that "its habits are fixed by its estimation of the extra convenience of having more cash in hand as compared with the advantages to be got from spending the cash or investing it". And I ended up with the Fundamental Equation
+
+$$
+n = p(k + rk'),
+$$
+
+where $n$ is the total quantity of cash, $r$ the proportion of the banks' cash reserves to their deposits, and $p$ the price of a consumption unit.
+
+Now the great fault of this treatment lay in the suggestion that the units relevant to its arguments are, strictly speaking, *consumption* units, so that $p$, being the price of a consumption unit, represents our *quaesitum*, the purchasing power of money. But this implied that Cash-deposits are used for nothing except expenditure on current consumption, whereas in fact they are held, as we have seen above, for a vast multiplicity of business and personal purposes. Our units of Real-balances must, therefore, correspond to the multiplicity of purposes for which Cash-balances are used, and the price-level measured by $p$ must be the price-level appropriate to this multiplicity of purposes. In short $p$ measures, not the purchasing power of money, but the Cash-balances Standard as defined in Chapter 6 above.
+
+Its second fault lay in the suggestion that the possible causes of a variation of $k'$ were limited to those which can be properly described as a change of habit on the part of the public. This use of language was not formally incorrect; but it is misleading in so [224]{#v1p224 .pagenum}far as it is intended to include, for example, a change in the proportions of the total deposits represented by Savings-deposits, Business-deposits and Income-deposits respectively, due to a change in bank-rate or in the business situation as a whole. In short, I was applying to the Cash-deposits, as a whole, conceptions which were only appropriate to the Income-deposits.
+
+The argument can, however, be re-stated in a form which is formally free from these objections. We can make it clear that the Price-level ($P_1$) to which it leads up weights the different objects of expenditure, not in accordance with their relative importance to consumers, but in proportion to the anticipatory holding of real balances of which they are the occasion. Stated in its simplest form our Fundamental Equation can then be expressed as follows:
+
+| If $M$ = the total volume of Cash-balances, and
+|       $C$ = the corresponding volume of Real-balances,
+| then $P_1 = \dfrac{M}{C}$.
+
+This equation has—obviously—very little utility for quantitative purposes. But qualitatively it does bring out sharply one important point—namely the parts played by the decisions of the bankers and of the depositors respectively in the determination of prices—which can be embodied in the following proposition:
+
+*The volume of cash-balances depends on the decisions of the bankers and is "created" by them. The volume of real-balances depends on the decisions of the depositors and is "created" by them. The price-level ($P_1$) is the resultant of the two sets of decisions and is measured by the ratio of the volume of the cash-balances created to that of the real-balances created.*
+
+No one directly "decides" what the price-level shall be; all the relevant decisions are directed to the determination of the volumes of cash-balances and of [225]{#v1p225 .pagenum}real-balances respectively, and price-levels are the resultant of these. Every decision by an individual as to whether *at the existing price-levels* he desires to buy, to sell or to do neither is, in effect, a decision as to whether he desires to decrease, increase or leave unchanged his real-balances.
+
+Thus this method of approach furnishes us with a clue to the manner in which the causation of the price-making process is related to human decisions. The train of thought is worth following a little further. For it makes apparent in what way harmony is established between the separate sets of decisions made by the body of depositors on the one side and the body of bankers on the other.
+
+The normal state of affairs is a perpetual flow of exchanges of purchasing power for goods and *vice versa*, which temporarily increase both the Cash-balances and the Real-balances of some parties and decrease those of others, whilst leaving the aggregate balances approximately unchanged. In a state of equilibrium between the amount of Real-balances required, the amount of Cash-balances outstanding and the Price-level, the normal flow of purchases and sales has no tendency either to alter the relative aggregate volumes of Cash-balances and Real-balances or to modify the Price-level. If, however, at any moment the pressure of the individuals who wish to diminish their Real-balances (*i.e.* who wish to diminish their Cash-balances at the existing price-level) exceeds that of those who wish to increase their Real-balances (*i.e.* who wish to increase their Cash-balances at the existing price-level), the greater eagerness of the buyers than of the sellers at the existing price-level creates a tendency for the price-level to rise. The price-level will rise until there is again an equilibrium between the eagernesses of the two parties. The causation of the price-change is in the form of an *increase of demand* at the existing price-level, and the [226]{#v1p226 .pagenum}articles to which the additional buying pressure has been directed rise in price.
+
+This, however, is only the first step in the process by which a final equilibrium is restored between Cash-balances, Real-balances and Price-level. The rise of price on the part of the articles first affected will in itself, by raising the price-level as a whole, diminish to a certain extent the amount of the Real-balances which are equivalent to a given amount of Cash-balances; so that, whilst the Cash-balances held by the sellers of the goods just exchanged will have increased by the same amount as that by which the Cash-balances held by the buyers has diminished, yet the Real-balances now held by the depositors as a whole will be *less* than they were before. Nevertheless it is unlikely that the initial rise of price on the part of the articles first affected will be sufficient to prevent any increase at all in the Real-balances held by the remaining depositors (including those who have just sold goods for balances) other than those who have just cleared out their balances in exchange for goods. For if the depositor who decides to reduce his Real-balances spends an amount of cash equal to a proportion $r$ of the total cash on purchasing an article, the weight of which is $q$ in the Cash-balances Standard, and thereby raises its price in the proportion $p$, it is unlikely that $pq$ will be so great as $r$.
+
+Unless, therefore, something has happened to change their ideas as to how much real-balances they require, the recent sellers, finding themselves with an increment, not only of cash-balances, but also of real-balances, become, in their turn, additional purchasers. Thus an endless chain of additional purchasing at something above the old price-level for goods in general is set up, affecting commodity after commodity, until equilibrium is brought about by a new and higher price-level being established at which the aggregate holdings of real-balances are diminished by [227]{#v1p227 .pagenum}the exact amount by which the original set of depositors, who turned buyers of goods, had decided to diminish their real-balances. This must necessarily come about in due course unless one of the individuals, into whose hands comes additional purchasing power in the course of the process, decides that he will take this opportunity to increase the amount of purchasing power which it suits him to keep at the bank, in which case the circle is broken, there will be no tendency to maintain the price-level at any higher figure than before, and the upward fluttering of prices will have been no more than temporary.
+
+We are left, therefore, with the following proposition:
+
+*Whenever an individual makes a decision which means a diminution in his stock of real-balances, this occasions a rise in the price-level, except in so far as it may be balanced by decisions in the opposite sense, at the existing price-level, on the part of other individuals or by decisions on the part of the bankers to diminish correspondingly the stock of cash. If, however, the decision of this individual does not affect the decisions of the other individuals or of the bankers, then the eventual proportionate rise in the price-level is exactly in the proportion which the diminution in his stock of real-balances bears to the remaining stock of real-balances.*[^v1p227n1]
+
+We may observe, in passing, that whenever some individuals take steps to diminish their real-balances, this action is necessarily to the detriment of the other [228]{#v1p228 .pagenum}holders of real-balances, who find that *their* cash-balances have been depreciated in value by the action of those who have cleared out (unless the volume of cash is also diminished *pari passu*). Similarly, if real-balances are increased, then (unless the volume of cash is also increased *pari passu*) pre-existing depositors are enriched by the extent of the increase. Thus any change in the volume of real-balances which is not balanced by a corresponding change in the volume of cash involves a somewhat arbitrary redistribution of wealth. The gain or loss corresponding to the loss or gain of the depositors as a whole does not, of course, accrue to the depositors who by taking steps to diminish or to increase their real-balances have been the *cause* of the disturbance, but to quite another set of people, namely to those who have *borrowed* from the banks (or otherwise) in terms of money.
+
+Whenever depositors as a whole take steps to diminish the amount of their real-balances, their behaviour can only take the form of *an increased demand on their part at the existing level of prices*, which must result in a tendency for the price-level to rise. Thus the price-level (meaning by this the Cash-balances Standard) is the balancing factor which brings into appropriate relation the volume of real-balances which results from the collective decisions of the depositors and the volume of money-balances which results from the collective decisions of the bankers. The Quantity Theory of Money has been too often enunciated in a one-sided way, so as to make it appear that the price-level depends solely on the volume of money-balances created by the bankers. But the price-level can be affected just as much by the decisions of the depositors to vary the amounts of real-balances which they (the depositors) keep, as by the decisions of the bankers to vary the amounts of money-balances which they (the bankers) create.
+
+[229]{#v1p229 .pagenum}Provided we remember that the price-level to which these propositions relate is not the same thing as the purchasing power of money, that there are all sorts of assumptions underlying the argument as to what is happening to output, etc., and that the real-balances in question are an amalgamation of balances held for different kinds of purposes, the above analysis may contribute to our understanding of the monetary system. For it exhibits the broad aspects of the price-making process—the see-saw tilted in one direction by the volume of cash supplied by the bankers and in the other by the volume of real-balances which the public are willing to maintain.
+
+Formerly I was attracted by this line of approach. But it now seems to me that the merging together of all the different sorts of transactions—income, business and financial—which may be taking place only causes confusion, and that we cannot get any real insight into the price-making process without bringing in the rate of interest and the distinctions between incomes and profits and between savings and investment.
+
+## (ii.) The "Cambridge" Quantity Equation {.unnumbered}
+
+The "Real-balances" Equation discussed above is descended from a method of approach long familiar to those who have heard Professors Marshall and Pigou in the lecture-rooms of Cambridge. Since this method has not often been employed elsewhere in recent times I call it the "Cambridge" Quantity Equation; but it has (*vide* the footnote (^1^), p. 230) a much longer descent, being derived from Petty, Locke, Cantillon and Adam Smith. Its essence cannot be summed up better than in the words of Dr. Marshall:
+
+> "In every state of society there is some fraction of their income which people find it worth while to keep in the form of currency; it may be a fifth, or a tenth, or a [230]{#v1p230 .pagenum}twentieth. A large command of resources in the form of currency renders their business easy and smooth, and puts them at an advantage in bargaining; but on the other hand it locks up in a barren form resources that might yield an income of gratification if invested, say, in extra furniture; or a money income, if invested in extra machinery or cattle." A man fixes the appropriate fraction "after balancing one against another the advantages of a further ready command and the disadvantages of putting more of his resources into a form in which they yield him no direct income or other benefit". "Let us suppose that the inhabitants of a country, taken one with another (and including therefore all varieties of character and of occupation), find it just worth their while to keep by them on the average ready purchasing power to the extent of a tenth part of their annual income, together with a fiftieth part of their property; then the aggregate value of the currency of the country will tend to be equal to the sum of these amounts."[^v1p230n1]
+
+This theory has been put into the form of a Quantity Equation by Professor Pigou[^v1p230n2]:
+
+> In the ordinary course of life, people are continually needing to make payments in discharge of obligations [231]{#v1p231 .pagenum}contracted in terms of legal-tender money. Most people have also a flow of claims that are similarly maturing in their favour. But the obligations and the claims that become due at any moment seldom exactly cancel one another, and the difference has to be met by the transfer of *titles to legal tender*. Hence everybody is anxious to hold enough of his resources in the form of titles to legal tender both to enable him to effect the ordinary transactions of life without trouble and to secure him against unexpected demands. For these two objects people in general elect to hold in the form of titles to legal tender the aggregate value of a given quantity of wheat.[^v1p231n1] There is thus constituted at any given moment a definite demand schedule for titles to legal-tender money. Let $R$ be the total resources,[^v1p231n2] expressed in terms of wheat, that are enjoyed by the community; $k$ the proportion of these resources that it chooses to keep in the form of titles to legal tender; $M$ the number of units of legal tender, and $P$ the value, or price, per unit of these titles in terms of wheat. Then the demand schedule just described is represented by the equation $P = \dfrac{kR}{M}$.
+
+Professor Pigou then enlarges this equation to cover the case where cash is held partly in legal tender and partly in bank deposits, namely:
+
+$$
+P = \frac{kR}{M} \{c + h(1 - c)\}
+$$
+
+where $c$ is the proportion of their cash which the public keep in legal tender and $h$ is the proportion of legal tender to deposits held by bankers.
+
+Now it is evident that this equation is formally correct. The question is whether it brings out clearly the important variables. It seems to me to be open to the following criticisms, some of which are equally applicable to the form of the Quantity Equation which I propounded in my *Tract on Monetary Reform*:
+
+(i.) The introduction of the factor $R$, the current [232]{#v1p232 .pagenum}income of the community, suggests that variation in this is one of the two or three most important direct influences on the demand for cash resources. In the case of the income-deposits this seems to me to be true. But the significance of $R$ is much diminished when we are dealing, not with the income-deposits in isolation, but with the total deposits. Indeed the chief inconvenience of the "Cambridge" Quantity Equation really lies in its applying to the total deposits considerations which are primarily relevant only to the income-deposits, and in its tackling the problem as though the same sort of considerations which govern the income-deposits also govern the total deposits. I have aimed in the formulae given at the end of Chapter 10 at keeping the essential advantages of the "Cambridge" method by segregating the income-deposits and applying it to them alone.
+
+(ii.) The prominence given to $k$, namely the proportion of the bank-deposits to the community's *income*, is misleading when it is extended beyond the income-deposits. The emphasis which this method lays on the point that the amount of real balances held is determined by the comparative advantages of holding resources in cash and in alternative forms, so that a change in $k$ will be attributable to a change in these comparative advantages, is useful and instructive. But "resources" in this connection ought not to be interpreted, as it is interpreted by Prof. Pigou, as being identical with current *income*.
+
+(iii.) By measuring the quantity of Real Balances in terms of wheat, Professor Pigou is shirking, rather than solving, the question of the type of price-level to which our fundamental equation is intended to lead up. The object of any quantity equation is to discover, not the price of wheat, but, in some sense or other, the purchasing power of money. But his equation either makes no contribution to this or does [233]{#v1p233 .pagenum}so by implying that relative prices are unchangeable, all individual prices and therefore all price-levels being fixed in terms of wheat—which is remote from the facts.
+
+(iv.) The equation entirely obscures disturbances—which in practice are one of the most important types of disturbances—arising out of a change in the proportions in which deposits are held for the different purposes distinguished above as Savings, Business and Income. Moreover it is intractable for the task of analysing disturbances to the price-level due to disparities between the rates of saving and of investment.
+
+## (iii.) The "Fisher" Quantity Equation {.unnumbered}
+
+Since the publication of Professor Irving Fisher's *The Purchasing Power of Money* in 1911, the famous formula $PT = MV$ therein propounded has held the field in the world at large as against any other variety. This formula has played a very great part in promoting the progress of monetary theory, and those of us who have been brought up on it must not be deemed ungrateful to the genius of Professor Fisher if we find that the requirements of our analysis are outgrowing it.[^v1p233n1]
+
+This formula sets out neither from the flow of [234]{#v1p234 .pagenum}income against consumption goods, nor from Real Balances, nor from the proportion of resources held in cash, but from the total volume of cash-transactions, or of "expenditure" as Professor Fisher calls it. If $B$ is the total volume of cash-transactions in a given period, $M$ the volume of cash outstanding, and $V$ the average number of times that a unit of cash is used in transactions during that period, *i.e.* the velocity of circulation, then by definition $B = M \cdot V$.
+
+But we can also analyse $B$ in a different way. Each transaction consists of a quantity of goods or services or securities traded, multiplied by the price of the article. That is to say $B = \Sigma p_r \cdot q_r$ where $q$ is the quantity of anything traded and $p$ the price at which it is traded. Let us take as our units of quantity the amount which has a unit value in the base year. We then have
+
+$$
+B = \Sigma p_r q_r = P_2 \cdot T
+$$
+
+$$
+\text{where} \quad P_2 = \Sigma \left( p_r \cdot \frac{p_r q_r}{\Sigma p_r q_r} \right) \text{ and } T = \Sigma \left( q_r \cdot \frac{p_r}{P_2} \right).
+$$
+
+Otherwise interpreted $P_2$ is the price-level of the articles traded, the price of each individual article being weighted in proportion to the money-volume of the transactions in that article; that is to say, $P_2$ measures the Cash-transactions Standard as defined in Chapter 6. And $T$ is the sum of the number of units traded (a unit of anything being the quantity worth a unit of money in the base year), weighted in proportion to their relative prices, *i.e.* to their prices in terms of $P_2$ in the year in question; that is to say $T$ measures what Professor Fisher calls the Volume of [235]{#v1p235 .pagenum}Trade. Hence the standard version of the formula
+
+$$
+P_2 \cdot T = M \cdot V.
+$$[^v1p235n1]
+
+The great advantage of this formula is the fact that one side of it, namely $M \cdot V$, fits in better than most with the actually available banking statistics. For quantitative inquiries it is possible, therefore, to make more progress with this formula than with any other. $M \cdot V$ corresponds, more or less, to the volume of Bank Clearings[^v1p235n2] and $M$ to the volume of Deposits; for both of which figures are available, so that the value of $V$ can be deduced.
+
+Its weakness, on the other hand, is to be found in the other side of it, namely $P_2 \cdot T$. For neither $P_2$ nor $T$ corresponds to the quantities in which we are likely to be interested for their own sakes. $P_2$ is not the Purchasing Power of Money and $T$ is not the Volume of Output. Professor Fisher has not, indeed, been oblivious to these defects, but he has not, I think, rated them as high as he should. Nor do the approximations which he has employed for their evaluation command confidence. For example he tried to arrive at $P_2$ by combining the Wholesale Standard, the Wages Standard, and an index of forty stocks, giving a weight of 30 to the first, of 1 to the second and of 3 to the third. This, of course, [236]{#v1p236 .pagenum}represented pioneer work. We could calculate a more accurate $P_2$ now; which Mr. Snyder has endeavoured to do. But the more accurately we calculate $P_2$, the clearer does it become what a hotch-potch standard the Cash-transactions Standard is and how unreliable as a guide to the Purchasing Power of Money.
+
+A further objection to the Fisher Equation, particularly in its application to British banking statistics, is to be found in its neglecting to take explicit account of the distinction between Cash-deposits and Savings-deposits and of the use of overdraft facilities. Implicitly fluctuations in these factors can be allowed for by variations in the velocity of circulation. But, from the standpoint of qualitative analysis, this fails to put us on the right track for discovering what sort of circumstances will change the velocity of circulation. I should add, however, that this objection may be less applicable to American banking statistics. For American statistics distinguish between Time-deposits and Demand-deposits (and it is the latter only which Professor Fisher includes in his $M$), which corresponds roughly to the distinction between Savings-deposits and Cash-deposits; whilst overdraft facilities may play a lesser part in America in economising the holding of cash.
+
+In any case it is not difficult to remedy this defect; and it may be worth while to do so, as follows:
+
+| (1) Let $w$ = the proportion of Cash-deposits to Total deposits,
+|         so that $Mw$ = the volume of Cash-deposits
+|         and $M(1 - w)$ = the volume of Savings-deposits.
+
+| (2) Let $w'$ = the proportion of unused overdraft facilities to the Cash-deposits,
+|         so that $Mww'$ = the unused overdraft facilities,
+|         and $Mw(1 + w')$ = the total volume of cash facilities.
+
+| [237]{#v1p237 .pagenum}(3) Let $V$ = the velocity of circulation of the Cash-deposits, *i.e.* the ratio of the total volume of money payments to the total volume of Cash-deposits, and $V'$ = the velocity of circulation of cash-facilities,
+|         so that $B = MVw = MV'w(1 + w')$, where $B$ is the total turnover of cash transactions.
+
+Then we have
+
+$$
+P_2 T = B = MVw = MV'w(1 + w')
+$$
+
+or
+
+$$
+P_2 = \frac{MV}{T} w = \frac{MV'}{T} w(1 + w').
+$$
+
+This equation, like the Fisher Equation, is merely an amplification of the statement that the total cash facilities multiplied by their velocity of circulation equal the bank clearings.
+
+Where there are no overdraft facilities and no savings-deposits, *i.e.* where $w = 1$ and $w' = 0$, equation (ii.) reduces to the form $P_2 = \dfrac{MV}{T}$, which is identical with the Fisher equation.
+
+Where there are no deposits and nothing but overdrafts, *i.e.* where $M = 0$, it reduces to the form $P_2 = \dfrac{M'V'}{T}$, where $M'$ is the volume of unused overdraft facilities.
+
+## (iv.) The Relationship between the "Cambridge" and the "Fisher" Equations {.unnumbered}
+
+We have seen in Chapter 6 (pp. 76–78) that the relative importance of different articles of exchange is not necessarily the same in respect of the volume of cheque transactions to which they give rise as in respect of the balances which they cause to be held. [238]{#v1p238 .pagenum}That is to say, the Cash-balances Price-level, which we have designated $P_1$, is not identical with the Cash-transactions Price-level, which we have designated $P_2$. This is evident when we remember that the date and the amount of some types of cheque transactions can be foreseen or can be provided against more accurately than others, so that of two cheque transactions of equal amount one may have led to a greater amount (in time multiplied by quantity) of anticipatory holding of cash-balances than the other. Furthermore the price quotations appropriate to the former index are not the same as those appropriate to the latter, inasmuch as the price-quotations which affect the face-value of the cheques being cleared at any time relate on the average to an earlier date than the price-quotations which affect the amount of cash-balances required to be held. This point is particularly important when prices are changing. Thus when prices are falling, the proportion $P_1$ to $P_2$ will be lowered. Under stable conditions, however, the proportion will be a more or less constant one.
+
+Now Quantity Equations of the "Cambridge" type lead up, as we have seen, to the Cash-balances Price-level, whilst Equations of the "Fisher" type lead up to the Cash-transactions Price-level. Thus the relationship between the two types of Equation is the same as between the two Price-levels.
+
+Let us write $P_1 = P_2 \cdot f$; so that we have
+
+$$
+P_1 = \frac{M}{C} = P_2 \cdot f = \frac{MV}{T} \cdot w \cdot f.
+$$
+
+Thus if we define the Price-level by reference to the quantity of money in demand, rather than by reference to the quantity of money turnover or cash-transactions (as Professor Irving Fisher has done), we have to introduce this additional element $f$, representing the proportion of $P_1$ to $P_2$, into the final result of the "Fisher" Equation. It is particularly important not to overlook[239]{#v1p239 .pagenum} this element, since otherwise we may fail to allow for the fact that $P_2$ does not relate to the set of prices prevailing at the moment, but to the set prevailing at some previous date when the transactions, which are being completed to-day, were being initiated. Thus, in so far as the volume of balances held looks further ahead than to-day's cheque transactions, the velocity of circulation will, when prices are rising, *i.e.* when $f$ is greater than its normal value, be somewhat less than its normal value.
+
+Nevertheless, $P_1$ itself, *i.e.* the Price-level which determines the amount of the demand for Cash-Balances, will also relate to dates earlier on the average than to-day; for it will be more influenced by the volume of cash transactions at the moment and in near prospect than by the volume at the more remote date when to-day's price quotations for new transactions will be materialising in cash payments. For this reason a given quantity of money will, during a period of rapidly rising prices, support a higher price-level than will be possible when $P_1$ and $P_2$ have fully overcome the time-lag (greater in the case of $P_2$ than of $P_1$) and are restored to their normal relationship to current prices.
+
+## (v.) The Relationship between the "Fisher" Equation and the Fundamental Equations of Chapter 10 {.unnumbered}
+
+Since (in the notation of Chapter 10)
+
+$$
+P = \frac{M}{O} \cdot \frac{wV_1(V_2 - V)}{V_2 - V_1} + \frac{I' - S}{R}
+$$
+
+and since
+
+$$
+P_2 T = MVw,
+$$
+
+it follows that
+
+$$
+P = P_2 \cdot \frac{T}{O} \cdot \frac{V_1(V_2 - V)}{V(V_2 - V_1)} + \frac{I' - S}{R}.
+$$
+
+[240]{#v1p240 .pagenum}I do not know that this equation is worth much. But it is interesting as showing what variables have to be introduced in order to bring $P$ and $P_2$ into a definite relationship with one another.
+
+[^v1p227n1]: The second part of this proposition follows thus: If $r$ is the stock of real-balances, $m$ the stock of cash-balances (assumed constant), and $p$ the price-level, whilst $dp$ is the rise in the price-level when the depositor diminishes his stock of real-balances by $dr$, then: $rp = m = (r - dr)(p + dp)$ so that
+
+    $$
+    \frac{dp}{p} = \frac{dr}{r - dr}.
+    $$
+
+    Let me repeat that the price-level in this equation is the Cash-Balances Standard.
+
+[^v1p230n1]: *Money, Credit and Commerce*, I. iv. 3. Dr. Marshall shows in a footnote as follows that the above is in fact a development of the traditional way of considering the matter: "Petty thought that the money 'sufficient for' the nation is 'so much as will pay half a year's rent for all the lands of England and a quarter's rent of the Houseing, for a week's expense of all the people, and about a quarter of the value of all the exported commodities'. Locke estimated that 'one-fiftieth of wages and one-fourth of the landowner's income and one-twentieth part of the broker's yearly returns in ready money will be enough to drive the trade of any country'. Cantillon ([a.d.]{.smallcaps} 1755), after a long and subtle study, concludes that the value needed is a ninth of the total produce of the country; or, what he takes to be the same thing, a third of the rent of the land. Adam Smith has more of the scepticism of the modern age and says: 'it is impossible to determine the proportion,' though 'it has been computed by different authors at a fifth, at a tenth, at a twentieth, and at a thirtieth part of the whole value of the annual produce'." In modern conditions the normal proportion of the income-deposits to the national income seems to be somewhere between a tenth and a fifteenth, and the proportion of the total deposits round about a half.
+
+[^v1p230n2]: *Quarterly Journal of Economics*, vol. xxxii., November 1917. I have abbreviated the quotation which follows without indicating where sentences have been omitted.
+
+[^v1p231n1]: Prof. Pigou explains that there is no special significance in wheat being chosen in this connection rather than any other commodity.
+
+[^v1p231n2]: The context implies that "resources" means income over a period of time.
+
+[^v1p233n1]: Professor Fisher's *The Purchasing Power of Money* is dedicated to Simon Newcomb, from whom *viâ* Professor Kemmerer the $PT = MV$ formula ultimately derives. Newcomb was not a professional economist but a mathematician (Professor of Mathematics in the U.S. Navy and at Johns Hopkins). His *Principles of Political Economy*, published in 1886, is one of those original works which a fresh scientific mind, not perverted by having read too much of the orthodox stuff, is able to produce from time to time in a half-formed subject like Economics; and it still to-day deserves perusal. His Fundamental Equation, which he calls the "equation of societary circulation" (*op. cit.* p. 328), is $V \cdot R = K \cdot P$, where $V$ is the volume of currency, $R$ the rapidity of circulation (for the whole volume of currency, including both cash and bank-money, for which he allows distinct rapidities $R'$ and $R''$, corresponding to Fisher's $V$ and $V'$), $P$ the price-level, and $K$ "the industrial circulation on the scale of prices which we take as unity". By the "industrial circulation" Newcomb means the volume of goods and services changing hands for money. He excludes from the "industrial circulation" and, presumably, from the "rapidity of circulation", "all such transfers as loaning money, or depositing it in a bank, because these are not balanced by reverse transfers of wealth or services". The whole thing is worked out with much subtlety—more subtlety, perhaps, than is shown by Fisher.
+
+[^v1p235n1]: If we choose to distinguish between $M$ the volume of cash in circulation and $M'$ the volume of bank-deposits, $V$ and $V'$ being their respective velocities of circulation, we reach the formula
+
+    $$
+    P_2 \cdot T = M \cdot V + M' \cdot V'.
+    $$
+
+[^v1p235n2]: There is a slight ambiguity about the meaning of the expression *Bank Clearings* according to whether it includes internal clearings within a bank or only clearings, which pass through the clearing house, between different banks. For the purposes of this argument it is necessary that *Bank Clearings* should be interpreted in the wider sense. But in Great Britain our statistics have related hitherto only to the narrower sense, though the English Clearing Banks have now agreed to publish the aggregate of their debits as well as of their clearings, beginning with January 1930. In the United States, where statistics have been available (in recent years) for the volume of clearings in both senses, a separate terminology has been adopted, the expression *Bank Clearings* being used for the narrower sense only and the expression *Bank Debits* for the wider sense.

@@ -1,0 +1,159 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Purchasing Power of Money {#ch-4}
+
+[53]{#v1p53 .pagenum}
+
+## (i.) The Meaning of Purchasing Power {.unnumbered}
+
+[A man]{.smallcaps} does not hold money for its own sake, but for its Purchasing Power—that is to say, for what it will buy. Therefore his demand is not for units of money as such, but for units of purchasing power. Since, however, there is no means of holding general purchasing power except in the form of money, his demand for purchasing power translates itself into a demand for an "equivalent" quantity of money. What is the measure of "equivalence" between units of money and units of purchasing power?
+
+Since the Purchasing Power of Money in a given context depends on the quantity of goods and services which a unit of money will purchase, it follows that it can be measured by the price of a *composite commodity*, made up of the various individual goods and services in proportions corresponding to their importance as objects of expenditure. Moreover, there are many types and purposes of expenditure, in which we may be interested at one time or another, corresponding to each of which there is an appropriate composite commodity. The price of a composite commodity which is representative of some type of expenditure, we shall call a *Price-level*; and the series of numbers indicative of changes in a given price-level we shall call *Index-numbers*. It follows that the number of units of money which is "equivalent" in a given context to a unit of purchasing[54]{#v1p54 .pagenum} power, depends on the corresponding Price-level and is given by the appropriate Index-number.
+
+Is there any one of these Price-levels, and if so which, corresponding *par excellence* to what we mean by the Purchasing Power of Money? We need not hesitate over the answer to this question. However great the theoretical and practical difficulties of measuring *changes* in the Purchasing Power of Money, there need not be any doubt as to what we mean by it. We mean by the Purchasing Power of Money the power of money to buy the goods and services on the purchase of which for purposes of consumption a given community of individuals expend their money income.[^v1p54n1] That is to say, it is measured by the quantity of such goods and services, weighted according to their importance as objects of consumption, which a unit of money will buy; and the appropriate index-number is of the type sometimes designated as the Consumption Index. It follows that Purchasing Power must always be defined with reference to a particular set of individuals in a given situation, namely those whose actual consumption furnishes us with our standard, and has no clear meaning unless this reference has been given.
+
+This does not mean that there are not other types of composite commodities, price-levels, and price index-numbers of great interest and importance for various purposes and inquiries. Indeed the notion of there being a variety of price-levels, which fluctuate relatively to one another just as the prices of individual commodities fluctuate relatively to one another, is very helpful to an understanding of Monetary Theory.[55]{#v1p55 .pagenum} But the existence of a plurality of other and, as they may fairly be called, secondary price-levels appropriate to different purposes and different contexts is not a reason for admitting any ambiguity as to the meaning of the Purchasing Power of Money itself.
+
+The money-of-account—with which we began Chapter 1—was devised long ago in order to satisfy the need for a term in which to *express* general purchasing power. A definite *measure* of purchasing power by means of index-numbers of prices is, however, a conception of modern times. A short summary of the History of Index-Numbers is given in Appendix IV. of Professor Irving Fisher's *The Making of Index-Numbers*; to which I need only add a mention of Bishop Fleetwood's *Chronicon Preciosum*, 1706 (particularly the first part of chap. iv. and chap. vi.), described by Edgeworth as "the earliest treatise on index-numbers and one of the best", where the conception of purchasing power and the measures of the changing purchasing power of money are first treated after the modern manner. The following quotation indicates the Bishop's line of approach: "Since money is of no other use, than as it is the thing with which we purchase the necessaries and conveniences of life, 'tis evident, that if £5 in H. VI. days would purchase 5 Quarters of Wheat, 4 Hogsheads of Beer, and 6 Yards of Cloth, he who then had £5 in his pocket was full as rich a man as he who has now £20 if with that £20 he can purchase no more Wheat, Beer, or Cloth than the other." But for practical purposes Price Index-Numbers date from the 1860's.[^v1p55n1]
+
+Thus the Money-of-Account is the term in which units of Purchasing Power are *expressed*. Money is[56]{#v1p56 .pagenum} the form in which units of Purchasing Power are *held*. The Index-Number of the price of the composite commodity representative of consumption is the standard by which units of Purchasing Power are *measured*.
+
+The problems which arise in the Theory of Price-Levels (or Index-numbers) will be discussed in the following order:
+
+1. The Purchasing Power of Money or Consumption Standard will be discussed in this chapter, along with the Labour Power of Money or Earnings Standard which measures the power of money to command units of human effort.
+2. Certain secondary standards will be examined in Chapter 5.
+3. Some peculiar standards, which are appropriate to certain equations arising in the Theory of Money or to doctrines, such as the alleged Intrinsic Value of Money, which have been held about it, will be considered in Chapter 6 under the heading of "Currency Standards".
+4. The relationships between different price-levels and the tendencies, real or alleged, for them to move together will be briefly considered in Chapter 7 under the heading of "The Diffusion of Price-Levels".
+5. Finally in Chapter 8 we must attack the very difficult problems involved in measuring changes in the Purchasing Power of Money and the best means of solving them.
+
+[57]{#v1p57 .pagenum}
+
+## (ii.) The Purchasing Power of Money or Consumption Standard {.unnumbered}
+
+There is at present a most serious lack of satisfactory index-numbers of Purchasing Power. Hitherto no official authority has compiled an index-number which could fairly be called an Index-Number of Purchasing Power. They generally deal with one or other of the secondary price-levels, such as the wholesale, or cost-of-living price-levels, which we shall examine below. Apart from this, all the Index-Numbers at present available are much too crude to take account of the subtleties and serious difficulties of the problem of measuring changes between one position and another, which we are postponing to Chapter 8.
+
+An Index-Number of the Purchasing Power of Money should include, directly or indirectly, once and once only, all the items which enter into final consumption (as distinct from an intermediate productive process) weighted in proportion to the amount of their money-income which the consuming public devote to them. Since it would be a matter of great complexity to compile a completely comprehensive index on these lines, we should be satisfied in practice with an index which covered a large and representative part of total consumption. But we have not at present even this.
+
+The failure to compile a complete or adequate index-number of consumption is partly to be explained by the great practical difficulties; but it is also due to the excessive prestige attaching to a particular type of secondary index-number, namely the index-number of wholesale prices. When we are considering short-period phenomena, as in the Credit-Cycle, this Index-Number has the defect that its movements do not occur at the same time or in the same degree as the correlated movements in the Purchasing Power of Money. And when we are considering long-period phenomena, it is open to the objection that it omits[58]{#v1p58 .pagenum} altogether or weights inadequately certain important objects of consumption—in particular, personal services and complex manufactured goods (*e.g.* motor-cars). The first omission (though sometimes partly balanced by the second omission) is a serious source of confusion in a community which is technically progressive and increasing in wealth, inasmuch as technical progress tends to lower the cost of commodities in terms of services, whilst at the same time the community spends an increasing proportion of its income on services as its average wealth increases. In most countries the nearest thing to a Consumption Index-Number is the Index-Number of the Cost of Living of the Working Classes. This Index-Number has the same defect, however, as the wholesale index-number, though in a less degree, particularly if it is extended to apply to other classes in the community, namely that it under-weights expenditure on personal services in comparison with expenditure on commodities.
+
+Nevertheless, with the growth of statistical material, the resources of an energetic Government department ought to be equal to the compilation of a reasonably accurate index of the purchasing power of money within a few years' time. Meanwhile we must be content to do the best we can by combining some of the existing series of secondary index-numbers.
+
+Some valuable pioneer work along these lines has been carried out by Mr. Carl Snyder, the statistician of the Federal Reserve Bank of New York.[^v1p58n1] His index-number, which he calls "the index of the general price level", is arrived at by combining the four following secondary index-numbers with weights in proportions as stated:
+
+|  |  |  |  |
+|:--|--:|:--|--:|
+| Wholesale prices | 2 | Cost of living | 3½ |
+| Wages | 3½ | Rent | 1 |
+
+[59]{#v1p59 .pagenum}I shall use this index as providing a tolerable approximation to a consumption standard. But it must be remembered that it was devised by Mr. Snyder for a different purpose, namely, as (what I shall designate below, p. 78) a Cash Transactions standard.
+
+It will be noticed that certain items of expenditure appear, directly or indirectly, in more than one of Mr. Snyder's component indexes; but there is no harm in this, provided the weight given to them in the aggregate is not disproportionate. The chief superiority of Mr. Snyder's index over others, regarded as an index-number of consumption, lies in the fact that by bringing in the composite of Wage Payments it gets nearer to making a due provision for the cost of personal services.
+
+Mr. Snyder has carried his index for the United States back to 1875. In the following table[^v1p59n1] the earlier years are given in terms of quinquennial averages. The index of wholesale prices, which, except in the early years, is the U.S. Bureau of Labour wholesale index, is placed beside it for comparison; and a third column gives the ratio between the two.
+
+This table is of the highest interest to those of us who have been brought up (and who has not?) to look on index-numbers of the wholesale type, such as Sauerbeck's or the *Economist's*, as representing "the value of money". It is evident that in an age of technical progress these index-numbers have tended, except during such an exceptional period[60]{#v1p60 .pagenum} as the War, progressively to over-estimate the value of money-income for the general purposes of consumption. It may be that Mr. Snyder's index errs in the opposite direction, and that its method of compilation has the effect of over-weighting the cost of services. The determination of this must await that further investigation of the relevant facts to which practical statisticians may be expected to give more attention in the future than they have in the past.
+
+[Snyder's "Index of General Price-Level" for the United States compared with the Wholesale Index]{.smallcaps} (1913 = 100)
+
+|  | Consumption Index (Snyder). | Wholesale Index. | Ratio of the Two. |
+|:--|:-:|:-:|:-:|
+| 1875–79 | 78 | 96 | 81 |
+| 1880–84 | 78 | 101 | 77 |
+| 1885–89 | 73 | 82 | 89 |
+| 1890–94 | 74 | 77 | 95 |
+| 1895–99 | 72 | 69 | 104 |
+| 1900–4 | 79 | 83 | 95 |
+| 1905–9 | 88 | 92 | 96 |
+| 1910 | 96 | 97 | 99 |
+| 1911 | 96 | 95 | 101 |
+| 1912 | 99 | 99 | 100 |
+| 1913 | 100 | 100 | 100 |
+| 1914 | 101 | 98 | 103 |
+| 1915 | 103 | 101 | 102 |
+| 1916 | 116 | 127 | 91 |
+| 1917 | 140 | 177 | 79 |
+| 1918 | 164 | 195 | 84 |
+| 1919 | 186 | 207 | 90 |
+| 1920 | 213 | 227 | 94 |
+| 1921 | 178 | 147 | 121 |
+| 1922 | 170 | 149 | 114 |
+| 1923 | 181 | 154 | 117 |
+| 1924 | 181 | 150 | 121 |
+| 1925 | 186 | 159 | 117 |
+| 1926 | 186 | 151 | 123 |
+
+A further source of error—the correction of which might bring an accurate Consumption Index nearer[61]{#v1p61 .pagenum} to the Wholesale Index than the above—is to be found in the inadequate weighting of manufactured goods, the price of which has tended to fall relatively to services. The Snyder Index makes some allowance for such goods both in its Wholesale Index component and in its cost of living component. But it is questionable whether the allowance is adequate.[^v1p61n1]
+
+Taking the Snyder index, however, at its face value if only for the sake of illustration, it appears that a policy which had aimed at stabilising the wholesale index-number over the past fifty years would nevertheless have caused the Snyder index to rise by 50 per cent; whilst *vice versa* a policy aimed at stabilising the Snyder index would have caused the wholesale index to fall by one-third. It is at least evident that the practice of employing the usual wholesale index-numbers as an approximate guide to the purchasing power of money is not *prima facie* justifiable.
+
+Mr. Snyder has suggested the compilation of a similar index-number for Great Britain, the weights and components proposed being as follows:
+
+|  |  |
+|:--|--:|
+| Board of Trade Wholesale Prices | 2 |
+| Ministry of Labour Cost of Living | 3½ |
+| Bowley's Wages Index | 3½ |
+| Rent | ½ |
+
+It is probable that this weighting could be improved upon. But for the time being this composite probably provides as good a Consumption Index for Great Britain as is practicable in the present state of our statistical knowledge. Carried back to 1913 this index works out as follows:
+
+[62]{#v1p62 .pagenum}[The Purchasing Power of Money or Consumption Index for Great Britain]{.smallcaps} (1913 = 100)
+
+|  | Consumption Index. | Wholesale Index. | Ratio of the Two. |
+|:--|:-:|:-:|:-:|
+| 1913 | 100 | 100 | 100 |
+| 1919 | 215 | 258 | 83 |
+| 1920 | 257 | 308 | 83 |
+| 1921 | 223 | 198 | 113 |
+| 1922 | 181 | 159 | 114 |
+| 1923 | 170 | 159 | 107 |
+| 1924 | 172 | 165 | 104 |
+| 1925 | 172 | 159 | 108 |
+| 1926 | 169 | 148 | 114 |
+| 1927 | 166 | 142 | 117 |
+| 1928 | 164 | 140 | 117 |
+| 1929 | 162 | 126 | 119 |
+
+As in the case of the United States, it is seen that the wholesale index, whilst it exaggerated the fall and rise in the purchasing power of money in the post-war boom and slump, tends over the whole period since 1913 progressively to under-estimate its fall.
+
+It would be of great advantage to a clear understanding of the social consequences of changes in the purchasing power of money if the Board of Trade were to compile a really good general Consumption Index and carry it back, if possible, for some fifty years. An index which deliberately aimed at representing consumption would obviously be preferable to any of the "mixed" index-numbers, such as Mr. Snyder's index just discussed, or Professor Wesley Mitchell's "general-purpose" index-number, which is the average of several index-numbers of distinct types; though such index-numbers[^v1p62n1] may be serviceable as a substitute[63]{#v1p63 .pagenum} for an adequate Index of Purchasing Power, failing anything better.
+
+## (iii.) The Labour Power of Money or Earnings Standard {.unnumbered}
+
+This Standard aims at measuring the purchasing power of money over units of human effort as contrasted with units of commodity, so that the Purchasing Power of Money divided by its Labour Power furnishes an index of real earning power and hence of the Standard of Life.
+
+The chief obstacle in the way of computing this Standard is to be found in the difficulty of finding a common unit in which to compare different kinds of human effort. For even if we agree—as we must—that it is proper to ignore degrees of skill in this connection and to mean the rate of earnings per unit of effort averaged over all the grades of skill actually prevailing in the community, we ought still, theoretically at least, to take account of variations in the intensity, distastefulness and regularity of work. In practice the best we can achieve—even if we can achieve that—is to take as our index of the Labour Power of Money or Earnings Standard the average hourly money-earnings of the whole body of workers of every grade.
+
+Some writers would present the Earnings Standard as a rival claimant of the Consumption Standard for the position of the ideal objective standard in terms of which the monetary unit should be stabilised. This is a question of convenience and expediency which we shall discuss subsequently. It might be, of course, that in certain types of social organism there was a strong case on grounds of expediency for stabilising the Labour Power of Money rather than its Purchasing Power, just as there might be[64]{#v1p64 .pagenum} grounds for stabilising the price of wheat or the price of electrical power or the price of gold. In this case the answer must depend on whether, in the given circumstances of a particular economic society, it is better that changes in the efficiency of human effort should be reflected in changed money-earnings or in changed money-prices.
+
+## (iv.) Working Class Index-Numbers {.unnumbered}
+
+Corresponding to the Consumption Standard and the Earnings Standard for the community as a whole, we have the (so-called) Cost-of-Living Index-Number and the Wages Index-Number for the Working Class, the ratio between the two furnishing an index of Real Wages. These Working Class Index-Numbers are practically important, because the necessary statistics are more easily obtained than the corresponding figures for the community as a whole, with the result that it is these index-numbers which have been actually compiled.
+
+For this reason it is sometimes convenient to use the working class cost-of-living index-number as a first approximation to the Consumption Standard, to which it generally lies much nearer than does the Wholesale Standard—provided we remember that it is limited, not merely to the consumption of the working class, but to a part only of the consumption of that class, namely to the necessaries pertaining to the established standard of life. It would be natural to employ it as a component part of any Consumption Standard. It is now currently compiled for most countries and, while its basis is not revised frequently enough, there is a considerable accumulated experience of the statistical and practical difficulties involved and the best means of overcoming them. It is, however, so familiar and well understood as to need no further comment.
+
+[^v1p54n1]: Cf. Marshall, *Money Credit and Commerce*, p. 21: "The term 'the general purchasing power of money' is usually and reasonably taken to mean the power which money has of purchasing commodities in a country (or other place) in those proportions in which they are in fact consumed there." And again p. 30: "The general purchasing power of money should properly be measured by reference to the retail prices paid by the ultimate consumers of finished commodities."
+
+[^v1p55n1]: The important literature of the subject is comprised within a small compass, namely:
+
+    1. Jevons, Papers reprinted in *Investigations in Currency and Finance*.
+    2. Edgeworth, Papers reprinted in *Papers relating to Political Economy*, vol. i.
+    3. C. M. Walsh, *The Measurement of General Exchange-Value*.
+    4. Irving Fisher, *The Purchasing Power of Money* and *The Making of Index-Numbers*.
+    5. Wesley Mitchell, *Index-Numbers of Wholesale Prices* (U.S. Bureau of Labour Statistics Bulletins 173 and 284).
+    6. A. C. Pigou, *The Economics of Welfare*, part i. chap. v.
+    7. G. Haberler, *Der Sinn der Indexzahlen*, 1927.
+    8. M. Olivier, *Les Nombres Indices de la variation des prix*, 1927 (an excellent and learned *résumé* and criticism of the existing literature).
+
+    Professor Fisher has in preparation a dictionary of existing Price Index-Numbers.
+
+[^v1p58n1]: See his *Business Cycles and Business Measurements*, chap. vi., and the current Monthly Bulletins of the Federal Reserve Bank of New York for more precise particulars as to his methods.
+
+[^v1p59n1]: Mr. Snyder has published subsequently (*Review of Economic Statistics*, Feb. 1928) a revised "Index of the General Price Level" for the years 1913–1927 compiled on somewhat different lines from the above. This new version, however, is much less serviceable as a Consumption Index than the version given above, because—in pursuit of Mr. Snyder's object which is to produce, not a Consumption Index, but, as stated above, a Cash-Transaction Index—it takes account not only of consumption goods and services but also of Realty Values and Security Prices. Thus, whilst Mr. Snyder's new index may be more suitable for his purpose, his old index is certainly much more suitable for mine.
+
+[^v1p61n1]: I believe that Marshall used to justify the use of the Wholesale Standard as a working substitute for a non-existent Consumption Standard on the ground that the omission of services tended to be balanced in its effect by the omission of manufactured goods. But the assumption of any exact balance between these two sources of error is, of course, highly precarious and unsatisfactory.
+
+[^v1p62n1]: Characteristically described by Edgeworth in his British Association Memorandum as "a compromise between all the modes and purposes—*the* method, if practical exigencies impose the condition that we must employ one method, not many methods . . . recommended by a jumble of heterogeneous and incommensurable considerations, like the celebrated resolution declaring the throne vacant after the flight of James II." (*op. cit.* p. 256).

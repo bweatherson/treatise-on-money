@@ -1,0 +1,111 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# A Classification of the Causes of a Disequilibrium in the Purchasing Power of Money {#ch-16}
+
+[258]{#v1p258 .pagenum}
+
+[Assume]{.smallcaps} a state of equilibrium in which the price-level corresponds to the cost of production, profits are zero, the cost of investment is equal to that of saving, and (if we are dealing with a member of an international system) the rate of foreign lending is equal to the foreign balance. Assume also if our community is a progressive one that the supply of money is being increased at the same steady rate as that of general output, e.g. (say) 3 per cent per annum. In what way can this state of equilibrium be upset?
+
+It follows from the Fundamental Equation of
+
+> Chapter 10,
+
+E I-S П =이이 ​that the Price-level of Output is wholly governed by the three factors: (i.) E, the volume of money-earnings of the factors of production, (ii.) O, the volume of current output, and (iii.) I – S, the relation between the volume of saving and the value of investment. Changes can only be effected, therefore, through one or other or all of these fundamental factors.
+
+Bearing this in mind, we can best classify the possible initiating causes of disturbance under three heads, which we may call respectively changes due to Monetary Factors influencing the effective supply of money[259]{#v1p259 .pagenum} for income purposes, changes due to Investment Factors, and changes due to Industrial Factors influencing the volume of output and the demand for money for income purposes.
+
+## I. Changes due to Monetary Factors {.unnumbered}
+
+A state of disequilibrium may be said to have been initiated by monetary factors, if we have:
+
+(i.) A change in the total quantity of money
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 259: reconstruct from the page image -->
+```
+which does not correspond to the secular
+trend in general economic activity; or
+```
+:::
+
+(ii.) A change in the proportion of the total quantity of money needed to satisfy the re-
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 259: reconstruct from the page image -->
+```
+quirements of Finance (i.e. the Financial
+Circulation), due to a change of financial
+```
+:::
+
+sentiment or activity or of financial values relatively to the price-level of output; or
+
+(iii.) A change in the requirements of the Industrial Circulation, owing to a change in the velocity
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 259: reconstruct from the page image -->
+```
+of the Income-deposits or of the Business-
+```
+:::
+
+deposits A or in the turnover of the Industrial Circulation corresponding to a given volume of Earnings, due to a change in the habits and
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 259: reconstruct from the page image -->
+```
+methods of the public or of the business
+world or to a change in the character (as
+distinct from the volume) of output.
+```
+:::
+
+Changes of any of these types mean that the supply of money available to entrepreneurs is no longer in equilibrium with the amount required by them to maintain the current income and output of the Factors of Production at their existing level. There will, therefore, be a tendency for a series of changes and adjustments to take place, of which a disturbance of the rate of investment is likely, as we shall see, to be the first stage.
+
+## II. Changes due to Investment Factors {.unnumbered}
+
+The market-rate of interest may come to diverge from the natural-rate on account of:
+
+A. A change in the market-rate, resulting from altered conditions in the loan market due to a
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 260: reconstruct from the page image -->
+```
+change in Monetary Factors, uncompensated
+by a change in the natural-rate.
+```
+:::
+
+B. A change in the natural-rate, occasioned by a change in the attractiveness of Investment or in that of Saving, uncompensated by a change
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 260: reconstruct from the page image -->
+```
+in the market-rate;
+```
+:::
+
+C. A change in the market-rate, occasioned by the necessity of maintaining equilibrium between the rate of Foreign Lending and the Foreign
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 260: reconstruct from the page image -->
+```
+Balance, uncompensated by a change in the
+natural-rate.
+```
+:::
+
+## III. Changes due to Industrial Factors {.unnumbered}
+
+There may be a change in the quantity of money demanded by entrepreneurs for the Industrial Circulation due to a change-away from the secular trend which we have already allowed for in our hypothetical conditions of equilibrium in the volume of Current Output or to a change in its Cost of Production, due either to an "induced" or to a "spontaneous" change (see p. 166 above) in the rate of earnings.
+
+These different types of disturbance can exist simultaneously with one another and they can tend to produce one another; but they are independent in the sense that their effects are superposable, the effect of one aggravating or counterbalancing the effect of another.
+
+Now it is the argument of this Treatise that disturbances to the pre-existing position of equilibrium due to changes of Type I. normally work themselves out via changes of Type II.; that disturbances due to[261]{#v1p261 .pagenum} changes of Type II., whether of category A, B, or C, tend to work themselves out via changes of Type III., though changes of Type II. B may also set up changes of Type I.; and that changes of Type III. finally establish a new position of equilibrium after a series of oscillations caused by their reacting on and interacting with a further series of changes of Type II.
+
+We will deal in some detail with these various types of disturbance in the following chapters. Changes of Type II. B, and changes of Type II. C where the external disequilibrium is due to changes either at home or abroad of Type II. B, and not of Type II. A, correspond, I think, to what is usually discussed under the designation of the Credit Cycle. We shall see that there is a certain appropriateness in this description, because in this case we have an oscillation about an unchanged position of equilibrium and not a transition from one position of equilibrium to another. On the other hand, the oscillation is not necessarily of a strictly cyclical type, and its characteristics shade off into the not very dissimilar characteristics of the oscillations which attend any monetary change, including a transition from one position of equilibrium to another.
+
+Spontaneous changes of Type III. need not be separately discussed, because when they occur their subsequent history will be the same as that of similar changes caused by prior changes of one of the other types. Nor do we need to introduce Changes due to Financial Factors as a separate type, since these, as we have seen in the previous chapter, operate either vid Type I. above by modifying the supply of money available for the Industrial Circulation, or via Type II. by modifying the attractiveness of new Investment or of Saving.

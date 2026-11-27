@@ -1,0 +1,272 @@
+---
+status: in-progress  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Fundamental Equations for the Value of Money {#ch-10}
+
+[133]{#v1p133 .pagenum}
+
+[The]{.smallcaps} Fundamental Problem of Monetary Theory is not merely to establish identities or statical equations relating (e.g.) the turnover of monetary instruments to the turnover of things traded for money. The real task of such a Theory is to treat the problem dynamically, analysing the different elements involved, in such a manner as to exhibit the causal process by which the price-level is determined, and the method of transition from one position of equilibrium to another.
+
+The forms of the Quantity Theory, however, on which we have all been brought up-I shall give an account of them in detail in Chapter 14-are but ill adapted for this purpose. They are particular examples of the numerous identities which can be formulated connecting different monetary factors. But they do not, any of them, have the advantage of separating out those factors through which, in a modern economic system, the causal process actually operates during a period of change.
+
+Moreover, they have a further fault, in that the standard, to which they apply, is neither the Labour Standard nor the Purchasing Power Standard, but some other, more or less artificial, standard, namely, either the Cash-Transactions Standard or the Cash-Balances Standard, as defined in Chapter 6 above. This is a serious fault, because it must be the two former[134]{#v1p134 .pagenum} standards which are our true quaesita. For the Labour Power of Money and the Purchasing Power of Money are fundamental in a sense in which price-levels based on other types of expenditure are not. Human effort and human consumption are the ultimate matters from which alone economic transactions are capable of deriving any significance; and all other forms of expenditure only acquire importance from their having some relationship, sooner or later, to the effort of producers or to the expenditure of consumers.
+
+I propose, therefore, to break away from the traditional method of setting out from the total quantity of money irrespective of the purposes on which it is employed, and to start instead for reasons which will become clear as we proceed with the flow of the community's earnings or money-income, and with its twofold division (1) into the parts which have been earned by the production of consumption-goods and of investment-goods respectively, and (2) into the parts which are expended on consumption-goods and on savings respectively.
+
+We shall find that, if the first of these divisions of the community's income is in the same proportion as the second, i.e. if the output measured in cost of production is divided between consumption-goods and investment-goods in the same proportion as expenditure is divided between current consumption and savings, then the price-level of consumption-goods will be in equilibrium with their cost of production. But if the proportionate divisions are not the same in the two cases, then the price-level of consumption-goods will differ from their cost of production.
+
+The price-level of investment-goods, on the other hand, depends on a different set of considerations, which we shall come to later.
+
+## (i.) The Fundamental Equations for the Value of Money {.unnumbered}
+
+Let $E$ be the total money-income or Earnings of the community in a unit of time, and $I'$ the part of it which has been earned by the production of investment-goods, so that $I'$ measures the cost of production of new investment and $E - I'$ the cost of production of the current output of consumption-goods.
+
+Further, let $S$ be the amount of Savings as defined above, so that $E - S$ measures the current expenditure of income on consumption-goods.
+
+Let us choose our units of quantities of goods in such a way that a unit of each has the same cost of production at the base date; and let $O$ be the total output of goods in terms of these units in a unit of time, $R$ the volume of liquid Consumption-goods and Services flowing on to the market and purchased by consumers, and $C$ the net increment of Investment, in the sense that $O = R + C$.
+
+Let $P$ be the price-level of liquid Consumption-goods, so that $P \cdot R$ represents the current expenditure on consumption-goods and $E \cdot \frac{C}{O}\ ({=}\ I')$ is the cost of production of new investment.
+
+Then, since the expenditure of the community on consumption goods is equal to the difference between its income and its savings, we have
+
+$$
+P \cdot R = E - S = \frac{E}{O}(R + C) - S = \frac{E}{O} \cdot R + I' - S;
+$$
+
+or
+
+$$
+P = \frac{E}{O} + \frac{I' - S}{R}, \tag{i.}
+$$
+
+which is the first of our Fundamental Equations.
+
+Let $W$ be the rate of earnings per unit of human effort (so that the inverse of $W$ measures the Labour Power of Money), $W_1$ the rate of earnings per unit [136]{#v1p136 .pagenum} of output, *i.e.* the rate of efficiency-earnings, and $e$ the coefficient of efficiency (so that $W = e \cdot W_1$).
+
+We can then re-write Equation (i.) in the forms:
+
+$$
+\begin{aligned}
+P &= W_1 + \frac{I' - S}{R} && \text{(ii.)} \\[1ex]
+  &= \frac{1}{e} \cdot W + \frac{I' - S}{R} && \text{(iii.)}
+\end{aligned}
+$$
+
+The price-level of consumption-goods (*i.e.* the inverse of the purchasing power of money) is made up, therefore, of two terms, the first of which represents the level of efficiency-earnings, *i.e.* the cost of production, and the second of which is positive, zero or negative, according as the cost of new investment exceeds, equals or falls short of the volume of current savings. It follows that the stability of the purchasing power of money involves the two conditions—that efficiency-earnings should be constant and that the cost of new investment should be equal to the volume of current savings.
+
+Thus the price-level, as determined by the first term, is upset by the fact that the division of the output between investment and goods for consumption is not necessarily the same as the division of the income between savings and expenditure on consumption. For workers are paid just as much when they are producing for investment as when they are producing for consumption; but having earned their wages, it is they who please themselves whether they spend or refrain from spending them on consumption. Meanwhile, the entrepreneurs have been deciding quite independently in what proportions they shall produce the two categories of output.
+
+The reader will observe that the price-level of consumption-goods is entirely independent of the price-level of investment-goods. Given the level of efficiency wages and the difference between the cost of new investment-goods (as distinguished from their [137]{#v1p137 .pagenum} selling price) and the volume of saving, the price-level of consumption-goods is unequivocally determined, quite irrespective of the price-level of investment-goods.
+
+This latter price-level depends, as we have stated above, on a different set of considerations, which we will examine in Section (iii.) of this Chapter. Meanwhile, if we may be allowed to assume the price-level of new investment-goods as given, we can obtain a formula as follows for the price-level of output as a whole.
+
+| Let $P'$ be the price-level of new investment-goods,
+|         $\Pi$ the price-level of output as a whole,
+| and $I\ ({=}\ P' \cdot C)$ the value (as distinguished from $I'$, the cost of production) of the increment of new investment goods.
+
+Then
+
+$$
+\begin{aligned}
+\Pi &= \frac{P \cdot R + P' \cdot C}{O} \\[1ex]
+    &= \frac{(E - S) + I}{O} \\[1ex]
+    &= \frac{E}{O} + \frac{I - S}{O}, && \text{(iv.)}
+\end{aligned}
+$$
+
+which is the second of our Fundamental Equations. As before, we can re-write Equation (iv.):
+
+$$
+\begin{aligned}
+\Pi &= W_1 + \frac{I - S}{O} && \text{(v.)} \\[1ex]
+    &= \frac{1}{e} \cdot W + \frac{I - S}{O}. && \text{(vi.)}
+\end{aligned}
+$$
+
+## (ii.) The Characteristics of Profit {.unnumbered}
+
+Next, let Q₁ be the amount of the profit (defined as above) on the production and sale of consumption-goods, and Q₂ the corresponding profit on investment-goods, and Q the total profit. Then[138]{#v1p138 .pagenum} Q₁=P.R-E.R 0 = E - S - (E - I') = I' - S; (vii.) and, since Q2 = I - I',
+
+> Q = Q1 + Q2
+
+= I - S.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 138: reconstruct from the page image -->
+```
+(viii.)
+```
+:::
+
+Thus the profits on the production and sale of consumption-goods are equal to the difference between the cost of new investment and savings, being negative when savings exceed the cost of new investment; and the total profits on output as a whole are equal to the difference between the value of new investment and savings, being negative when savings exceed the value of new investment.
+
+It follows from the above that we can re-write Equations (ii.) and (v.):
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 138: reconstruct from the page image -->
+```
+P = W₁ + R'
+```
+:::
+
+\+ Q1 Q
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 138: reconstruct from the page image -->
+```
+II = W₁ +
+(ix.)
+```
+:::
+
+(x.)
+
+These equations tell us that the price of consumption-goods is equal to the rate of earnings of the factors of production plus the rate of profits per unit of output of consumption-goods; and correspondingly with output as a whole.
+
+These conclusions are, of course, obvious and may serve to remind us that all these equations are purely formal; they are mere identities; truisms which tell us nothing in themselves. In this respect they resemble all other versions of the Quantity Theory of Money. Their only point is to analyse and arrange our material in what will turn out to be a useful way for tracing cause and effect, when we have vitalised them by the introduction of extraneous facts from the actual world.
+
+[139]{#v1p139 .pagenum}There is one peculiarity of profits (or losses) which we may note in passing, because it is one of the reasons why it is necessary to segregate them from income proper, as a category apart. If entrepreneurs choose to spend a portion of their profits on consumption (and there is, of course, nothing to prevent them from doing this), the effect is to increase the profit on the sale of liquid consumption-goods by an amount exactly equal to the amount of profits which have been thus expended. This follows from our definitions, because such expenditure constitutes a diminution of saving, and therefore an increase in the difference between I' and S. Thus, however much of their profits entrepreneurs spend on consumption, the increment of wealth belonging to entrepreneurs remains the same as before. Thus profits, as a source of capital increment for entrepreneurs, are a widow's cruse which remains undepleted however much of them may be devoted to riotous living. When, on the other hand, entrepreneurs are making losses, and seek to recoup these losses by curtailing their normal expenditure on consumption, i.e. by saving more, the cruse becomes a Danaid jar which can never be filled up; for the effect of this reduced expenditure is to inflict on the producers of consumption-goods a loss of an equal amount. Thus the diminution of their wealth, as a class, is as great, in spite of their savings, as it was before.
+
+Since the volume of the public's savings, plus the profits (or minus the losses) of entrepreneurs turning out liquid consumption-goods, is always exactly equal to the cost of production of investment-goods, does it follow that investment-goods must always sell at a price equal to their cost of production?
+
+No—for the reason that if investment-goods sell at a price above (or below) their cost of production, the resulting profit (or loss) to entrepreneurs producing investment-goods necessarily provides the difference between[140]{#v1p140 .pagenum} the selling price of the investment-goods, whatever this may be, and their actual cost of production. Thus whatever the price-level of investment-goods, the amount forthcoming for their purchase, out of current savings augmented by the profits or diminished by the losses on current production, will be exactly equal to their value.
+
+The question, what does determine the price of new investment-goods, we shall consider in a moment. Our present conclusion is, in the first place, that profits (or losses) are an effect of the rest of the situation rather than a cause of it. For this reason it would be anomalous to add profits to (or subtract losses from) income; for, in that case, savings could never fall off, however great the expenditure of the public on current consumption, and equally savings could never be increased by a reduced expenditure on consumption; provided merely that entrepreneurs were continuing to produce the same output of investment-goods as before.
+
+But, in the second place, profits (or losses) having once come into existence become, as we shall see (for this will be the main topic of several succeeding chapters), a cause of what subsequently ensues; indeed, the mainspring of change in the existing economic system. This is the essential reason why it is useful to segregate them in our Fundamental Equation.
+
+## (iii.) The Price-level of New Investment-goods {.unnumbered}
+
+When a man is deciding what proportion of his money-income to save, he is choosing between present[^v1p140n1] consumption[141]{#v1p141 .pagenum} and the ownership of wealth. In so far as he decides in favour of consumption, he must necessarily purchase goods for he cannot consume money. But in so far as he decides in favour of saving, there still remains a further decision for him to make. For he can own wealth by holding it either in the form of money (or the liquid equivalent of money) or in other forms of loan or real capital. This second decision might be conveniently described as the choice between
+
+hoarding" and "investing", or, alternatively, as the choice between "bank-deposits" and "securities "[^v1p141n1]
+
+There is also a further significant difference between the two types of decision. The decision as to the volume of saving, and also the decision relating to the volume of new investment, relate wholly to current activities. But the decision as to holding bank-deposits or securities relates, not only to the current increment to the wealth of individuals, but also to the whole block of their existing capital. Indeed, since the current increment is but a trifling proportion of the block of existing wealth, it is but a minor element in the matter.
+
+Now when an individual is more disposed than before to hold his wealth in the form of savings-deposits and less disposed to hold it in other forms, this does not mean that he is determined to hold it in the form of savings-deposits at all costs. It means that he favours savings-deposits (for whatever reason) more than before at the existing price-level of other securities. But his distaste for other securities is not absolute and depends on his expectations of the future return[142]{#v1p142 .pagenum} to be obtained from savings-deposits and from other securities respectively, which is obviously affected by the price of the latter and also by the rate of interest allowed on the former. If, therefore, the price-level of other securities falls sufficiently, he can be tempted back into them. If, however, the banking system operates in the opposite direction to that of the public and meets the preference of the latter for savings-deposits by buying the securities which the public is less anxious to hold and creating against them the additional savings-deposits which the public is more anxious to hold, then there is no need for the price-level of investments to fall at all. Thus the change in the relative attractions of savings-deposits and securities respectively has to be met either by a fall in the price of securities or by an increase in the supply of savings-deposits, or partly by the one and partly by the other. A fall in the price-level of securities is therefore an indication that the "bearishness of the public as we may conveniently designate, in anticipation of later chapters, an increased preference for savings-deposits as against other forms of wealth and a decreased preference for carrying securities with money borrowed from the banks—has been insufficiently offset by the creation of savings-deposits by the banking system or that the "bullishness of the public has been more than offset by the contraction of savings-deposits by the banking system. It follows that the actual price-level of investments is the resultant of the sentiment of the public and the behaviour of the banking system. This does not mean that there is any definite numerical relationship between the price-level of investments and the additional quantity of savings-deposits created. The amount by which the creation of a given quantity of deposits will raise the price of other securities above what their price would otherwise have been depends on the shape of the[143]{#v1p143 .pagenum} public's demand curve for savings-deposits at different price-levels of other securities.[^v1p143n1]
+
+There may also be the case, as we shall see in Chapter 15, where "two opinions" develop between different schools of the public, the one favouring bank-deposits more than before and the other favouring securities. In this case the result depends on the willingness of the banking system to act as an intermediary between the two by creating bank-deposits, not against securities, but against liquid short-term advances.
+
+Without forgetting that we are dealing with a case of multiple equilibrium in which each element affects every other element more or less, and, without anticipating unduly the subject-matter of Chapter 15, we may sum up the matter thus.
+
+The price-level of investments as a whole, and hence of new investments, is that price-level at which the desire of the public to hold savings-deposits is equal to the amount of savings-deposits which the banking system is willing and able to create.\*
+
+On the other hand—as we have already seen—the price-level of consumption-goods, relatively to the cost of production, depends solely on the resultant of the decisions of the public as to the proportion of their incomes which they save and the decisions of the entrepreneurs as to the proportion of their production which they devote to the output of investment-goods—though both of these decisions, and particularly the latter, may be partly influenced by the price-level of investment-goods.
+
+It follows that the price-level of output as a whole and the amount of total profit depend on all four factors (1) the rate of saving, (2) the cost of new[^v1p143n2] BK.[144]{#v1p144 .pagenum} ПI A TREATISE ON MONEY investment, (3) the "bearishness" of the public, (4) the volume of savings-deposits; or, if you like, on the two factors (1) the excess of saving over cost of investment, and (2) such excess of bearishness on the part of the public as is unsatisfied by the creation of deposits by the banking system.
+
+Thus given the rate of new investment and the cost of production, the price-level of consumption-goods is solely determined by the disposition of the public towards "saving". And given the volume of savings-deposits created by the banking system, the price-level of investment-goods (whether new or old) is solely determined by the disposition of the public towards "hoarding "[^v1p144n1] money.
+
+I hope I have made clear the distinction between the two types of decision which the earning and wealth-owning public is being constantly called on to make. But however clear we may be about the distinction, it is nevertheless difficult to keep the causes and the results of the two types of decision disentangled, since they act and react on one another in a most perplexing way. For the amount of saving and the amount of investment, and consequently the difference between them, partly depend on the price-level of investment-goods relatively to their cost of production; and at the same time the attitude of the public towards savings-deposits and other securities respectively may be partly influenced by expectations as to the price-level of consumption-goods relatively to their cost of production. In particular, a change in the disposition of the public towards securities other than savings-deposits, uncompensated by action on the part of the banking system, will be a most potent factor affecting the rate of investment relatively to saving and a cause of disturbance, therefore, to the purchasing power of money.
+
+[145]{#v1p145 .pagenum}Nevertheless, although these factors react on one another, the excess-saving factor and the excess-bearish factor[^v1p145n1] (as perhaps we may call them) are independent in the sense that any degree, positive or negative, of the one is compatible in appropriate attendant circumstances with any degree, positive or negative, of the other.
+
+Before leaving this section it may be well to illustrate further the conclusion stated above, that a fall in the price of consumption-goods due to an excess of saving over investment does not in itself if it is unaccompanied by any change in the bearishness or bullishness of the public or in the volume of savings-deposits, or if there are compensating changes in these two factors-require any opposite change in the price of new investment-goods. For I believe that this conclusion may be accepted by some readers with difficulty.
+
+It follows from the fact that, on the above assumptions, the total value of the investment-goods (new and old) coming on to the market for purchase out of current savings is always exactly equal to the amount of such savings and is irrespective of the current output of new investment-goods. For if the value of the new investment-goods is less than the volume of current savings, entrepreneurs as a whole must be making losses exactly equal to the difference. These losses, which represent a failure to receive cash up to expectations from sales of current output, must be financed, and the non-receipt of the expected cash receipts must be somehow made good. The entrepreneurs can only make them good either by reducing their own bank-deposits or by selling some of their other capital assets. The bank-deposits thus released and the securities thus sold are available for, and are exactly equal to, the excess of current savings over the value of new investment.
+
+[146]{#v1p146 .pagenum}In the more general case where the public sentiment towards securities or the volume of savings-deposits is changing, then if the extent to which the entrepreneurs have recourse to the expedient of releasing bank-deposits plus the increase in savings-deposits allowed by the banking system just balances the increase in the desire of the public to employ their resources in bank-deposits, there is no reason for any change in the price of securities. If the former is in excess of the latter, the price of securities will tend to rise; and if the latter is in excess of the former, the price of securities will tend to fall.
+
+## (iv.) The Relation of the Price-level to the Quantity of Money {.unnumbered}
+
+The reader will have perceived by now that the relationship of the purchasing power of money (or price-level of consumption-goods) and of the price-level of output as a whole to the quantity of money and the velocity of circulation is not of that direct character which the old-fashioned quantity equations, however carefully guarded, might lead one to suppose.
+
+If we assume that banking habits and practices are unchanged, the requirements of the Cash-Deposits are mainly determined by the magnitude of the earnings bill, i.e. by the product of the rate of earnings and the volume of output; and the requirements of the Savings-Deposits are mainly determined by the bearishness of the public's disposition taken in conjunction with the price-level of securities. Or putting it the other way round, given the total quantity of money, only those combinations of the rate of earnings, the volume of output and the price-level of securities are feasible which lead to the aggregate requirements of money being equal to the given total.
+
+This means, indeed, that in equilibrium-i.e. when the factors of production are fully employed, when the public[147]{#v1p147 .pagenum} is neither bullish nor bearish of securities and is maintaining in the form of savings-deposits neither more nor less than the "normal" proportion of its total wealth, and when the volume of saving is equal both to the cost and to the value of new investments—there is a unique relationship between the quantity of money and the price-levels of consumption-goods and of output as a whole, of such a character that if the quantity of money were double the price-levels would be double also.
+
+But this simple and direct quantitative relationship is a phenomenon only of equilibrium as defined above. If the volume of saving becomes unequal to the cost of new investment, or if the public disposition towards securities takes a turn, even for good reasons, in the bullish or in the bearish direction, then the fundamental price-levels can depart from their equilibrium values without any change having occurred in the quantity of money or in the velocities of circulation. It is even conceivable that the cash-deposits may remain the same, the savings-deposits may remain the same, the velocities of circulation may remain the same, the volume of monetary transactions may remain the same, and the volume of output may remain the same; and yet the fundamental price-levels may change.
+
+Such an exact balance is, of course, only a theoretical possibility. In the actual world a change in anything is likely to be accompanied by some change in everything else. But even so the degrees of change in the quantity of money, the velocities of circulation, and the volume of output will not be related in any definite or predictable ratio to the degrees of change in the fundamental price-levels. Indeed this is notoriously the case at the acute phases of a credit cycle.
+
+There are, of course, various possible assumptions as to the effect of profits and losses on the amount of the Business-deposits maintained by entrepreneurs, on[148]{#v1p148 .pagenum} which a change in the fundamental price-levels could not occur without some change in the monetary factors. The theoretical possibility mentioned above—and given, avowedly, as an extreme case for the sake of emphasising the essence of the argument—only holds good if entrepreneurs are solely influenced by their costs of production in deciding what amount of Business-deposits to maintain.
+
+If, for example, entrepreneurs were to treat their windfall profits or losses exactly in the same way as though they were regular personal income, when they are deciding what influence the receipt of profits or the incurring of losses ought to have on the volume of their bank-deposits, a rise in the price-level due to an increase in the second term of the Fundamental Equation would require as great an increase in the quantity of money (or equivalent change in other monetary factors) as would a rise due to an increase in the first term. In fact this is not likely to be the case. In fact, the receipt and disbursal of profits will be likely if it involves any material change in the balances held to involve a less holding of balances than would an equal increase in the receipt and disbursal of incomes—at any rate, over the short period.
+
+Moreover, even though the ultimate recipients of profits, e.g. the individual shareholders, may treat their receipt like income in spite of their not belonging to true income-deposits, yet now that the great bulk of business and industry is organised in the form of joint-stock companies (and the same thing was probably true to a large extent even in the days of partnerships), windfall profits are not disbursed to individual accounts, as most incomes are, at weekly, monthly, or quarterly periods, but at much longer intervals and with a much greater time-lag after they have been gained. Not only will an interval of at least half a year usually elapse, but a large part of exceptional profits will often or generally be placed to reserve[149]{#v1p149 .pagenum} or withheld from the individual shareholder in one way or another especially, for example, in the United States. Meanwhile profits are more likely to be used to pay off bank loans than to be held as current cash, and the volume of business-deposits will be primarily determined, as we began by assuming, by the business costs of production.
+
+One other matter we may note in passing. We shall see in later chapters that a change in the price-level, due to the second term of the Fundamental Equation, sets up tendencies towards a subsequent increase in the first term. As these tendencies develop, a given rise in the price-level will require a larger volume of cash-balances to support it than when the rise was wholly due to an increase in the second term. The fact that a change in the price-level, due to the first term of the Fundamental Equation, involves a larger change in monetary factors than an equal change due to the second term, accompanied by the fact that change generally begins with the second term and then spreads to the first term, will be found to be a part of the explanation why certain types of price-changes tend to kill themselves as they proceed and to set up a reaction in the opposite direction.
+
+In the case of equilibrium, where I = I' = S, we can express our conclusions in terms of the usual monetary factors as follows.
+
+If M₁ is the total of the Income-deposits and V₁ their velocity of circulation, we have E = M₁V1; for V₁ is, by definition (see p. 44 above), the ratio of the money-income (E) of the community per unit of time to M₁, the amount of the income-deposits.
+
+When I = I' =S, we can, therefore, re-write our equations: = M₁V₁ 0
+
+If we wish to relate P to M, the total quantity of money,[150]{#v1p150 .pagenum} we can proceed as follows: Let M[^v1p150n1], M2, and M. be the totals of the income-deposits, the business-deposits, and the savings-deposits respectively, and M that of the total deposits, so that M = M₁ + M2 + M3. Therefore
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 150: reconstruct from the page image -->
+```
+PV₁(M - M - M₃)
+```
+:::
+
+0
+
+Let w be the proportion of the cash - deposits to the total deposits and V the average velocity of the cash-deposits where V₁ and V₂ are the velocities of the income-deposits and of the business-deposits respectively, so that M₁ + M₂ = ωM,
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 150: reconstruct from the page image -->
+```
+M₁V1 + M.V2 =w.M.V;
+```
+:::
+
+M₁ = M M₁V₁ = M
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 150: reconstruct from the page image -->
+```
+w(V2 – V)
+Va - V₁
+```
+:::
+
+2 1
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 150: reconstruct from the page image -->
+```
+WV₁(V2 – V)
+V2 - V₁
+```
+:::
+
+1 then and so that P=
+
+The equation
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 150: reconstruct from the page image -->
+```
+P. O = M₁V₁
+```
+:::
+
+MwV₁(V2 - V) O V-V evidently bears a family relationship to Professor Irving Fisher's familiar equation
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 150: reconstruct from the page image -->
+```
+P.T=M. V,
+```
+:::
+
+except that O represents current output whereas T is the volume, not of output, but of transactions, and that M₁, V₁ represent the income-deposits and their velocity, whereas M, V are the cash-deposits and their velocity.¹
+
+[^v1p140n1]: If entrepreneurs producing investment-goods are spending part of their profits on consumption, this must necessarily mean that entrepreneurs producing liquid consumption-goods will have an extra profit accruing to them available for the purchase of investment-goods; so that the net result is the same as if the entrepreneurs producing investment-goods were spending these profits on the purchase of investment-goods.
+
+[^v1p141n1]: It is difficult to decide what is the most convenient exploitation of existing non-technical language for exact technical meanings. Unfortunately I have already had to use the terms "hoarding" and "investing with meanings different from the above, for I have defined "hoards" (pp. 128–9) to mean stocks of liquid consumption-goods, and "investing " (p. 126) to mean, not the purchase of securities by members of the public, but the act of the entrepreneur when he makes an addition to the capital of the community. I shall, therefore, use the second set of terms in what follows.
+
+[^v1p143n1]: The rate of interest offered by the banking system on savings-deposits also comes in, of course, as a factor influencing their relative attractiveness.
+
+[^v1p143n2]: I am ignoring here the complications, which do not affect the essence of the argument, arising out of the possibility of transferences between the savings-deposits and the cash-deposits. We shall come to these later.
+
+[^v1p144n1]: Using this term, for once, to mean their scale of preference for savings-deposits and other securities at different price-levels of the latter.
+
+[^v1p145n1]: I.e. bearishness on the part of members of the public which is not balanced by increased credit creation by the banking system.
+
+[^v1p150n1]: We shall consider further Professor Fisher's type of Quantity Equation in Chapter 14.

@@ -1,0 +1,59 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "A Treatise on Money"
+  subtitle: "Volume I: The Pure Theory of Money"
+  author: "John Maynard Keynes"
+  date: "1930"
+  date-format: "YYYY"
+  chapters:
+    - index.qmd
+    - text/preface.qmd
+# BEGIN GENERATED CHAPTERS
+    - part: "Book I. The Nature of Money"
+      chapters:
+        - text/vol1/ch01.qmd
+        - text/vol1/ch02.qmd
+        - text/vol1/ch03.qmd
+    - part: "Book II. The Value of Money"
+      chapters:
+        - text/vol1/ch04.qmd
+        - text/vol1/ch05.qmd
+        - text/vol1/ch06.qmd
+        - text/vol1/ch07.qmd
+        - text/vol1/ch08.qmd
+    - part: "Book III. The Fundamental Equations of Money"
+      chapters:
+        - text/vol1/ch09.qmd
+        - text/vol1/ch10.qmd
+        - text/vol1/ch11.qmd
+        - text/vol1/ch12.qmd
+        - text/vol1/ch13.qmd
+        - text/vol1/ch14.qmd
+    - part: "Book IV. The Dynamics of the Price-Level"
+      chapters:
+        - text/vol1/ch15.qmd
+        - text/vol1/ch16.qmd
+        - text/vol1/ch17.qmd
+        - text/vol1/ch18.qmd
+        - text/vol1/ch19.qmd
+        - text/vol1/ch20.qmd
+        - text/vol1/ch21.qmd
+# END GENERATED CHAPTERS
+
+number-sections: true
+number-depth: 1
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 2
+    reference-location: margin
+    html-math-method: mathjax
+
+filters:
+  - scripts/pagenum.lua

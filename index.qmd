@@ -1,0 +1,37 @@
+# About This Edition {.unnumbered}
+
+This is a digital edition of John Maynard Keynes, *A Treatise on Money*, first
+published in two volumes in 1930 (London: Macmillan; New York: Harcourt, Brace
+and Company). Volume I is *The Pure Theory of Money*; Volume II is *The
+Applied Theory of Money*.
+
+## Source
+
+The text is based on the HathiTrust scans of the 1930 Harcourt, Brace issue
+held by the University of California
+([v.1](https://hdl.handle.net/2027/uc1.32106012042997),
+[v.2](https://hdl.handle.net/2027/uc1.32106012043003)). That issue was printed
+in Great Britain by R. & R. Clark of Edinburgh, whom Keynes thanks in the
+Preface as the printers of the book, so it appears to share its setting of type,
+and its pagination, with the Macmillan first edition.
+The starting point was the Google OCR of those scans. Volume I has been
+corrected page by page against the page images, with the equations, tables
+and diagrams reset.
+
+## Conventions
+
+- Numbers in grey brackets, like [23]{.pagenum}, mark where each page of
+  the 1930 edition begins, so that references to the original pagination
+  can be followed.
+- Keynes's spelling, punctuation and capitalisation are kept.
+- Keynes numbered his chapters continuously across the two volumes, and that
+  numbering is used here. Sections within chapters keep his lower-case roman
+  numerals.
+- Footnotes are Keynes's own unless marked as editorial.
+- Keynes's algebraic symbols are set as mathematics ($E$, $I'$, $W_1$, $\Pi$),
+  and his equation labels (i.), (ii.), ... are kept.
+
+## Status
+
+Volume I (Books I–IV) is complete and proofread against the 1930 scans.
+Volume II is in preparation.

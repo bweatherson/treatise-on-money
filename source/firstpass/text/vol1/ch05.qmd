@@ -1,0 +1,154 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Plurality of Secondary Price-Levels {#ch-5}
+
+[65]{#v1p65 .pagenum}
+
+[The]{.smallcaps} pioneer in distinguishing the different types of price-levels from one another was Edgeworth. The first thorough Classification of Index-Numbers of Prices was that prepared by him in his Memoranda for the British Association (1887 to 1889), which still remain the most important discussions of this matter. He there distinguishes six leading types—the Capital Standard, the Consumption Standard, the Currency Standard, the Income Standard, the Indefinite Standard and the Production Standard. Nearly forty years later (Economic Journal, vol. xxxv. (1925) p. 379) Edgeworth classified index-numbers into three leading types-Index-Numbers representing Welfare, Unweighted Index-Numbers and the Labour Standard. Of these three categories the first and third correspond to variants of the Consumption and Earnings Standards as defined above; and the second, in respect of which I have a fundamental difference of opinion with Edgeworth, will be dealt with in the second section of Chapter 6.
+
+But in addition to these fundamental price-levels, we have a plurality of secondary price-levels corresponding, not to the general purchasing power of money over consumption as a whole or over effort as a whole, but to its purchasing power for special purposes; as, for example, the purchasing power of money over staple commodities at wholesale, or over bonds and[66]{#v1p66 .pagenum} shares, and so forth. Further, in addition to these partial but more or less generalised price-levels, there are also a number of subsidiary price-levels, useful for particular purposes or as component parts in building up the more generalised price-levels. Amongst the most valuable of these for practical purposes are those which are now being compiled with increasing accuracy and completeness for particular trades and services; as, for example, the indexes of sea-freights, of railway charges, of cotton textiles, of woollen textiles, of building materials, of iron and steel goods, of chemicals, of electric power, of cereals, of poultry and dairy produce, and so forth. It may be by the appropriate combination of sub-indexes of this type that there will be built up the Consumption Standard of the future for the measurement of General Purchasing Power, rather than by combining, as Mr. Snyder has done in default of better material, other existing indexes of a more general type, such as the Wholesale Index and the Wages Index.
+
+Amongst the standards other than the Consumption Standard dealt with in Chapter 4, and the Currency Standards which we shall treat in Chapter 6, two stand out as being of sufficient importance to deserve separate mention, namely:
+
+## (i.) The Wholesale Standard {.unnumbered}
+
+(ii.) The International Standard.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 66: reconstruct from the page image -->
+```
+(i.) THE WHOLESALE STANDARD
+```
+:::
+
+This price-level is made up of the prices of basic commodities at wholesale. Sometimes they are divided into the two groups, foods and materials; sometimes into the groups, agricultural and nonagricultural. It is based, almost entirely, on the prices of raw materials, in various stages of completion, either of manufacture or position, on their journey through the productive process to the consumer; that is[67]{#v1p67 .pagenum} to say, it roughly corresponds to the price-level of what in subsequent chapters we shall call working capital, i.e. of unfinished goods.
+
+The older wholesale index-numbers were either unweighted, all the principal basic commodities being treated as of equal importance, or at best roughly weighted, wheat for example being reckoned two or three times as important as tin, whereas its real relative importance is perhaps ten times or more. More recently, however, the best official index-numbers have been elaborately and scientifically weighted, on the basis of the relative importance of different articles in the national economy as indicated by the Census of Production. The culmination of these improvements up to the present is to be found in the excellent wholesale index of the United States Bureau of Labour, which, since its latest revision (September 1927), is based on 550 individual commodities scientifically weighted.
+
+Nearly all the early index-numbers such as Jevons's, Soetbeer's, Sauerbeck's and the Economist's—were of the wholesale type; mainly because this was, formerly, the only type for the compilation of which adequate statistics were forthcoming over a series of years. Since no other index-numbers were available, these were accepted without much qualification, both in popular and in learned discussions of Monetary Problems, as indicative of "the value of money". Most of us were brought up to employ such index-numbers as Sauerbeck's or the Economist's much too light-heartedly, and without sufficient warning that, while there might be nothing better available, nevertheless the actual divergences between these indexes and the Purchasing Power of Money might prove to be, if we could calculate them, of very great significance both theoretical and practical. This light-heartedness was much encouraged by the doctrine, fallacious in my opinion, put into currency[68]{#v1p68 .pagenum} under distinguished authority, to the effect that, for reasons of theoretical statistics, any index-number, which embraced a fairly wide range of independent price quotations, would work out in practice to much the same results as any other, and that it was, therefore, unnecessary to trouble with a variety of price-levels. This attitude has sunk so deep into popular economics that it still prevails widely and is the source of a good deal of misunderstanding. I deal with what I believe to be its errors in the second section of Chapter 6.
+
+The reasons for possible discrepancies between the Wholesale Standard and the Consumption Standard are of two quite distinct kinds, which in the interests of a much later stage of our argument—it will be useful to disentangle here. These two standards may fluctuate differently either because the goods of which the former takes account in an unfinished state are different, or are accounted for in different proportions, from the goods of which the latter takes account in a finished state; or because the unfinished goods considered by the former correspond in price by anticipation to finished goods existing at a different date from the finished goods considered by the latter.
+
+As regards the varying importance of different objects of expenditure for the Wholesale and Consumption Standards respectively, it is evident-apart from other discrepancies in weighting - that the former ignores personal services and most of the costs of marketing and all that part of consumption which is derived from the enjoyment of fixed consumption capital (as, for example, house-room) into the cost of which the rate of interest enters as an important constituent; whereas these items account between them for a large proportion of the consumer's expenditure. There is, therefore, no reason in the world why, over long periods, we should expect them to move together.
+
+[69]{#v1p69 .pagenum}Moreover, there is a good reason for expecting a Wholesale Index to fluctuate more violently than a Consumption Index, inasmuch as the former is more influenced by the prices of highly specialised items, whereas the latter takes more account of relatively unspecialised services, such as transport and marketing. For example, the prices of agricultural products to the farmer vary much more widely than the prices of the same products, which include transport and marketing charges, to the consumer.[^v1p69n1]
+
+Over short periods there is the additional reason for discrepancies between the fluctuations of the Wholesale Standard and the Consumption Standard, that unfinished goods, which are not available for consumption, have no value except what is derived from their prospective value as constituents of finished goods, and therefore reflect, not to-day's value for finished goods, but their anticipated value at the date when there will have been time to complete the process of finishing the goods which are now unfinished. That the wholesale index-number is governed by the anticipated level of the consumption index-number of some subsequent date will be found to have practical importance when we reach the discussion of the credit cycle.
+
+## (ii.) International Standards {.unnumbered}
+
+There are in the modern economic world a number of articles of international trade which flow freely between one country and another, freight charges, tariffs and other obstacles being not sufficient to prevent this flow. For each country there is an index, which we may call its International Index, made up in practice of the principal standardised commodities, mainly raw materials, in which there is an international[70]{#v1p70 .pagenum} market, weighted by reference to their importance in the trade of the country in question. A complete version of this index-number would, of course, also include manufactured articles such as cotton piece-goods, which are the subject of international trade on an important scale. This Index corresponds, in the case of any given country, to what it is now usual to call the Unsheltered Price-Level.
+
+Now, after allowances for tariffs and costs of transport, the price of every constituent of an International Index must be the same for all countries if they are reduced to terms of the same currency. Subject, therefore, to corrections for changes in tariffs and costs of transport, fluctuations in the ratio of any international index expressed in terms of the prices of one country to the same index expressed in terms of the prices of another country must correspond closely to fluctuations in the rates of exchange between the currencies of the two countries. That is to say, the rates of foreign exchange between currencies must be at a parity with the comparative purchasing powers of those currencies over the staple commodities of International Trade.
+
+We must not, however, overlook the fact that the corrections required for tariffs and costs of transport may be very substantial over a period of time, even in the case of articles which we think of as having, beyond question, an international market. The following table for the seventeen years 1896–1913, based on statistics collected by Mr. F. C. Mills (The Behaviour of Prices, Section II.), exhibits this very clearly:
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 70: reconstruct from the page image -->
+```
+[TABLE
+```
+:::
+
+> [71]{#v1p71 .pagenum}CHANGE IN PRICES IN 1913 AS COMPARED WITH 1896 RELATIVELY
+
+> TO THE CHANGE IN GREAT BRITAIN 1
+
+> Great Britain. United States. Germany.
+
+France.
+
+> Wheat
+
+> Potatoes
+
+> 100
+
+112 104
+
+> 100
+
+> 186
+
+> 157
+
+97
+
+> 188
+
+Raw Sugar
+
+100 86 89
+
+> Raw Cotton
+
+> 100
+
+> 101
+
+> 100
+
+> 101
+
+> Pig-iron.
+
+> 100
+
+91
+
+> Bituminous Coal
+
+> 100
+
+97 75
+
+> 108
+
+> 111
+
+> Petroleum
+
+> 100
+
+> 164
+
+> 141
+
+> Wool
+
+> 100
+
+> 102 Hides 100 103 Coffee 100 248 172
+
+A few of these figures are probably erroneous and not strictly comparable. In the case of potatoes, which enter dubiously into international trade, the British figure may have been heavily influenced by transient circumstances of crop or season. But the broad lessons of the table are evident. Raw materials, such as cotton, wool and hides, which are not subjected to tariffs, and travel easily, maintain their international parities very accurately. But the prices of many other important commodities, such as wheat and pig-iron, are capable of sustaining a markedly discrepant trend in different countries.
+
+Nevertheless, when there are marked differences between the movements of the Purchasing Power of Money within a country and those of its International Price-Level, this is likely to be a matter of importance for the interpretation of the monetary equilibrium and price movements of the locality. At the date at which I write this chapter (1927), one of the most interesting monetary phenomena of the day is the general tendency for the International Price-Levels to[^v1p71n1] fall[72]{#v1p72 .pagenum} relatively to the Index of the local Purchasing Power of Money in a great many countries.
+
+A further phenomenon of considerable significance for economic interpretation is the movement for any country of that part of its International Price-Level which enters into its trade as imports relatively to that part which enters as exports. The ratio between these movements yields a derivative index of the relative prices of Exports and Imports or, as we may express it, of the Terms of Trade. It measures the quantity of home goods which have to be offered in order to obtain a unit of foreign goods. This Index is peculiarly exposed, as Professor Bowley has shown, to the difficulties of changing composition due to the frequent and rapid fluctuations in the proportions in which given classes of goods are exported or imported. It was first introduced in Giffen's calculations for the Board of Trade (Parl. Papers, 1878–79, 2247, and subsequent years).[^v1p72n1]
+
+The Purchasing Power Parity Theory of the Foreign Exchanges, which has been much discussed in recent years, is in its purest form no more than a re-statement of the proposition given above to the effect that the rates of foreign exchange between two currencies move in the same way as the ratio of an International Index expressed in the prices of one country to the same Index expressed in the prices of the other country.
+
+This is, indeed, little more than a truism, which might not have received so much attention as it has, even supported by Professor Cassel's authority, if it had not been extended illegitimately in my opinion—to the Purchasing Power of Money itself. Since the prices of imports and exports react on other prices, there[73]{#v1p73 .pagenum} will generally be some correlation between large changes in a country's International Standard and changes in its Consumption Standard. But there is no justification, even in the long run, for any precise, necessary or immediate relationship between changes in the rate of exchange of the currencies of two countries and the changes in their Consumption Standards relatively to one another. To suppose that there is overlooks the possibility of a change in the Terms of Trade.
+
+The prestige of the Purchasing Power Parity Theory, as being something more than a truism, has depended, not so much on the somewhat crude theory underlying it, as on the supposed verifications which have followed from applying it to some of the most familiar national index-numbers.[^v1p73n1] But these apparent verifications are explicable by the fact that many of the most old-established wholesale index-numbers are mainly composed of the staple commodities of international trade, for the intelligible reason that it is precisely for these commodities that satisfactory price quotations are most easily obtainable over a long series of years. If they were entirely composed of such articles, and if the systems of weighting were the same in each case, the verifications would be as nearly as possible perfect. For the Purchasing Power Parity Theory is true, not only of an index of the articles which enter into international trade, but also if it is applied to the price of each one of these articles taken separately, provided allowance be made for changes in the costs of transport, etc. Since, however, these index-numbers generally include[^v1p73n2] two[74]{#v1p74 .pagenum} or three commodities which do not enter freely into international trade, and since the systems of weighting and the grades and qualities of the selected articles are various, there has been just that degree of discrepancy in the "verifications" to make the Theory seem prima facie interesting.
+
+Where, on the other hand, the comparison is really made on the basis of the Purchasing Power of Money in different countries, then the Purchasing Power Parity Theory of the Foreign Exchanges is not borne out by the recorded facts. I used to think this Theory more interesting than I think it now. It now seems to me that the really significant matter for discussion in this connection is the much more complicated problem of the International Diffusion of Price-Levels between one country and another. Professor Cassel's most recent applications of his theory to current events seem to me to be vitiated by his underlying assumption that the terms of trade do not change; whereas the fact that they can do so—as the result, for example, of variations in the rate of foreign investment is, as we shall see in Chapter 21, one of the greatest difficulties in the way of the maintenance of a country's external equilibrium.
+
+It is evident that the common practice of publishing various versions of Index-Numbers which are popularly described as Index-Numbers of Prices without sufficient further qualification may be dangerously misleading. Professor Cassel himself has come near to being misled, in my opinion, by applying conclusions true of a particular type of price-level, namely, what I have called International Price-Levels, beyond their appropriate field. At the[^v1p74n1] time[75]{#v1p75 .pagenum} of Great Britain's return to the Gold Standard the Treasury and the Bank of England were led to the false conclusion that, because the Wholesale Index, which was almost the same thing as the British International Index, was moving rapidly into adjustment as an International Index necessarily must—with the movement of the gold exchanges, therefore the same thing was true of "prices generally". Moreover, students of the Theory of the Credit Cycle, and, indeed, of all those parts of Economic Theory which deal with short-period phenomena, have sometimes, by overlooking the temporary divergences between price-levels which in the long run are likely to move together, assumed away the very facts which it is the task of such a theory to investigate.
+
+Nevertheless the enormous increase since the War in the variety of price-levels for which index-numbers are being compiled, and the greater adequacy of the statistical data on which they are based, are gradually destroying the popular conception that an Index-Number of Prices, such as Sauerbeck's Index or the Economist's Index, can be used to furnish more or less satisfactorily an index of the value of money in all sorts of contexts, different from that for which it was expressly compiled. The duty of official Statistical Departments should be, I think, firstly to prepare a really good Index of the Purchasing Power of Money, and secondly to multiply the number and variety of the specialised secondary and sub-Indexes which they compile and publish (preferably with the assistance of trade bodies and trade experts), so as to render it as easy as possible to build up by various combinations of these sub-indexes more complex indexes appropriate to the particular purpose or inquiry on hand.
+
+[^v1p69n1]: Cf. my review of "Inter-relationships of Supply and Prices" by G. F. Warren and F. A. Pearson, in the Economic Journal (1929), p. 92.
+
+[^v1p71n1]: I.e. if the price of a commodity has risen 10 per cent in Great Britain within this period and 20 per cent in the United States, our index above shows 109 for the U.S., i.e. 120/110.
+
+[^v1p72n1]: For discussions of this Index in the case of Great Britain vide Bowley, Economic Journal, vol. xiii. p. 628; Keynes, Economic Journal, vol. xxii. p. 630, vol. xxxiii. p. 476; Beveridge, Economica, Feb. 1924, p. 1; Robertson, Economic Journal, vol. xxxiv. p. 286; Taussig, Economic Journal, vol. xxxv. p. 1.
+
+[^v1p73n1]: I have given some examples in my Tract on Monetary Reform, pp. 99–106.
+
+[^v1p73n2]: The amount of the error introduced by different systems of weighting, where local wholesale indexes are employed, has been discussed by Professor Bowley in his International Comparison of Price Changes and his Comparative Price Index-Numbers for Eleven Principal Countries (London and Cambridge Economic Service, Special Memoranda, No. 19, July 1926, and No. 24, July 1927).
+
+[^v1p74n1]: For a fuller discussion of this Theory vide my Tract on Monetary Reform, pp. 87 et seq. See also Cassel's Money and Foreign Exchange after 1914, and Dr. Keilhau, Economic Journal, vol. xxxv. (1925) p. 221.

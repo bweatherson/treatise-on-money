@@ -1,0 +1,43 @@
+# --- Page scans and images: never commit these -------------------------
+# HathiTrust/Google scans must not be re-hosted. This blocks image files
+# anywhere in the project. If you ever do want an image in the book (e.g. a
+# redrawn diagram), add it deliberately with `git add -f path/to/file`.
+*.png
+*.PNG
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.tif
+*.TIF
+*.tiff
+*.TIFF
+*.gif
+*.GIF
+*.webp
+*.bmp
+*.jp2
+*.heic
+
+# PDFs of the scans (each page is an image)
+*.pdf
+*.PDF
+
+# --- Downloaded source material ------------------------------------------
+# Google's OCR, the PDFs, word boxes and extracted page images
+source/zips/
+source/pdf/
+source/bbox/
+source/pages/
+source/v1/
+source/v2/
+
+# --- Build output ----------------------------------------------------------
+_book/
+.quarto/
+*_files/
+__pycache__/
+.DS_Store
+
+/.quarto/
+**/*.quarto_ipynb

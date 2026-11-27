@@ -1,0 +1,137 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Currency Standards {#ch-6}
+
+[76]{#v1p76 .pagenum}
+
+## (i.) The Cash-Transactions Standard and the Cash-Balances Standard {.unnumbered}
+
+[The]{.smallcaps} new Fundamental Equation, which I shall propound in Chapter 10, leads up, as it should, to the Purchasing Power of Money. The Quantity Equations which have been in use hitherto do not, however, do so. They refer, as we shall see in Chapter 14, to Price-Levels which weight different articles, not in proportion to their importance to consumers, but in proportion to their importance in connection with the volume either of cash-transactions or of cash-balances-two types of Currency Standard, as they may be termed, which we shall call respectively the Cash-Transactions Standard and the Cash-Balances Standard.
+
+These Currency Standards must necessarily differ from the Purchasing Power of Money, because the relative importance of different articles as objects of monetary transactions is not the same as their relative importance as objects of consumption. It is evident that the systems of weighting appropriate to a Consumption Standard and to a Currency Standard respectively can differ materially from one another. An object of expenditure which passes straight from the original producer to the ultimate consumer, such as personal services for example, gives rise to a less volume cH.[77]{#v1p77 .pagenum} 6 77 CURRENCY STANDARDS These of monetary transactions than an object of equal value which passes through many hands and through many stages of production, each of which involves a monetary transaction, before it reaches the consumer. two objects of expenditure would, therefore, be weighted equally for the purposes of the Consumption Standard, but unequally for the purposes of a Currency Standard. Moreover there are many types of financial business which give rise to a large volume of transactions but are of little or no importance for the Consumption Standard; as, for example, Stock Exchange business or three-month Treasury Bills which in each three-monthly period give rise to a large volume of cheque transactions, and may be the subject of several more by reason of their changing hands during the period of their three-month currency.
+
+Nevertheless Currency Standards have been not infrequently confused with the Purchasing Power of Money itself; and even the very few writers who have got so far as to distinguish the Currency Standards from the Purchasing Power of Money, have often overlooked the fact that there are two distinct types of this standard. In the first type of Currency Standard the different objects of expenditure are weighted in proportion to the amount of the cash-transactions (payment by cheque as well as by cash, being, of course, included in this expression) to which they give rise. But in the second type the objects of expenditure are weighted by reference to the demand for bank-balances or stock of money which they occasion. The two are distinct because some transactions require a greater holding of anticipatory money-balances to meet them than others of equal money-value, according to their regularity and the certainty with which their date and amount can be anticipated. It follows that a rise or fall in the price of certain articles causes a greater fluctuation in the amount of the cash-balances[78]{#v1p78 .pagenum} of the community than a similar movement in the price of other articles which give rise to an equal volume of cash-transactions.
+
+I propose to call the first type of Currency Standard the Cash-Transactions Standard and the second type the Cash-Balances Standard. The significance of the distinction will be developed in Chapter 14, where we shall see that the "Fisher" Quantity Equation leads up to the former, whilst the "Cambridge" Quantity Equation leads up to the latter.
+
+Writers on the Currency Standard have generally meant by it, I think, the Cash-Transactions Standard rather than the Cash-Balances Standard. The designation Currency Standard, defined as a Cash-Transactions Standard, was in fact first introduced by Professor Foxwell, who regarded it as par excellence the measure of appreciation or depreciation" in such contexts as discussions relating to Bimetallism, choice of standards, etc. The leading exposition of it, however, is not by Professor Foxwell himself but by Professor Edgeworth, on the basis of conversations with the former, in his Third Memorandum for the British Association, 1889 (reprinted op. cit. p. 261). Edgeworth's concluding comment is as follows: Upon the whole, it appears that the Currency Standard deserves more attention than it has received. The stone unaccountably set aside by former builders of index-numbers may become the corner-stone of future constructions." The Cash-Transactions Standard is also important because as mentioned above it is the price-level appropriate to Professor Irving Fisher's widely celebrated formula PT = MV.[^v1p78n1]
+
+It is the Cash-Balances Standard, on the other hand, which is characterised par excellence by the cH.[79]{#v1p79 .pagenum} 6 79 CURRENCY STANDARDS fact that a change in it ceteris paribus alters in the same proportion the quantity of money required by the public.
+
+In practice the most important differences between the Currency Standards and the Consumption Standard are that the former weight goods much higher and services much lower than does the latter, and that the former includes, whilst the latter excludes, the objects of financial transactions; with the result that when the value of transactions in capital goods is moving relatively to that of consumption goods, or when the price of commodities is moving relatively to the price of services, the fluctuations of the two types of Standard may be materially different. This, as we shall find, is of particular importance for the short-period economic theory of trade and credit fluctuations. It also means that the relation of the Purchasing Power of Money to its quantity can vary without loss (or gain) of convenience even though there is no change in banking habits and practices. But this is to anticipate the subject-matter of later chapters.
+
+In some contexts the fluctuations of the Wholesale Standard may be nearer to those of the Currency Standards than are those of the Consumption Standard; but the fact that the Currency Standards are influenced by capital transactions whilst the Wholesale Standard is not, makes it impossible to place any reliance on such correspondence.
+
+## (ii.) Is there such a thing as an "Objective Mean Variation of General Prices"? {.unnumbered}
+
+There is, however, a kind of Currency Standard different from the above, which has played an important part in the history of the subject and has exercised a very great influence on the prevailing conceptions of the nature of index-numbers of prices. The[80]{#v1p80 .pagenum} first economist effectively to introduce index-numbers of prices into Monetary Science (though like other original geniuses not without precursors), namely Jevons, did not contemplate his idea from any of the angles from which it has been viewed above—neither from that of the Purchasing Power of Money nor from that of the Currency Standards as just defined. Nor did Edgeworth exclusively, either in his earliest or in his latest contributions to the problem over a space of forty years. Nor has Dr. Bowley—at least not unequivocally in his theoretical treatment. The name of Cournot, the great parent of so many brilliant errors based on false analogies between the moral and the physical sciences, should also be mentioned here, inasmuch as he illustrated the variation in prices due to a change on the part of money by that change in the position of the earth with respect to the stars which is due to the motion of the earth. Some of these eminent authorities have been, of course, as familiar as any one else with the conception of the Index-Number of Prices as being the price of a composite commodity, and with the appropriateness of different composite commodities to different times, places and purposes. Nor would they necessarily differ on any substantial point from what I have written above. Nevertheless, Jevons certainly, and Edgeworth and Dr. Bowley to the best of my understanding, have also pursued something distinct from the Purchasing Power of Money, something reached in quite a different way, something which has to do with what they might describe as the value of money as such or, as Cournot called it, the "intrinsic value of money"." I have long believed that this is a will-o'-the-wisp, a circle-squaring expedition which has given an elusive taint, difficult to touch or catch, to the treatment of the Theory of Price Index-[^v1p80n1] Numbers[81]{#v1p81 .pagenum} traditional in England. This is not equally true of America. The methods of approach characteristic of C. M. Walsh, Irving Fisher and Wesley Mitchell are virtually free from the "taint" which I attribute to Jevons, Edgeworth and Dr. Bowley. Nevertheless, whilst the Americans have not worshipped the mythical creature, they have not (with the exception, perhaps, of Mr. Walsh) actively combated him or dragged him out of the twilit cave where Edgeworth judiciously kept him. At any rate it is necessary for the completeness of this discussion that I should endeavour to make my point explicit, and to bring the difference, if there is one, to a head.[^v1p81n2]
+
+According to the Jevons-Edgeworth conception, the fluctuations in the prices of individual things are subject to two distinct sets of influences—one set due to changes on the side of money" which (subject to friction in the dimension of time) affect all prices equally in direction and in degree, the other set due to changes on the side of the things" which affect prices relatively to one another. Now as regards the second set, changes in the prices of things relatively to one another can involve no absolute change in the value of money itself. Changes in relative prices may, of course, affect partial index-numbers which represent price changes in particular classes of things, e.g. the index of the cost of living of the[^v1p81n1] Bk.[82]{#v1p82 .pagenum} П A TREATISE ON MONEY working classes. But such changes cannot affect the price-level " as a whole" or the value of money in itself. By a change in the value of money in itself or in the price-level as a whole, they mean the amount of the uniform residual movement due to "changes on the side of money" after we have
+
+averaged out" the chaotic but compensatory movements in individual prices due to their movements relatively to one another and to the price-level. For the purpose of isolating "changes on the side of money" they employ the Doctrine of Averages based on the Theory of Probability. If we take enough unbiassed observations of individual prices, their relative movements will, it is argued, cancel out in accordance with the law of error, and we shall be left subject to a probable error calculated in the usual way—with a reasonably satisfactory index of the residual movement of the price-level itself which is our quaesitum.
+
+Three quotations from Jevons, Dr. Bowley and Edgeworth respectively will indicate the line of thought which I am trying to describe.
+
+Jevons, Investigations in Currency and Finance,
+
+> p. 181:
+
+The geometric mean seems likely to give in the most
+
+> accurate manner such general change in prices as is due to
+
+a change on the part of gold. For any change in gold will affect all prices in an equal ratio; and if other disturbing causes may be considered proportional to the ratio of change[^v1p82n1] of[83]{#v1p83 .pagenum} price they produce in one or more commodities, then all
+
+> the individual variations of prices will be correctly balanced off against each other in the geometric mean, and the true variation of the value of gold will be detected.
+
+Bowley, Elements of Statistics (5th ed.), p. 198:
+
+Thus if we start out to measure prices in general in order that the resulting index-number should be subject to
+
+> the analysis of the law of error, the samples should be random
+
+and independent in their fluctuations from the general movement; dependence increases the number of samples necessary for an assigned precision. If the number of independent quantities is at all considerable, any reasonable system of
+
+> weights is likely to give as good a result as the conditions of the problem allow.
+
+Edgeworth, Papers relating to Political EconooTy, vol. i. p. 247:
+
+We have seen that, upon the supposition of a change in the supply of money, Jevons' method of combining the variations of prices without regard to the corresponding
+
+> volumes of transactions is by no means so absurd as has
+
+been thought by some. The case is, as if we wanted to discover the change in the length of shadows, due to the advance of day. If the objects casting shadows were un-
+
+> steady-waving trees, for instance—a single measurement
+
+might be insufficient. We might have to take the mean of
+
+> several shadows. Now for our purpose the breadth of the
+
+upright object casting the shadow would be unimportant. The "wide-spreading beech" and the mast—like pine would
+
+> serve equally well as a rude chronometer.
+
+Again, p. 256:
+
+> There seem to be combined in popular thought two elements
+
+which we have sought to distinguish in analysis, namely, the conception of an objective mean variation of general prices,
+
+> and the change in the power of money to purchase advantages.
+
+We have, in short, to this way of thinking, a typical problem in the combination of observations, where each individual observation is subject to a disturbing factor which it is our business to eliminate. We[84]{#v1p84 .pagenum} mean by the rise or fall " in the value of money the hypothetical movement which would have been brought about if the "changes on the side of money", i.e. the changes which tend to affect all prices equally, had been the only changes operating and there had been no forces present " on the side of the things tending to change their prices relatively to one another.
+
+The problem being of this character, it is supposed that what we need as a sound scientific basis for our calculations are numerous observations of individual prices, particularly of prices which are subject to
+
+> independent" influences, though we may, if we
+
+like, indulge in some rough weighting, to counterbalance a possible want of a full measure of independence. Such weighting can do no harm, but will, on the other hand, if our observations are a numerous and random selection, make but little difference to the final result, and is therefore, on the whole, more trouble than it is worth. Having obtained a numerous and random selection of individual prices, our next task is to determine the most appropriate method of combining them. What is the law according to which the relative movements are most likely to distribute themselves round the bull's eye? Will it be such that the geometrical average of the individual prices will be nearest to the mark, as Jevons believed? Or is the arithmetical average good enough, as most computers have supposed, for no better reason, perhaps, than that it is easier to add than to multiply? Or is the mode on the whole preferable, as Edgeworth inclined to think? Or are there good arguments for
+
+fancy" formulae like the harmonic average, or the root of the mean square, or another? 1[^v1p84n1] cH.[85]{#v1p85 .pagenum} 6 85 CURRENCY STANDARDS
+
+Now, whilst the conception of a price index as being the price of a composite commodity (Edge-
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 85: reconstruct from the page image -->
+```
+worth's power of money to purchase advan-
+```
+:::
+
+tages") has been becoming increasingly prevalent (all the old-fashioned index-numbers were almost entirely unweighted, whilst the best new ones, as for example the U.S. Bureau of Labour Index, are carefully and elaborately weighted), yet this other conception has not been rooted out and still maintains a demi-sway, a traditional influence over the statistical world. The conclusion of the British Association Committee of 1888 (in spite of their recommending a weighted index-number for practical purposes as
+
+commanding more confidence"), that " the scientific evidence is in favour of the kind of index-number used by Prof. Jevons, provided there is a large number of articles", has never been expressly repudiated by the economic world.
+
+Nevertheless I venture to maintain that such ideas, which I have endeavoured to expound above as fairly and as plausibly as I can, are root-and-branch erroneous. The " errors of observation", the "faulty shots aimed at a single bull's-eye" conception of the index-number of prices, Edgeworth's "objective mean variation of general prices", is the result of a confusion of thought. There is no bull's-eye. There is no moving but unique centre, to be called the general price-level or the objective mean variation of general prices,[86]{#v1p86 .pagenum} round which are scattered the moving price-levels of individual things. There are all the various, quite definite, conceptions of price-levels of composite commodities appropriate for various purposes and inquiries which have been scheduled above, and many others too. There is nothing else. Jevons was pursuing a mirage.
+
+What is the flaw in the argument? In the first place it is assumed that the fluctuations of individual prices round the " mean are "random" in the sense required by the Theory of the Combination of Independent Observations. In this theory the divergence of one " observation" from the true position is assumed to have no influence on the divergences of other "observations". But in the case of prices a movement in the price of one commodity necessarily influences the movement in the prices of other commodities,[^v1p86n1] whilst the magnitudes of these compensatory movements depend on the magnitude of the change in expenditure on the first commodity as compared with the importance of the expenditure on the commodities secondarily affected. Thus, instead of
+
+independence", there is between the errors in the successive "observations" what some writers on Probability have called "connexity", or, as Lexis expressed it, there is " sub-normal dispersion ".
+
+We cannot, therefore, proceed further until we have enunciated the appropriate law of connexity. But the law of connexity cannot be enunciated without reference to the relative importance of the commodities affected—which brings us back to the problem that we have been trying to avoid, of weighting the cH.[87]{#v1p87 .pagenum} 6 87 CURRENCY STANDARDS items of a composite commodity. If we mean by "influences on the side of money being unchanged that the total volume of monetary transactions remains the same, then the Index-Number in question is the one which I have catalogued above under the name of the Cash-Transactions Standard. Or if we mean that the total stock of money remains the same, then the Index-Number is the Cash-Balances Standard. Thus our quaesitum, namely a measure of the "intrinsic value" of money, has no separate existence, but is merely one of the Currency Index-Numbers over again.
+
+The point of view under criticism makes the mistake of assuming that there is a meaning of price-level, as a measure in some sense or another of the value of money, which retains its value unaltered when only relative prices have changed. The abstraction between the two sets of forces, which seemed momentarily plausible when we made it, is a false abstraction, because the thing under observation, namely the price-level, is itself a function of relative prices and liable to change its value whenever, and merely because, relative prices have changed. The hypothetical change in the price-level, which would have occurred if there had been no changes in relative prices, is no longer relevant if relative prices have in fact changed—for the change in relative prices has in itself affected the price-level.
+
+I conclude, therefore, that the unweighted (or rather the randomly weighted) Index-Number of Prices-Edgeworth's "Indefinite" Index-Number—which shall in some way measure the value of money
+
+as such" or the amount of influence on general prices exerted by "changes on the side of money or the "objective mean variation of general prices as distinguished from the "change in the power of money to purchase advantages", has no place whatever in a rightly conceived discussion of the Bk.[88]{#v1p88 .pagenum} П A TREATISE ON MONEY problems of Price-Levels. There is nothing left of the conception under criticism over and above one of the Currency Index-Numbers already defined, which is, like all other Price Indexes, the price of a composite commodity.
+
+The Jevonian conception would have been intellectually delightful and of great scientific convenience if it had been based on a true analysis. It is one of several quasi-mathematical economic conceptions, borrowed by analogy from the physical sciences, which seemed likely to be so fruitful when they were first devised fifty or sixty years ago, but which have had to be discarded on further reflection, in whole or in part.
+
+[^v1p78n1]: M. Divisia ("L'Indice monétaire et la théorie de la monnaie," Revue d'Économie politique, 1925, p. 1001) has defined the value of money by reference to the Cash-Transactions Standard calculated from year to year by the Chain Method.
+
+[^v1p80n1]: As distinguished from what he called the "power of money" or, in modern terminology, the "purchasing power of money ".
+
+[^v1p81n1]: In the long controversy waged between Mr. Walsh and Edgeworth, in the pages of the Economic Journal and elsewhere, on the appropriateness of the application to Price Index-Numbers of certain ideas drawn from the Calculus of Probabilities, I am, in main substance, on the side of the former. Prof. Allyn Young, who was previously inclined to lean slightly to the "tainted" British School, subsequently (1923) went over to the other side (vide his Economic Problems, pp. 294–296). On the Continent, in Italy Professor Gini (Metron, 1925) and in Austria Dr. Haberler (op. cit., 1927) are taint-free; whilst in France Lucien March (Metron, 1921) is "tainted", but Divisia (op. cit. pp. 847–858) notably free. From certain allusions I believe Marshall to have been free; but he never discussed the matter in explicit terms.
+
+[^v1p81n2]: I first endeavoured to deal with this point, though inadequately, in an Essay on Index-Numbers which gained the Adam Smith Prize in the University of Cambridge in the year 1907.
+
+[^v1p82n1]: This quaesitum is the same as Edgeworth's Indefinite Standard in Sections VIII. and IX. of his Memorandum prepared for the British Association in 1887 (reprinted in his Papers relating to Political Economy, vol. i. pp. 233 et seq.). His Section VIII. seeks the "Determination of an index irrespective of the quantities of commodities: upon the hypothesis that there is a numerous group of articles whose prices vary after the manner of a perfect market, with changes affecting the supply of money". Section IX. seeks the "Determination of an index utilising quantities of commodities: upon the hypothesis that a common cause has produced a general variation of prices ". 2 Cf. also the first part of Dr. Bowley's "Notes on Index Numbers" (Economic Journal, June 1928).
+
+[^v1p84n1]: Some authors have tried to settle this question by observing whether the dispersions of individual prices which actually occur distribute themselves along the Gaussian curve corresponding to the arithmetic mean or along the curve corresponding to the geometric mean, and so forth. For a good account of the results of this method see Olivier, Les Nombres Indices, chap. 4; see also Bowley, "Notes on Index Numbers" (Economic Journal, June 1928, pp. 217–220). But the method seems to me to be misconceived, except for negative purposes, i.e. to show that there is no regularity in the shape of the dispersion, unless it were to be applied to a great number of cases. To apply it in a few cases, as its exponents have done, proves nothing, except as a corroboration of something we have reason to expect a priori. If it were to be shown that the curve of dispersion is of the same type in a great number of different contexts, then one would take notice; but the investigations, so far as they have gone, show nothing of the kind. It is worth mentioning, however, that M. Olivier and Prof. Bowley both conclude that, as a matter of curve-fitting, the geometric curve fits better, in the cases which they have examined, than the arithmetic.
+
+[^v1p86n1]: Divisia ("L'Indice monétaire", Revue d'Économie politique, 1925, p. 858) has been one of the very few writers to point this out quite clearly. See also Olivier, Les Nombres Indices, pp. 106, 107. M. Divisia shows, not only that the non-independence of relative price changes is conclusive against the applicability of the Gaussian Law of Error, but also that it is a gratuitous assumption that a so-called "monetary" cause, however defined, will affect all prices equally.

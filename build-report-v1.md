@@ -1,0 +1,89 @@
+# Build report, volume 1
+
+- p. 6: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 7: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 16: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 32: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 39: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 42: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 44: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 54: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 57: heading printed as 'The Purchasing Power of Money or Consumption Standard' (Contents: 'The Consumption Standard')
+- p. 63: heading printed as 'The Labour Power of Money or Earnings Standard' (Contents: 'The Earnings Standard')
+- p. 71: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 73: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 74: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 80: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 81: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 82: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 84: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 93: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 95: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 97: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 104: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 109: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 111: two footnotes marked *; second treated as 2 — check
+- p. 111: footnote marker(s) *, 2 not found in text; placed at end of page — check position
+- p. 127: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 128: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 132: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 140: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 143: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 171: footnote marker(s) 1, *, † not found in text; placed at end of page — check position
+- p. 186: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 188: two footnotes marked *; second treated as 3 — check
+- p. 188: footnote marker(s) 2, *, 3 not found in text; placed at end of page — check position
+- p. 190: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 191: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 192: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 195: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 197: two footnotes marked *; second treated as 2 — check
+- p. 197: footnote marker(s) 1, *, 2 not found in text; placed at end of page — check position
+- p. 198: two footnotes marked *; second treated as 1 — check
+- p. 198: two footnotes marked *; second treated as 2 — check
+- p. 198: footnote marker(s) *, 1 not found in text; placed at end of page — check position
+- p. 230: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 231: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 246: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 262: heading printed as 'The Industrial Consequences of a Changed Supply of Money' (Contents: 'The Industrial Consequences of Changed Supply of Money')
+- p. 276: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 311: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 315: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 321: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 330: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 353: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 361: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 25: line-end 'common-sense' kept as hyphen (compound or em-dash?)
+- p. 29: line-end 'note-issuing' kept as hyphen (compound or em-dash?)
+- p. 29: line-end 'note-issuing' kept as hyphen (compound or em-dash?)
+- p. 40: line-end 'of-pocket' kept as hyphen (compound or em-dash?)
+- p. 41: line-end 'book-entries' kept as hyphen (compound or em-dash?)
+- p. 49: line-end 'Treatise-constituting' kept as hyphen (compound or em-dash?)
+- p. 55: line-end 'Precio-sum' kept as hyphen (compound or em-dash?)
+- p. 77: line-end 'bank-balances' kept as hyphen (compound or em-dash?)
+- p. 93: line-end 'money-contracts' kept as hyphen (compound or em-dash?)
+- p. 96: line-end 'stumbling-block' kept as hyphen (compound or em-dash?)
+- p. 100: line-end 'common-sense' kept as hyphen (compound or em-dash?)
+- p. 100: line-end 'income-range' kept as hyphen (compound or em-dash?)
+- p. 145: line-end 'excess-bearish' kept as hyphen (compound or em-dash?)
+- p. 154: line-end 'tends-other' kept as hyphen (compound or em-dash?)
+- p. 168: line-end 'case-common' kept as hyphen (compound or em-dash?)
+- p. 175: line-end 'argument-consumers' kept as hyphen (compound or em-dash?)
+- v1p171n2: line-end 'Staatswissen-schaften' kept as hyphen (compound or em-dash?)
+- v1p171n2: line-end 'wirtschaft-lichen' kept as hyphen (compound or em-dash?)
+- p. 193: line-end 'middle-men' kept as hyphen (compound or em-dash?)
+- p. 199: line-end 'Tausch-wert' kept as hyphen (compound or em-dash?)
+- p. 202: line-end 'money-yield' kept as hyphen (compound or em-dash?)
+- p. 206: line-end 'Paddi-tional' kept as hyphen (compound or em-dash?)
+- p. 220: line-end 'then-provided' kept as hyphen (compound or em-dash?)
+- p. 263: line-end 'will-whatever' kept as hyphen (compound or em-dash?)
+- p. 277: line-end 'usage-provided' kept as hyphen (compound or em-dash?)
+- p. 278: line-end 'time-phases' kept as hyphen (compound or em-dash?)
+- p. 282: line-end 'under-investment' kept as hyphen (compound or em-dash?)
+- p. 294: line-end 'slow-moving' kept as hyphen (compound or em-dash?)
+- p. 295: line-end 'by-product' kept as hyphen (compound or em-dash?)
+- p. 305: line-end 'wage-employment' kept as hyphen (compound or em-dash?)
+- p. 314: line-end 'inter-X' kept as hyphen (compound or em-dash?)
+- p. 322: line-end 'hoard-px' kept as hyphen (compound or em-dash?)
+- p. 346: line-end 'nineteenth-century' kept as hyphen (compound or em-dash?)
+- p. 349: line-end 'indefinitely-changes' kept as hyphen (compound or em-dash?)

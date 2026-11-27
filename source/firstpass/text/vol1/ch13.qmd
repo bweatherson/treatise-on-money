@@ -1,0 +1,488 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The "Modus Operandi" of Bank-Rate {#ch-13}
+
+[185]{#v1p185 .pagenum}
+
+## (i.) The Traditional Doctrine {.unnumbered}
+
+[Bank-rate]{.smallcaps} does not appear explicitly as a factor in the Fundamental Equation of Price. It cannot, therefore, affect price-levels directly but only indirectly through its influence on one or more of the factors which do appear in the Fundamental Equation. We must not be satisfied, therefore, with any statement to the effect (e.g.) that an increase in bank-rate will cause price-levels to fall, unless it is explained to us at the same time by what intermediate action on the factors in the Fundamental Equation the fall is brought about.
+
+In Chapter 11 I have anticipated very briefly the general character of the solution which I shall offer. Bank-rate operates primarily on the second term of the Fundamental Equation. It is the instrument by which a disturbance is set up or equilibrium restored between the rates of Saving and of Investment; for to raise it stimulates the one and retards the other, and conversely if it is reduced. This does not preclude it from affecting sooner or later the first term of the Fundamental Equation, or from having secondary effects on other elements in the Fundamental Equation, in particular on the quantity of bank-money, the velocities of circulation, and the proportion of savings-deposits. BK.[186]{#v1p186 .pagenum} In A TREATISE ON MONEY
+
+Before, however, we embark on a detailed development of these ideas, it may be useful to outline the accepted doctrine as it has been developed historically and as it exists to-day. It is surprisingly difficult to do this. No systematic treatment of the subject exists in the English language, so far as I am aware. You will search in vain the works of Marshall, Pigou, Taussig or Irving Fisher. Even Professor Cassel's treatment, which is somewhat fuller, does not examine the train of causation in any detail. Mr. Hawtrey has a little more to say; but he is somewhat unorthodox on this matter and cannot be quoted as an exponent of the accepted doctrine. There remains, however, one outstanding attempt at a systematic treatment, namely Knut Wicksell's Geldzins und Güterpreise, published in German in 1898, a book which deserves more fame and much more attention than it has received from English-speaking economists. In substance and intention Wicksell's theory is closely akin (much more closely than Cassel's version of Wicksell) to the theory of this Treatise, though he was not successful, in my opinion, in linking up his Theory of Bank-rate to the Quantity Equation.
+
+"Bank-rate Policy", in the modern sense, was originated in the discussions which followed the monetary crisis of 1836–37 and preceded the Bank Act of 1844. Before 1837 such ideas did not exist in the works of Ricardo, for example, nothing of the sort is to be found; and the explanation is not far to seek. For throughout the life of Ricardo, and up to the repeal of the Usury Laws in 1837, the rate of interest was subject to a legal maximum of 5 per cent.
+
+> For[^v1p186n1][^v1p186n2]
+
+[187]{#v1p187 .pagenum}seventy-six years from 1st May 1746 to 20th June 1822, the Bank-rate stood unchanged at 5 per cent. From 1822 to 1839 there were small fluctuations between 4 and 5 per cent. The rate of 5 per cent established on 20th June 1839 (and raised six weeks later to 6 per cent) was the first occasion on which the official rate of the Bank of England had ever exceeded 5 per cent.[^v1p187n1]
+
+The traditional doctrine, which has been developed in the ninety years which have since elapsed, has been woven of three distinct strands of thought, difficult to disentangle, to which different writers attach differing degrees of stress. All of them have been obscurely present from the beginnings of the discussion.
+
+1\. The first of these regards Bank-rate merely as a means of regulating the quantity of bank-money. This is the basis on which the practical method of Bank-rate as the characteristic instrument of the Bank of England was developed in the middle of the nineteenth century. Lord Overstone, for example 2-who may be taken as typical of the reformers of this period—regarded Bank-rate as the correct and efficacious method for reducing the demand on the Bank for discounts, and so for contracting the volume of the circulation.
+
+This notion, that an upward change in Bank-rate is associated with a diminished quantity of bank-money, either as cause or effect or at least with a less quantity of money than if Bank-rate had not gone up—and conversely, so that the alleged association of high Bank-rate with falling prices follows directly from the usual Quantity Theory of Money, runs, indeed, through all the later nineteenth century literature of the subject. It was an important part of Marshall's[188]{#v1p188 .pagenum} thought in his Evidence before the Gold and Silver Commission,[^v1p188n1] none the less because he believed that it was through speculation or speculative investment that the new money found its way out into the world. An account of the matter almost identical with Marshall's had been published a short time previously (1886) by Sir Robert Giffen. Professor Pigou's theory of Bank-rate seems to descend almost exclusively from this strand of Marshall's thought. He conceives of Bank-rate as acting directly on the quantity of bank credit and so on prices in accordance with the Quantity Equation. Mr. Hawtrey's scattered remarks in his Currency and Credit seem to be on the
+
+> same lines.[^v1p188n5]
+
+In the same way Professor Cassel explains that the price-level is regulated by the Bank-rate because the Bank-rate regulates the supply of the means of payment. I do not gather from his Theory of Social Economy, chap. xi. § 57, that he conceives of a fall of Bank-rate as operating to raise the price-level, except in so far as it causes, or is associated with, the supply of "newly created bank media of payment":" If the banks thus succeed in getting new bank media of payment into circulation, and if on that account the quantity of media of payment increases in a larger proportion than the production and exchange of commodities, the general level of prices is bound to rise." 6[^v1p188n2][^v1p188n3][^v1p188n4] To[189]{#v1p189 .pagenum} the question whether Prof. Cassel's theory contains or implies more than this, we shall return later.
+
+Now the association of changes in Bank-rate with changes in the supply of bank-money is often or generally a factor in the situation. But the association is certainly not invariable; nor is the effect on prices proportionate to the change in the supply of money. Numerous qualifications and complications have to be introduced, and, by the time these are complete, the theory will really have become a different one. At any rate I shall argue that a discussion of Bank-rate on these lines alone is incomplete, and overlooks an essential element.
+
+2\. The second strand is that which is generally uppermost in discussions by practical bankers. They regard Bank-rate policy primarily, not as a means of regulating the price-level, but as a means of protecting a country's gold-reserves by regulating the rate of foreign lending. The point of raising Bank-rate, that is to say, is to make it higher relatively to the interest rates current in other international financial centres and so turn the balance of international indebtedness in our favour by influencing the international short-loan market.
+
+The use of Bank-rate for this purpose was developed by the Bank of England as a practical expedient in the two decades following 1837. The first clear account of how it worked was given in Goschen's Foreign Exchanges,[^v1p189n1] first published in 1861. But Goschen regarded changes in Bank-rate as being in the main a reflection of market conditions rather than as[190]{#v1p190 .pagenum} determining them. It was left to Bagehot (Lombard Street, chap. v.) to complete the story by emphasising the extent of the Bank of England's power, though "the Bank of England has no despotism in the matter", to determine what the market conditions should be.
+
+It is obvious that this too is an important aspect of the question. But it is by no means obvious how it is connected with our first strand, and I know of no author who has attempted the synthesis. Moreover-superficially at least it seems to pull in the opposite direction. For the object of raising Bank-rate is to attract gold or to prevent the loss of gold, so that its effect is to increase the basis of credit above what it would have been otherwise. It may be objected that the higher Bank-rate can only be made effective if the Central Bank reduces its other assets by more than it increases its stock of gold, so that the effect on balance is to decrease the aggregate of credit. But it is questionable how exactly or invariably this corresponds to the observed facts. 1
+
+3\. The third strand of thought is the one which comes nearest to what seems to me to be the essence of the matter. It also winds through many previous discussions, but seldom or never in a clear or distinct fashion. This strand of thought conceives of Bank-rate as influencing in some way the rate of investment, or at least the rate of some kinds of investment, and, perhaps in the case of Wicksell and Cassel, as influencing the rate of investment relatively to that of savings.
+
+The simplest way of putting the point, as I conceive it, is to say that to raise the Bank-rate discourages investment relatively to saving, and therefore lowers[^v1p190n1] prices,[191]{#v1p191 .pagenum} which, by causing the receipts of entrepreneurs to fall below the normal, influences them to offer less employment all round; and this, sooner or later, brings down the rate of earnings in the same proportion as that in which prices have fallen; at which point a new position of equilibrium can be established. Now no writer, so far as I know, has clearly distinguished these two stages, i.e. the fall of prices and the fall of the costs of production, the initial fall of prices having been treated as if it were the end of the story. But how far previous writers have perceived that to discourage investment relatively to saving is in itself calculated to reduce prices is more difficult to say.
+
+The published observations of Marshall, mainly in his evidence before the Gold and Silver Commission (1887) and the Indian Currency Committee (1898) leave me with no clear conviction as to what his position was. Marshall certainly conceived of an additional supply of money as reaching the price-level by means of a stimulation of investment (or speculation) through a lower Bank-rate. His position is most clearly stated in the three passages following:
+
+> "If there is an extra supply of bullion, bankers and
+
+> others are able to offer easy terms to people in business,
+
+> including the bill brokers, and consequently people enter
+
+into the market as buyers of things, as starting new
+
+> businesses, new factories, new railways, and so on." 1 "The supply of loans on the one hand and the desire
+
+> of people to obtain loans on the other, having fixed the
+
+> rates of discount at anything, 8, 6, 5, or 2 per cent., then
+
+the influx of a little extra gold, going as it does into the
+
+> hands of those who deal in credit, causes the supply to
+
+> rise relatively to the demand; the rate of discount falls
+
+> below its equilibrium level, however low that was, and
+
+> therefore stimulates speculation. This new rate
+
+> affects the equilibrium by causing capital to go into the
+
+> hands of speculators who would not take capital at the
+
+> old rate, but do take it at the new; and whatever form[^v1p191n1]
+
+[192]{#v1p192 .pagenum}their speculation may take, it is almost sure, directly or
+
+indirectly, to raise prices. This is the main issue. It is
+
+> this: when the gold comes to the country it is known,
+
+and people expect that prices will rise. Now if a person
+
+> doubting whether to borrow for speculative purposes has
+
+a reason to believe that prices will rise, he is willing to
+
+> take a loan at 3 per cent., which before he would not have
+
+> taken at 24 per cent., and consequently the influx of gold
+
+into the country by making people believe that prices
+
+> will rise increases the demand for capital, and raises,
+
+> therefore, in my opinion, the rate of discount." 1 Having this extra supply, lenders lower still more
+
+> the rate which they charge for loans, and they keep on
+
+lowering it till a point is reached at which the demand
+
+> will carry off the larger supply. When this has been done
+
+> there is more capital in the hands of speculative investors,
+
+> who come on the markets for goods as buyers, and so raise
+
+> prices.... This then is my account of the way in which
+
+> this extra supply of the precious metals would bring prices
+
+> up. Having been raised they would be sustained because
+
+> the methods of business remaining stationary, if a man with
+
+> an income of £1000 keeps on the average £12 in his pocket,
+
+and if there is more currency in the country so that his
+
+> share is increased from £12 to £14; then what was bought
+
+> by £12 would in future be bought by £14.
+
+"[^v1p192n2]
+
+The emphasis here is on "speculation", which lends a false colour; though in the first quotation, investment seems to be suggested. On the whole I am inclined to think that uppermost in Marshall's mind was the idea that what raises prices is the creation of additional purchasing power, but that in[^v1p192n1] the[193]{#v1p193 .pagenum} modern economic world the organisation of the credit system is such that the "speculators" are the people into whose hands new money is most likely to find its way in the first instance, Bank-rate playing an obvious part in this causal train. This seems to me to be the doctrine on which I was brought up, and which certainly did not bring home to my mind any clear idea of the relationship between the volume of earnings at any time, the volume of savings, and the volume of goods coming forward available for consumption, or of the connection of these things with the equilibrium between savings and investment.
+
+When we come to the earlier writings of Mr. Hawtrey, we seem to get much nearer to the idea of Bank-rate as affecting the rate of investment; but the whole emphasis is placed on one particular kind of investment, namely, investment by dealers and middle-men in liquid goods to which a degree of sensitiveness to changes in Bank-rate is attributed which certainly does not exist in fact. It will be necessary to quote a somewhat lengthy passage to make clear his line of thought:[^v1p193n1]
+
+> "What precise effect will this rise in the rate of interest
+
+> have on the borrowers? The two principal classes of
+
+> borrowers are the producers and the dealers. The pro-
+
+> ducers will, of course, find the cost of production of
+
+> commodities slightly increased. But, in general,
+
+> changes in the rate of interest such as we are consider-
+
+> ing are too small to affect retail prices immediately....
+
+> But the dealers themselves will be influenced by the
+
+> rate of interest. One of the special functions of a dealer
+
+> is to keep a stock or 'working balance' of the goods in
+
+> which he deals. This is necessary to enable him to meet
+
+> the varied needs of his customers without delay. Now a
+
+> dealer borrows money to buy goods, and repays the money
+
+> as the goods are sold. Consequently when his stocks are
+
+> large, his indebtedness to his banker will be correspond-
+
+> ingly large. The extent of the stocks which he sees fit to
+
+> VOL. I
+
+[194]{#v1p194 .pagenum}keep will be based on experience, but can, of course, be
+
+varied within fairly wide limits without much risk of
+
+> inconvenience. When the rate of interest goes up he will
+
+> be anxious to reduce his indebtedness, so far as he can,
+
+without incurring serious inconvenience. He can reduce
+
+> his indebtedness if he can reduce his stocks of goods, and
+
+> he can reduce his stocks of goods by merely delaying
+
+> replenishment when they are sold. But the orders re-
+
+> ceived by manufacturers come from the dealers who want
+
+> to replenish their stocks. Consequently the manufacturers
+
+will at once find that they are receiving fewer and smaller
+
+> orders. The money which the dealers would otherwise have
+
+> been using to pay the manufacturer for goods, they are using
+
+to extinguish their indebtedness to their bankers.
+
+> That is to say, he (the manufacturer) experiences a
+
+> slackening of demand, and in order to relieve the resulting
+
+> restriction of output he lowers prices so far as the exist-
+
+ing expenses of production will permit. This lowering of
+
+prices will enable the dealers to lower retail prices, a
+
+> measure which would ordinarily stimulate demand. But
+
+> in the meanwhile the reduction of stocks by the dealers
+
+> and the restriction of output by the producers will have
+
+> been accompanied by a diminution of indebtedness of
+
+> both producers and dealers to the banks, and this diminu-
+
+> tion of the bankers' assets will have been accompanied by
+
+> a diminution in their liabilities, i.e. in the supply of credit
+
+> money. The balances of money in the hands of the public
+
+> are therefore decreasing, and the superstructure of in-
+
+> comes erected thereon is simultaneously shrinking."
+
+Now, I believe this to be a very incomplete account of the normal modus operandi of a higher bank-rate. It relies, let the reader observe, exclusively on the increased costs of business resulting from dearer money. Mr. Hawtrey admits that these additional costs will be too small materially to affect the manufacturer, but assumes without investigation that they do materially affect the trader. He does not base his argument on the arousing of an expectation of falling price-levels in the minds of the dealers, and he makes the diminution of the supply of credit money the last event in his causal train. Yet probably the question whether[195]{#v1p195 .pagenum} he is paying 5 per cent. or 6 per cent. for the accommodation he obtains from his banker influences the mind of the dealer very little more than it influences the mind of the manufacturer, as compared with the current and prospective rate of off-take for the goods he deals in and his expectations as to their prospective price-movements.
+
+I have not quoted this passage, however, in order to criticise Mr. Hawtrey. I doubt if he would express himself to-day exactly in these words. I quote it because it gives in a form so clear that it can be confuted one of the elements which underlies some current opinion on this matter.
+
+The classical refutation of Mr. Hawtrey's theory was given by Tooke[^v1p195n1] in his examination of an argument very similar to Mr. Hawtrey's, put forward nearly a hundred years ago by Joseph Hume. Before the crisis of 1836–37 the partisans of the "currency theory according to Tooke-considered that the influence of the Bank of England on the price-level only operated through the amount of its circulation; but in 1839 the new-fangled notion was invented that Bank-rate also had an independent influence through its effect on
+
+speculation". Tooke was not concerned to deny the association of an excessive issue of paper with an injudicious cheapening of money or the effect of a declining rate of interest in stimulating investment of all kinds. But Hume had laid chief emphasis on the effect of cheap money in stimulating speculation in commodities, e.g. cotton and corn, to which Tooke retorts in a passage which deserves to be quoted: 2
+
+> "There are, doubtless, persons who, upon imperfect
+
+> information, and upon insufficient grounds, or with too
+
+> sanguine a view of contingencies in their favour, speculate
+
+improvidently; but their motive or inducement so to[^v1p195n2]
+
+> [196]{#v1p196 .pagenum}speculate is the opinion which, whether well or ill-founded,
+
+> or whether upon their own view or upon the authority or
+
+> example of other persons, they entertain of the proba-
+
+> bility of an advance of price. It is not the mere facility
+
+> of borrowing, or the difference between being able to dis-
+
+> count at 3 or at 6 per cent. that supplies the motive
+
+for purchasing, or even for selling. Few persons of the
+
+> description here mentioned ever speculate but upon the
+
+> confident expectation of an advance of price of at least 10
+
+> per cent. But the utmost difference between the rate
+
+> of discount of 3 per cent. and 6 per cent. for three months,
+
+> would on a quarter of wheat amount only to 44d. per
+
+> quarter, a difference which, I will venture to say, never
+
+> induced or deterred a single speculative purchase. But,
+
+> given the force of the motive, the extent to which it can
+
+> be acted upon is doubtless affected as regards persons who
+
+> can buy only on credit, or who must borrow in order to
+
+> be able to buy, by the greater or less facility of borrow-
+
+ing." Moreover-Tooke adds (as many others have since)—falling commodity prices are often associated in actual experience, not with a rising rate of interest, but with a falling rate.[^v1p196n1]
+
+Whilst Marshall, unless I have misunderstood him, regarded the influence of Bank-rate on investment as the means by which an increase of purchasing power got out into the world, and Mr. Hawtrey has limited its influence to one particular kind of investment, namely investment by dealers in stocks of liquid goods, Wicksell though here also there are obscurities to overcome was closer to the fundamental conception of Bank-rate as affecting the relationship between investment and saving. I say that there are obscurities to overcome, because Wicksell's theory in the form in which it has been taken over from him by Professor Cassel seems to me to be reduced to practically the same[197]{#v1p197 .pagenum} thing as the first strand of thought mentioned above, namely that the level of Bank-rate determines the volume of bank-money and hence the price-level. But I think that there was more than this in Wicksell's own thought, though obscurely presented in his book.
+
+Wicksell conceives of the existence of a "natural rate of interest", which he defines as being the rate which is "neutral" in its effect on the prices of goods, tending neither to raise nor to lower them, and adds that this must be the same rate as would obtain if in a non-monetary economy all lending was in the form of actual materials. It follows that if the actual rate of interest is lower than this prices will have a rising tendency, and conversely if the actual rate is higher. It follows, further, that so long as the money-rate of interest is kept below the natural-rate of interest, prices will continue to rise and without limit. It is not necessary for this result, namely the cumulative rise of prices, that the money-rate should fall short of the natural-rate by an ever-increasing difference; it is enough that it should be, and remain, below it.
+
+Whilst Wicksell's expressions cannot be justified as they stand and must seem unconvincing (as they have to Professor Cassel) without further development, they can be interpreted in close accordance with the Fundamental Equation of this Treatise. For if we define Wicksell's natural-rate of interest as the rate at which Saving and the value of Investment are in equilibrium[^v1p197n1][^v1p197n2][^v1p197n3] (measured[198]{#v1p198 .pagenum} in accordance with the definitions of Chapter 10 above), then it is true that, so long as the money-rate of interest is held at such a level that the value of Investment exceeds Saving, there will be a rise in the price-level of output as a whole above its cost of production, which in turn will stimulate entrepreneurs to bid up the rates of earnings above their previous level, and this upward tendency will continue indefinitely so long as the supply of money continues to be such as to enable the money-rate to be held below the natural-rate as thus defined. This means, in general, that the market-rate of interest cannot be continually held even a little below the natural-rate unless the volume of bank-money is being continually increased; but this does not affect the formal correctness of Wicksell's argument. Professor Cassel's belief, that Wicksell was making a very odd mistake in arguing in this way, may be justified by the incompleteness of Wicksell's expression, but it probably indicates that, whilst Wicksell was thinking along the same lines as those followed in this Treatise, Cassel is not, in spite of the fact that Cassel expresses himself elsewhere in practically the same terms as Wicksell, namely that the true rate of interest is that at which the value of money is unchanged.[^v1p198n3]
+
+At any rate, whether or not I have exaggerated the depth to which Wicksell's thought penetrated, he was the first writer to make it clear that the influence of the rate of interest on the price-level operates by its effect on the rate of Investment, and that Investment in this context means Investment and not speculation. On this point Wicksell was very explicit, pointing out that the rate of investment is capable of being[^v1p198n1][^v1p198n2] affected[199]{#v1p199 .pagenum} by small changes in the rate of interest, e.g. + per cent., which could not be supposed to affect the mind of the speculator; that this increased investment causes an increased demand for actual goods for use and not for "speculative" purposes, and that it is this increased actual demand which sends up prices.[^v1p199n1]
+
+More recently a school of thought has been developing in Germany and Austria under the influence of these ideas, which one might call the neo-Wicksell school, whose theory of bank-rate in relation to the equilibrium of Savings and Investment, and the importance of the latter to the Credit Cycle, is fairly close to the theory of this Treatise. I would mention particularly Ludwig Mises's Geldwertstabilisierung und Konjunkturpolitik (1928), Hans Neisser, Der Tausch-wert des Geldes (1928), and Friedrich Hayek, Geld-
+
+> theorie und Konjunkturtheorie (1929).[^v1p199n2]
+
+4\. There is a fourth factor by reference to which some writers (e.g. Professor Pigou) reinforce such other explanation as they may offer of the influence of bank-rate on the price-level, namely its psychological effect. But the fact of the expectation of lower prices aroused by a rise in bank-rate scarcely constitutes an independent explanation of why a higher bank-rate should cause prices to fall. For such an expectation could not persist year after year, as a mere illusion, if it was, in fact, groundless. Business men would be quite capable of entertaining the opposite expectation, namely[200]{#v1p200 .pagenum} that a higher bank-rate would raise prices, if only for the very plausible reason that it would raise costs of production; but such an expectation could not persist if in fact, apart from the expectation, higher bank-rate was not calculated to raise prices. And even if the expectation did persist, the realisation of it would not. At any rate, I do not imagine that those who advance this explanation mean that the effect of higher bank-rate is traceable to a psychological mistake on the part of the business world. They mean rather that, because higher bank-rate does, quite apart from any expectations, actually tend towards lower prices, the business world "discounts" this tendency, so that it realises itself in terms of the price-level sooner, and perhaps in a more extreme degree, than it would otherwise. Thus the fact that the result is correctly anticipated is not in itself the reason, and does not help us to discover the reason, why the result follows.
+
+I hope the reader will not feel that I have spent too much time on matters which are mainly of historical interest. But Bank-rate being a question about which the truth has long been confusedly and incompletely known, a history of opinion is of more value as an introduction to a constructive theory than it would be if progress had been made by well-defined stages.
+
+## (ii.) The General Theory of Bank-rate {.unnumbered}
+
+It is convenient to mean by "Bank-rate" in this section of this chapter the effective rate for lending and borrowing which prevails in the market, i.e. not necessarily the official published rate of the Central Bank at which it will discount three months' bills of a specified type, but the complex of interest rates effective in the market at any time for the borrowing and lending of money for short periods. If a change in[201]{#v1p201 .pagenum} the official rate does not alter the rates effective in the market, we shall say that it is " ineffective". It will also be convenient to use the term "Bond-rate" to designate the complex of interest rates effective in the market for the borrowing and lending of money for longer periods; and we shall use the term "market-rate of interest" for the complex of bank-rate and bond-rate. The relationship between the official bank-rate, the "effective" rate of discount, and the market-rate of interest will be discussed in Chapter 37. We shall here assume that changes in bank-rate affect the market-rate of interest in the same direction.
+
+The General Theory of Bank-rate, apart from the complications and elaborations which will occupy many succeeding chapters, can be broadly enunciated as follows:
+
+We have argued that a rise (e.g.) in the market-rate of interest upsets the balance between the value of investment and saving, unless a corresponding rise in the natural-rate occurs at the same time. It may do this either by stimulating saving or by retarding investment.
+
+In the case of saving, the effect of a change in the rate of interest is direct and primary and needs no special explanation, though the amount of the effect may often be quantitatively small in practice, especially over the short period. Thus a rise will have a direct tendency to increase the rate of saving, unless it is needed to offset a decline in saving which would have occurred, for other reasons, in its absence.
+
+But its effect in retarding investment needs a little more explanation. Investment-goods are not identical with capital-goods (cf. their definitions on p. 130 above), being somewhat more comprehensive. But a retardation of investment will result, sooner or later, from a a reduction in the output of capital-goods. Now, from the point of view of individual entrepreneurs, there will be no occasion for a reduction in the output of such[202]{#v1p202 .pagenum} goods, unless their price is falling relatively to their cost of production, or unless the demand for them is falling off at the existing price. In what way can a rise in bank-rate tend to bring this about?
+
+Upon what does the demand-price of capital-goods depend? It depends on two things on the estimated net prospective yield from fixed capital (estimated by the opinion of the market after such allowance as they choose to make for the uncertainty of anticipation, etc.), measured in money, and on the rate of interest at which this future yield is capitalised. It follows that the price of such goods can change for either of two reasons because the prospective yield has changed or because the rate of interest has changed. And we can pursue the analysis a step further: since the prospective yield must be measured for the present purpose in terms of money, a change in it may be due either to a change in the real yield, its price remaining the same, or to a change in the prospective price (or money value) of the real yield.
+
+Now a change in bank-rate is not calculated to have any effect (except, perhaps, remotely and of the second order of magnitude) on the prospective real yield of fixed capital. It may conceivably affect the prospective price of the real yield, but only, as a rule, on goods the future yield of which will be spread over a comparatively short period of time and if the change of bank-rate constitutes a new fact in itself—by throwing new light, for example, on the policy and intentions of the currency authority. This conceivable effect, however, is one which we will for the present neglect. The connection between bank-rate (and, more particularly, bond-rate as affected by bank-rate) and the third influence on the price of capital-goods, namely, the rate of interest at which the prospective money-yield of fixed capital is capitalised in order to arrive at its present money-value, is, on the other hand, immediate, direct, and obvious. The connection will CH..[203]{#v1p203 .pagenum} 13 "MODUS OPERANDI" OF BANK-RATE 203 not, indeed, be quantitatively important, except on goods of which the future yield will be spread over a very short period, unless the bond-rate is sensitive to changes in bank-rate. But this is, in fact, the case, and in a higher degree than might have been expected. If, for example, a rise of 1 per cent. in bank-rate has the effect of raising bond-rate from 5 per cent. to 5 per cent., this means an average decrease of 24 per cent. in the price of new fixed capital—the prices of some categories of such goods falling, of course, more than the average and those of others less, according to their length of life and other considerations. This must necessarily be deterrent to the production of such goods, until, as a result of it, the falling off in their prospective supply has raised the money-value of their prospective yield sufficiently to offset the effect of the higher rate of interest. At any rate, the initial consequence of a higher bank-rate will be a fall in the price of capital-goods, and therefore in P', the price-level of new investment-goods. Moreover, the deterrent or attractive effect on the demand for new capital-goods is often greater than one might expect if one was to concentrate all one's attention on the mere change of (say) 2½ to 5 per cent. in the value of such goods due to the change in the rate of interest. For investment is much more capable of postponement or anticipation without serious disadvantage (or is so, at least, in the minds of those who make the decisions) than is consumption. If, therefore, the change in bank-rate is considered by the market to be a departure from its normal value, which is likely to be of a temporary character, the effect is to cause borrowers for investment purposes to put off or to anticipate their investment plans, and thus to cause the immediate rate of investment to fluctuate much more than would be the case if borrowers believed that the change in the rate of interest had come to stay. The actual organisation of the market is also an influence in the same[204]{#v1p204 .pagenum} direction. For issue houses will be inclined to "protect" the price of their recently previous issues—which may not have been wholly digested by permanent investors at the date when the bank-rate is changed by damping down the rate of new issues, both in their own interest and in that of their clientele. That is to say, it will be abnormally difficult (if bank-rate has recently risen) or abnormally easy (if it has recently fallen) for new borrowers to float their wares at a price approximating to the prices quoted in the market for existing loans; so that market quotations are not at all times an equally good index of the ease with which new borrowers for investment purposes can be accommodated. Thus changes in bank-rate are calculated in the actual conditions of the contemporary capital-market to have a decided effect on the rate at which producers of capital-goods will be able to find buyers for their products at a satisfactory price, even if the change in the rate is believed to be a short-period fluctuation; and all the more so, for other and more obvious reasons, if the change is expected to last.
+
+At least this will be the case unless the rise in the market-rate of interest (i.e. bank-rate and bond-rate) is compensated by a simultaneous rise, for other reasons, in the estimated prospective yield of fixed capital. Only if the higher rate of interest merely offsets market optimism about the prospective yield of new fixed capital, will the change be without direct effect on the output of capital goods.
+
+Thus, generally speaking (i.e. unless the change in bank-rate happens to be balanced by other contemporary changes), we may expect the direct and primary effects of a rise of bank-rate to be a fall in the price of fixed capital and, therefore, in P', the price-level of investment-goods, and an increase of saving-of which the former is more likely to be quantitatively important than the latter.
+
+[205]{#v1p205 .pagenum}What are its secondary effects? The fall in the attractiveness of fixed capital at the existing price will make it impossible for producers of capital-goods to market their output on terms as satisfactory as before in relation to their cost of production and will be followed, therefore, by a fall in the output of such goods. At the same time, any increase of saving must mean a diminution in the flow of income directed towards the purchase of liquid consumption-goods and will be followed, therefore, by a fall of P.
+
+Only if the rise in the rate of interest coincides with a reduction in the rate of saving for other reasons will this not be the case; i.e. if the change in the market-rate coincides with a change in the natural-rate. For the natural-rate is the rate which balances the resultant effect of a change in the prospective yield of capital-goods and a change in the rate of saving, in such a manner that the change in the price-level of investment-goods, due to the combined effect of changes in their prospective yield and in the rate of interest, is equal and opposite to the change in the price-level of liquid consumption-goods, due to the change in the volume of saving, each price-level being weighted in proportion to the output of the goods to which it relates; so that the price-level of output as a whole remains unchanged.
+
+Thus a change in the natural-rate of interest will be accompanied by a temporary upset both of P and of P', though in opposite directions; but profits as a whole will remain at zero, the gains of one category of producers being balanced by the losses of the other. Thus there will be a direct and double stimulus to shift the character of output from the one category to the other, and, when this has been effected, both P and P' will return to their previous positions of equilibrium without there having been any occasion to disturb the average rate of earnings (though the process of transfer may have required a temporary upset[206]{#v1p206 .pagenum} of relative earnings in the two categories of production). The process will, indeed, have been essentially similar to what must needs occur every day when changes in relative conditions of demand and supply require some sort of shift and turnover in the character of production;—nothing will have occurred calculated to disturb profits or earnings as a whole.
+
+But if the change in the market-rate does not exactly correspond to a change in the natural-rate, what will be the tertiary effects of the rise of bank-rate which we have been considering? The decline in the rate of investment will cause a fall in Paddi-tional to any fall caused by the increase of savings, since there will be a reduction in the incomes of the producers of investment-goods available for the purchase of liquid consumption-goods, as necessarily follows from the Fundamental Equation.
+
+At this stage, therefore, we have a fall both in P and in P', consequent losses to all classes of entrepreneurs, and a resulting diminution in the volume of employment which they offer to the factors of production at the existing rates of earnings. Thus a state of unemployment may be expected to ensue, and to continue, until the rise in bank-rate is reversed or, by a chance, something happens to alter the natural-rate of interest so as to bring it back to equality with the new market-rate.
+
+Moreover, the longer this state of affairs continues, the greater is the volume of unemployment likely to be. For, at first, entrepreneurs may continue to offer employment on the old terms, even though it involves them in losses, partly because they are tied up with long-period contracts with the factors of production which they cannot quickly get out of, and partly because it will be worth while, so long as they hope and believe that the period of loss will be fairly short, to avoid the expenses of closing down and starting up again.[207]{#v1p207 .pagenum} But as time goes on, these motives will gradually lose their effect and cease to operate.
+
+There is also one more aggravation. So long as there is a prospect of losses, the natural-rate of interest will fall below its normal level, thus widening the gap between the natural-rate and the market-rate, and requiring a reduction of the latter perhaps beyond what is practicable.
+
+Finally, under the pressure of growing unemployment, the rate of earnings though, perhaps, only at long last will fall. This is the consummation of the whole process of pressure, if we can assume—as ordinarily we can—that the change in bank-rate had been dictated in the first instance by monetary reasons, local or international. For by this time two things will have occurred the one sooner but temporarily, the other later but more permanently—which will tend to relieve the monetary situation and so permit, at last, a reversal of the bank-rate policy; and a third factor may also be relevant.
+
+In the first place the decline in output due to unemployment will reduce the requirements of the Industrial Circulation. Also the fall in prices will tend to improve the foreign balance of the country and so enable it to retain or increase its gold. These things will happen quickly, and are real alleviations of the purely monetary position, so long as they last. Their mere occurrence is, therefore, often greeted with satisfaction, as though it were a final solution of the problem. Yet it is evident that these occurrences are of illusory advantage if they are regarded as anything more than a stage in a transition. For they are unreliable aids. If prices are low because entrepreneurs are accepting losses and not because costs of production have been reduced, a continuance of them can only result in a progressive increase of unemployment; and if the pressure on the supply of money has only been relaxed by the expedient of reducing output and employment,[208]{#v1p208 .pagenum} then monetary equilibrium will continue to require the indefinite prolongation of chronic unemployment.
+
+Thus it is only when what I have called the consummation of the process has been achieved, namely, the reduction of the rate of efficiency-earnings, that a true equilibrium will be re-established.
+
+The third factor, referred to above, which is also capable of bringing immediate relief, operates when the increase in the rate of interest is an increase relatively to rates abroad. For in this event there will be a reduction in the rate of foreign lending which will strengthen our country's gold position. But this also is incapable, as we shall see in the next section of this chapter and in more detail in Chapter 21, of restoring a true equilibrium, unless it is ultimately accompanied by a change in the rate of earnings.
+
+There has been no more harmful confusion within the field of monetary practice, than the belief that bank-rate has done its work when it has produced a fall in the price-level, irrespective of whether this is due to selling at a loss or to a decline in the costs of production, i.e. irrespective of whether the deflation which it has produced is a Profit Deflation or an Income Deflation.[^v1p208n1]
+
+Perhaps this discussion has been unnecessarily detailed and meticulous. The long and short of it is as follows:
+
+1\. Such changes in bank-rate, as cause the market-rate of interest to diverge from the natural-rate, have a direct effect, which is likely to be significant, on the profits of the producers of capital-goods and on their rate of production, partly by changing the demand-price for such goods and partly by influencing intending purchasers of such goods to postpone or anticipate[209]{#v1p209 .pagenum} their purchases; and also a direct effect, which is less likely to be significant, on the price-level of liquid consumption-goods in so far as the rate of savings is affected.
+
+2\. The change in P' thus brought about will upset the balance between investment and saving, which will, as a secondary effect, cause P to move in the same direction as P'—whether or not it has done so already as a consequence of a change in the rate of saving with the result that the profits of entrepreneurs producing consumption-goods will move in the same direction as the profits of those producing capital-goods.
+
+3\. The change in the average rate of profits, whether it is due to P' or to P, will alter the volume of employment which entrepreneurs will be prepared to offer at the existing rate of earnings.
+
+4\. A tendency will, therefore, be set up to change the prevailing rate of earnings in the same direction as P and P' and in the opposite direction to bank-rate.
+
+## (iii.) Some Special Aspects of Bank-rate {.unnumbered}
+
+There are certain special points arising out of the above, which must be noticed before we pass on:
+
+1\. A change in the other factors of the situation may sometimes involve an inevitable instability unless there is an anticipatory change in the bank-rate. For a fall in the bank-rate required to stimulate investment so as to balance increased saving must—whenever the increased investment takes the form of an increased output of fixed capital-precede the increase of saving by an interval dependent on the length of the productive process. Moreover, the anticipatory change in bank-rate must also be correctly understood by the business world; otherwise it may stimulate the producers of capital-goods without any corresponding readiness on the part of the producers of consumption-goods[210]{#v1p210 .pagenum} to reduce in-put—the latter not foreseeing the falling-off in the demand for their goods when the increased rate of saving, which is being anticipated, duly matures. Thus some fluctuations may be practically speaking-unavoidable.
+
+2\. When there is a need to change the rate of earnings because some change is occurring which affects the Standard of Value, there is no ready means of doing this except by a change of bank-rate which is deliberately designed to provoke a (temporary) disequilibrium between Saving and Investment, in order that in this way entrepreneurs may be induced by abnormal profits to raise the money-earnings of the factors of production or—if a fall in the price-level is the objective—by abnormal losses to reduce the money-earnings of the latter. When, that is to say, we want to effect a quasi-permanent change in the purchasing power of money—which is the same thing as to alter the money-rates of efficiency-earnings of the factors of production—we can, in the existing economic system, only do this by allotting to entrepreneurs abnormal profits which will stimulate them to bid against one another for the services of the factors of production and so raise the money-rate of efficiency-earnings, or abnormal losses which will depress them into withdrawing offers of employment and so, by the pressure of unemployment, into (ultimately) reducing efficiency-earnings in terms of money. And our means for effecting this temporary stimulus or depression is to rupture the equilibrium between Savings and Investment by establishing a bank-rate which purposely causes the market-rate of interest to differ from the natural-rate.
+
+3\. There is often a confusion as to the way in which easier terms of credit affect different classes of entrepreneurs. Since cheaper borrowing lowers the cost of production of all types of entrepreneurs, it is often supposed that it stimulates all alike to increase their output.[211]{#v1p211 .pagenum} But with correct forecasting this should not be the case. For other things being equal—an all-round reduction of the cost of production should not stimulate anyone to increase his output, inasmuch as the aggregate incomes of consumers, which are simply the aggregate costs of production under another name, available to purchase the output, are also being reduced to exactly the same extent. In this case interest is simply the money-rate of earnings of one of the factors of production; so that reducing it will not enable entrepreneurs as a body to market profitably any more goods than before. Since entrepreneurs are not always acquainted with such reasoning, easier credit is, it is true, liable to provoke mistaken forecasting. But, apart from this, the effect of easier credit on the costs of production should be, not to stimulate production all round, but to cause a change-over from certain forms of production to other forms; namely, from those for which interest is a relatively unimportant cost to those for which it is a relatively important cost, which partly depends on the duration of the process of production and does not even wholly coincide with the distinction between consumption-goods and capital-goods. That is to say, the effect of easier credit on the costs of production is not calculated in a closed system to stimulate the aggregate of productivity of all kinds. A fall in the rate of interest stimulates the production of capital-goods not because it decreases their cost of production but because it increases their demand-price.
+
+4\. It is not unusual for the stimulus to new investment to come about through a lower bank-rate first of all affecting the financial, as distinguished from the industrial, situation and so sending up the price-level of existing investments (including the price-level of working-capital, i.e. the wholesale standard). In so far as these investments are capable of reproduction, the prices of new capital-goods (in particular) will then rise[212]{#v1p212 .pagenum} in sympathy. This is a matter to which we shall return later on.
+
+5\. As we have hinted above, a change in bank-rate may itself alter the natural-rate of interest in the opposite direction to that in which bank-rate has been changed, by altering expectations as to the future course of prices. For example, if bank-rate falls, this tends to raise the natural-rate of interest, if it arouses expectations of a tendency towards rising prices, thus increasing the attractiveness of investment in terms of money. This is an extra reason, in the first instance, for expecting a fall of bank-rate to stimulate investment relatively to saving. But it is a reason which will probably produce a reaction a little later on after prices have risen, whereas this will not be so with a rise in the natural-rate of interest due to other causes than monetary expectations.
+
+6\. If we assume that the lending of money takes place according to the principles of a perfect market, it is evident that, given the demand-schedule of borrowers, the effective bank-rate and bond-rate must uniquely determine the production of capital-goods and hence, generally speaking, the volume of investment. So far, however, as bank loans are concerned, lending does not in Great Britain at least take place according to the principles of a perfect market. There is apt to be an unsatisfied fringe of borrowers, the size of which can be expanded or contracted, so that banks can influence the volume of investment by expanding or contracting the volume of their loans, without there being necessarily any change in the level of bank-rate, in the demand-schedule of borrowers, or in the volume of lending otherwise than through the banks. This phenomenon is capable, when it exists, of having great practical importance. We shall discuss the practical conditions which are likely to lead to its existence, its limitations and the use which can be made of it in Volume ii., Chapter 37. Meanwhile we[213]{#v1p213 .pagenum} are assuming that the Banking System works wholly by modifying its terms of lending and not by varying its attitude towards individual borrowers or by any form of rationing loans. This is for the sake of simplicity; for it is not difficult to adapt the general argument to the case where the rate of investment is partly determined (usually to quite a secondary extent) by the rationing policy of the Banking System as well as by its terms of lending.
+
+## (iv.) The Function of Bank-rate in Relation to External Equilibrium {.unnumbered}
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 213: reconstruct from the page image -->
+```
+External Equilibrium
+```
+:::
+
+There remains the function of Bank-rate as a means of preserving external equilibrium, even at the cost of upsetting internal equilibrium.
+
+We have seen in Chapter 11 (v.) that to a Central Bank, which adheres to an international gold standard (or to any objective standard other than the purchasing power of money itself), the problem of currency management presents itself not as a problem of keeping I = S, but as a problem of keeping B = L, where B is the value of the Foreign Balance and L the value of Foreign Lending, as defined in Chapter 9 (iv.). It deems it its business to take steps to cause B to exceed L, to cause L to exceed B, or to keep them equal to one another, according as it wishes to increase its gold reserve, to diminish it, or to maintain it unchanged. But although the problem presents itself to the Central Bank as one of keeping B=L, its national economic system will not in fact be able to maintain its equilibrium unless at the same time I=S. Thus the conditions for equilibrium in an international system are that we should simultaneously have
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 213: reconstruct from the page image -->
+```
+I=S, and B=L.
+```
+:::
+
+It happens, however, that the Bank's recognised instrument for achieving the desired relationship between[214]{#v1p214 .pagenum} B and L is the instrument of bank-rate—just as it would be if I = S was its sole objective. For the instrument of Bank-rate has been found by experience to influence the movement of gold into and out of a country's reserves, a rise of bank-rate increasing B-L and a fall diminishing it. Now changes of bank-rate which are aimed at preserving equilibrium between B and L may be expected to exercise a disturbing effect in the first instance on the equilibrium between I and S. But we shall see that-apart from the difficulties of the transition—there is always a level of bank-rate which is compatible in the long run both with the equilibrium of B and L and also with that of I and S. What is the complete theoretical explanation of the phenomenon? When we understand that, we shall have reached the kernel of the modus operandi of bank-rate as the instrument of control in the modern world of an international gold standard.
+
+We shall see that the extraordinary efficacy of bank-rate for effecting the above is due to the fact that it produces two reactions, one of them on L and the other on B, both in the right direction—one of them quick in action but not so durable, the other slow in action but calculated to establish gradually a new long-period equilibrium. Thus Bank-rate is both an expedient and a solution. It supplies both the temporary pick-me-up and the permanent cure—provided we ignore the malaise which may intervene between the pick-me-up and the cure.
+
+The detailed theory of this matter we will postpone to Chapter 21. But the essence of the matter can be set out briefly. Raising the bank-rate obviously has the effect of diminishing L, the net amount of lending to foreigners. But it has no direct influence in the direction of increasing B. On the other hand, just as the dearer money discourages foreign borrowers, so also it discourages borrowers for the purposes of home[215]{#v1p215 .pagenum} investment, with the result that the higher bank-rate diminishes I₁, the volume of home investment. Consequently total investment falls below current savings (assuming that there was previously equilibrium), so that prices and profits, and ultimately earnings, fall, which has the effect of increasing B, because it reduces the costs of production in terms of money relatively to the corresponding costs abroad. On both accounts, therefore, B and L are brought nearer together, until in the new position of equilibrium they are again equal. Thus, where the evil to be cured was an excess of L over B leading to an export of gold, the increase of bank-rate will have done its work when B and L, continually approaching one another, have regained equality. Or rather, in practice, the high bank-rate will quickly diminish L, even to the extent of bringing it below B; but, nevertheless, it will not be safe to relax it until it has had time to increase B, by when it will be practicable to keep B and L at an approximate equality without so high a bank-rate; and if the original reason for disequilibrium between B and L was a change in price-levels and not in interest-rates abroad, with a bank-rate no higher than that which existed before—at the beginning of our story—the bank-rate was raised.
+
+At the new level of equilibrium we shall once again
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 215: reconstruct from the page image -->
+```
+M1V1
+```
+:::
+
+have P = and I=S. But we shall also have B=L. 0 For since B moves in the opposite direction to P and P in the opposite direction to L-B, whilst L moves in the opposite direction to bank-rate, for every value of bank-rate there is a value of P at which B = L; and since S moves in the same direction as bank-rate and I moves in the opposite direction, there is always a value of bank-rate for which I = S. Consequently there is always a pair of values of bank-rate and of P at which both I = S and B = L.
+
+[216]{#v1p216 .pagenum}For example, let us imagine an automatic international gold system in which the quantity of money is solely determined by the amount of gold in the Central Bank, and Bank-rate is left to find its own level as a result of free competition between borrowers for the amount of bank-money available on the basis of the amount of gold in the Central Bank. It then follows from the above that in such conditions (assuming an absence of economic frictions and of time-lag, and in particular that the rates of money-earnings are free to move in response to the competition of entrepreneurs for the services of the factors of production) an amount of gold will flow in which is just sufficient to establish a price-level and a bank-rate at home which shall be such, relatively to price-levels and bank-rates abroad, as to keep both S=I and L=B at the same time.
+
+## (v.) The Relation of Bank-rate to the Quantity of Money {.unnumbered}
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 216: reconstruct from the page image -->
+```
+of Money
+```
+:::
+
+In a free loan-market (i.e. in the absence of the rationing of loans) a given level of bank-rate, taken in conjunction with all other relevant factors, must be uniquely correlated, if it is to be effective, with a given quantity of bank-money. That is to say, every effective alteration of bank-rate must be associated, except in so far as it is balanced by simultaneous alterations in other factors, by some alteration in the quantity of bank-money.
+
+But there is no simple or invariable relation between the effect of an alteration of bank-rate on the price-level, whether of liquid consumption-goods or of output as a whole, and the associated alteration in the quantity of bank-money. The volume of bank-money must be in due relation to the volume of output, the rate of earnings, the rate of profit, the velocities of different classes of deposits, and the requirements[217]{#v1p217 .pagenum} of the financial circulation. A change in bank-rate will have an effect, initially or subsequently, on all of these, and through them on price-levels. But its effect on these different factors will neither be in the same proportion on all of them at a given moment, nor in the same proportion on any one of them at different stages of a transition; so that it is not useful to say that a change in bank-rate changes price-levels because it is associated with changes in the quantity of bank-money-especially if this statement carries any suggestion that the price-levels will change more or less in the same proportion as the change in the quantity of bank-money. In particular, we may note the following points: (a) We have already seen that a rise in prices, which is due to an increase in the rate of earnings, will require a larger quantity of bank-money to support it than an equal rise which is due to the emergence of profits. Thus, as increased profits are gradually transmuted into increased earnings (in the manner to be examined in great detail in Book IV.), a larger and larger quantity of money is required; -which is part of the explanation of the cyclical character of some types of monetary fluctuation, inasmuch as a quantity of money which is adequate to support a rise of prices due to the second term of the Fundamental Equation is inadequate to support an equal rise due to the first term, with the result that as the first term increases, a reaction in prices becomes inevitable through lack of enough money to "finance" them.
+
+(b) If there is a change in the natural-rate of interest, the same bank-rate as before will require, if it is to be effective, to be associated with a changed quantity of money. Thus it is not, strictly speaking, a change in bank-rate as such which needs to be associated with a changed quantity of money, but a change[218]{#v1p218 .pagenum} in the market-rate of interest relatively to the natural-rate.
+
+(c) If the change in the market-rate of interest relatively to the natural-rate is due to a change in the volume of savings, it need not be accompanied by any change in the volume or character of output, but merely by the existing character of output being continued after this has ceased to be suitable to the changed volume of savings. In this case the change in the quantity of money required is likely to be small. But if, as is more commonly the case, the departure of the market-rate from the natural-rate is associated with a change in the volume of output and employment, this will involve a much more substantial change in the quantity of money—which, broadly speaking, will have to be changed in proportion to the change in the aggregate costs of production.
+
+(d) A change in bank-rate may in itself modify the velocities of circulation, by changing the amount of sacrifice involved in holding balances. To the extent that this is the case, a fall in bank-rate will decrease velocities. On the other hand, as we shall see in Volume ii., Chapter 26, an increased briskness of trade is likely to increase velocities. Thus a reduction of bank-rate which is associated with a stagnation of trade may decrease velocities, but one which is associated with brisk trade may serve to increase them on balance.
+
+(e) The reactions of a change in bank-rate on the financial situation will affect the volume of the Financial Circulation, and may affect it either in the same direction or in the opposite direction to its effect on the volume of the Industrial Circulation.[^v1p218n1]
+
+Bank-rate may affect the Financial Circulation in two ways. In the first place, when—as in Great Britain the rate of interest allowed on savings-deposits[219]{#v1p219 .pagenum} is largely governed by bank-rate (being fixed in many cases in a definite relationship to bank-rate), the volume of the former may sometimes tend to rise and fall with the level of the latter. More important, however, is its effect on what in Chapter 15 we shall call the "bear" position. We shall see there that an investment boom is likely to be associated with reduced requirements for money in the Financial Circulation in its early stages, but with increased requirements in the later stages.
+
+(f) If there is an investment boom at home, associated with a sharp rise in the natural-rate of interest, the market-rate may fall behind the natural-rate and yet at the same time rise absolutely. This absolute rise in the market-rate may, if it is a rise relatively to market-rates abroad, have in the first instance a more pronounced effect on L, the volume of foreign lending, than the investment boom is having on B, the amount of the foreign balance; with the result that gold may flow into the country and so provide fodder for the rise of price at home consequent on the market-rate of interest not keeping pace with the natural-rate.
+
+It appears, therefore, that the demand for money under (a) will be at first small, and that the total demand for money under (a) and (c) can sometimes be met wholly or in part, especially at first, by changes in true velocities under (d), by diminished requirements in the financial circulation under (e), or by gold imports under (f).
+
+Thus the total requirements of the monetary circulation are not associated in any stable or invariable manner either with the level of bank-rate and its influence on the rate of investment or with the level of prices; so that we shall be misled if we lay much stress on the changes in the total quantity of money when we are trying to trace the causation and the stages of a transition.
+
+But the fundamental reason for laying the stress on[220]{#v1p220 .pagenum} changes of bank-rate as affecting the level of the market-rate of interest relatively to the natural-rate, rather than on changes in the quantity of money, is this. Given associated changes in the total quantity of money and in the effective level of bank-rate respectively, it is via the latter that the ultimate modification in the purchasing power of money is generated, looking at the problem dynamically. The order of events is not that a change of bank-rate affects the price-level because, in order to make the new bank-rate effective, the quantity of money has to be altered. It is, rather, the other way round. A change in the quantity of money affects the price-level in the first instance, because, other things being equal, this means a bank-rate which will change the market-rate of interest relatively to the natural-rate; and it is only through the complex movements thus set up that a new equilibrium position is eventually reached, with a price-level corresponding to the new quantity of money.
+
+If we start from a position of equilibrium, then-provided that efficiency-earnings are stable—the condition for the continued stability of price-levels is that the total volume of money should vary in such a way that the effect of the corresponding volume of bank lending on the market-rate of interest is to keep the value of new investment at an equality with current saving.
+
+[^v1p186n1]: There are many incidental references to Bank-rate scattered through Prof. Cassel's post-war writings. But the most systematic treatment with which I am acquainted is to be found in his Theory of Social Economy, chap. xi.
+
+[^v1p186n2]: I believe that there is still a legal maximum (of 6 per cent) in force in the Isle of Man.
+
+[^v1p187n1]: For elaborate statistics of Bank-rate during the nineteenth century and its relation to market-rate, see Gibson's Bank Rate; the Banker's Vade MecиT. 2" Thoughts on the Separation of the Departments of the Bank of England" (1844); vide his Collected Tracts, p. 264.
+
+[^v1p188n1]: E.g., Official Papers, p. 48: "I do not myself put the rate of discount into the first place; my own way of looking at it was rather to lay stress upon the actual amount of money in the market to be loaned ".
+
+[^v1p188n2]: Cf. Official Papers, p. 52: "There is more capital in the hands of speculative investors, who come on the markets for goods as buyers, and so raise prices".
+
+[^v1p188n3]: Essays in Finance, second series, Essay II., Gold Supply, the Rate of Discount and Prices. E.g., Industrial Fluctuations, p. 241. At least so I understand him; for he has written no clear or systematic account of his views.
+
+[^v1p188n5]: Currency and Credit, chap. ix. pp. 132, 133 (3rd edition).
+
+[^v1p188n4]: Op. cit. (Eng. trans.) p. 478. Cf., also, Fundamental Thoughts in Economics, p. 128: "The supply of means of payment, and therefore also the purchasing power of the unit of money, is regulated essentially by the bank-rate".
+
+[^v1p189n1]: See particularly chap. vi., "Review of the so-called Correctives of the Foreign Exchanges". Prof. Clapham, however, has drawn my attention to a passage in Tooke's History of Prices, vol. ii. p. 296 (published in 1838), in which Tooke attributes to a rise of bank-rate the effect of "diminishing the facility, consequently the extent, of negotiations of foreign securities and of the financial arrangements of the banks of the United States. But more especially would a moderate pressure on the money market... have restrained the extravagance of extent to which credits were granted in America upon this country."
+
+[^v1p190n1]: This is probably the underlying assumption of the traditional doctrine, i.e. that high bank-rate simultaneously reduces the aggregate superstructure of credit whilst increasing that part of its basis which consists of gold. Cf. Withers, Meaning of Money, pp. 276, 277. But I do not remember to have seen the accuracy of this assumption tested by reference to statistics. According to my theory, it would not be true invariably but would require various special conditions for its fulfilment.
+
+[^v1p191n1]: Gold and Silver Commission, No. 9677, Official Papers, p. 49.
+
+[^v1p192n1]: Gold and Silver Commission, No. 9981, Official Papers, p. 130. There seems here to be some perplexity in Marshall's mind as to whether the new gold raises or lowers the rate of discount. Before the Indian Currency Committee he makes the chronological sequence clearer: "The new currency increases the willingness of lenders to lend in the first instance, and lowers discount; but it afterwards raises prices and, therefore, tends to increase discount" (Official Papers, p. 274; my italics). But here it is higher prices which increase discount, whereas in the passage quoted above it is the demand for capital due to the expectation of higher prices which does so.
+
+[^v1p192n2]: Gold and Silver Commission, No. 9686, Official Papers, p. 51.
+
+[^v1p193n1]: Good and Bad Trade (pp. 61–63).
+
+[^v1p195n1]: Tooke, History of Prices, 1838–39, pp. 120 et seq. Hume's theory was propounded in a famous speech on the Management of the Bank of England delivered in the House of Commons on July 8, 1839.
+
+[^v1p195n2]: Op. cit. pp. 153–54.
+
+[^v1p196n1]: The explanation of this on my theory is, of course, that movements of bank-rate have so often represented a belated and inadequate effort to follow a movement of the natural-rate.
+
+[^v1p197n1]: Geldzins und Güterpreise, p. 93.
+
+[^v1p197n2]: Wicksell also used the term "real" interest in the above sense. But the "natural" rate of interest as defined above is on no account to be confused with Irving Fisher's "real" rate of interest, namely the money-rate corrected by reference to any change in the value of money between the loan's being advanced and its being repaid. Cf. Hayek, Geldtheorie und Konjunkturtheorie, pp. 124–25.
+
+[^v1p197n3]: Though this will involve—which Wicksell does not bring out a continual rise in the rate of money-earnings, but one which is never quite sufficient to wipe out profits; and this rise will require, in turn, to be fed by a continual increase in the quantity of money.
+
+[^v1p198n1]: Vide his Theory of Social Economy (Eng. trans.), p. 479.
+
+[^v1p198n2]: E.g. op. cit. p. 480; Fundamental Thoughts on Economics, p. 129.
+
+[^v1p198n3]: There are many small indications, not lending themselves to quotation, by which one writer can feel whether another writer has at the back of his head the same root-ideas or different ones. On this test I feel that what I am trying to say is the same at root as what Wicksell was trying to say.
+
+[^v1p199n1]: Geldzins und Güterpreise, pp. 82–84.
+
+[^v1p199n2]: I should have made more references to the work of these writers if their books, which have only come into my hands as these pages are being passed through the press, had appeared when my own thought was at an earlier stage of development, and if my knowledge of the German language was not so poor (in German I can only clearly understand what I know already! so that new ideas are apt to be veiled from me by the difficulties of language). I find Dr. Neisser's general attitude to monetary problems particularly sympathetic, and am hopeful that he may feel the same about my work. There are also some other recent German writers covering the same line of country, whose work I have only glanced at.
+
+[^v1p208n1]: For a classical example of inis confusion, see Report of the Committee on the Currency and Bank of England Note Issues (Cmd. 2393, 1925)—the report on the strength of which Great Britain committed herself to a return in that year to the pre-War parity of the gold standard.
+
+[^v1p218n1]: For the distinction between the Financial Circulation and the Industrial Circulation, see Chapter 15 below.

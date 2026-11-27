@@ -1,0 +1,20 @@
+#!/bin/zsh
+# Extract the scan of printed page(s) as a downscaled PNG for proofreading.
+# Usage: scripts/pageimg.sh VOL PAGE [PAGE ...]     (arabic page numbers)
+# Writes source/pages/vVOL/pNNN.png
+set -e
+vol=$1; shift
+pdf=$(ls source/pdf/v${vol}-*.pdf)
+off=$(python3 -I -c "import sys; sys.path.insert(0,'scripts'); import structure_v${vol} as s; print(s.SEQ_OFFSET)")
+mkdir -p source/pages/v${vol}
+tmp=$(mktemp -d)
+for page in "$@"; do
+  pdfpage=$((page + off + 1))
+  pdfimages -f $pdfpage -l $pdfpage -png "$pdf" "$tmp/x"
+  big=$(ls -S "$tmp"/x-*.png | head -1)
+  out=$(printf "source/pages/v%s/p%03d.png" $vol $page)
+  sips -Z 1700 "$big" --out "$out" >/dev/null
+  rm -f "$tmp"/x-*.png
+  echo "$out"
+done
+rmdir "$tmp"

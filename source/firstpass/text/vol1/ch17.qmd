@@ -1,0 +1,172 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Changes due to Monetary Factors {#ch-17}
+
+[262]{#v1p262 .pagenum}
+
+It does not make much difference to the subsequent course of the argument whether the balance between the demand and supply of money for the Industrial Circulation is changed as a result of a change in the total supply of money or of a change in the requirements of the Financial Circulation, or of a change in the requirements of the Industrial Circulation relatively to the value of output, or of a change in the volume of Incomes. For example, if the requirements of the Industrial Circulation are falling relatively to the value of output, this means that entrepreneurs are getting back against current sales more money than they require to maintain output at the existing bill of costs, so that the Banking System finds itself with redundant lending power at the old equilibrium, just as it would if the total supply of money had been augmented. It will be sufficient, therefore, to consider the case of a change in the total supply of money.
+
+## (i.) The Industrial Consequences of a Changed Supply of Money {.unnumbered}
+
+By what route will the injection of an increased quantity of money into the monetary system, or a withdrawal of money from it, bring about a new equilibrium at a changed price-level?
+
+Since the injection of an increased quantity of cash (using this word to include Central Bank reserves) into[263]{#v1p263 .pagenum} the monetary system will increase the reserve-resources of the member banks, it will, for reasons already explained, render the latter more willing lenders on easier terms; that is to say, the new money stimulates the banks to put resources at the disposal of those borrowers who are ready to employ them, if they are offered on satisfactory terms. Conversely, a withdrawal of cash from the monetary system, by reducing the reserve-resources of the member banks, influences the latter to withdraw resources from borrowers.
+
+Now it may be that part of the proceeds of the new loans will find their way indirectly to the Savings-deposits or to the Business-deposits B, thus augmenting the Financial Circulation. But the rest must, directly or eventually, find its way into the hands of the entrepreneurs. This being so, it is, in general, probable that the greater ease of borrowing will-whatever other effects it may also have-influence entrepreneurs in one or other of three ways:
+
+(i.) The lower rate of interest will stimulate the production of capital-goods by raising their prices. Moreover this tendency may be further encouraged if at the same time the effect of ampler and cheaper money for the Financial Circulation is having the effect of raising security-prices.
+
+(ii.) In so far as there was previously an unsatisfied fringe of would—be entrepreneur borrowers (which, as we shall see subsequently, is sometimes the case) who were ready to borrow, if they had been able, even at the old terms, and also, on the other hand, an unemployed fringe of the factors of production, certain entrepreneurs will now be enabled to offer employment to an additional quantity of the factors of production at the existing rates of remuneration.[^v1p263n1]
+
+[264]{#v1p264 .pagenum}(iii.) Certain entrepreneurs may now be willing to increase their output even if this means making higher offers than before to the factors of production because (as the ultimate result of the influx of new money) they foresee profits.
+
+Thus in all three cases there will be, sooner or later, an increase in the value of new investment, whether in the form of fixed capital or of working capital; and, probably, an increase in output as well. Yet there is no reason to suppose that the effect of a change in the quantity of money on the rate of saving will be such as to compensate the change in the rate of investment. There is, indeed, a general presumption that the effect
+
+on saving, if any, will be opposite in direction to the effect on investment, the easier terms to borrowers meaning less satisfactory terms to lenders, so that what stimulates the one retards the other. Therefore, whatever rise of prices takes place as a result of a rise, if any, in the rate of earnings, a further rise, superimposed on this, must occur as the result of an increase of investment relatively to saving. In other words, whether or not the aggregate of O is increased, the part of O which consists in the output of available income will not be increased as much as the part of M₁ V₁ which is spent on the purchase of available
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 264: reconstruct from the page image -->
+```
+M₁V{^v1p264n1}
+```
+:::
+
+[^v1p264n1]
+
+income, so that P will rise in excess of by an I'—S amount which, as we have seen, is measured by; whilst II will rise by an amount which is measured I-S, 1 by
+
+In the most straightforward case where there is in the[265]{#v1p265 .pagenum} first instance no change in the rates of efficiency earnings, i.e. where entrepreneurs do not improve their offers to the factors of production, the whole of the initial rise in prices is due to the second term, i.e. to the stimulus to investment caused by the easier conditions of borrowing. It may even be that in the first instance there will be no change either in the rates of efficiency-earnings or in the volume of employment, so that M₁V, is unaltered, the initial effect of the new money on prices operating wholly through the stimulus to investment. In this case it is probable that comparatively little new money will be needed to augment the Industrial Circulation, and any surplus beyond this will have to be temporarily absorbed by a decrease of Velocities or an increase in the Financial Circulation.
+
+But the consequence of a change in prices due to the inequality of I and S is, as we have seen in Chapter 11, to give a windfall profit to entrepreneurs. Under the stimulus of this profit the secondary phase of the transition is introduced. For the stimulus of profit influences entrepreneurs to bid more eagerly for the services of the factors of production, and so causes the rate of efficiency-earnings M₁V1 0 to increase, whether or not this has already occurred to a certain extent in the primary phase.
+
+So far we have assumed that the supply of money has been increased and that the terms of lending are easier. But the same argument applies mutatis mutandis where it is a case of a diminished supply of money and stiffer terms for lending.
+
+## (ii.) The Diffusion of a Change in the Total Deposits between the Different Kinds of Deposits {.unnumbered}
+
+We may now at the expense of some recapitulation-consider in more detail by what routes an increase[266]{#v1p266 .pagenum} in the total deposits distributes itself between the Savings-deposits, the Business-deposits and the Income-deposits.
+
+Obviously, the first effect of a new loan by a bank is to increase the deposits of the borrower by the amount of the loan. Now it is uncommon for a borrower to borrow, not for any business or investment purpose, but to meet his personal expenditure on consumption; at any rate, bank loans of this kind are so small a proportion of the whole that we can in general neglect them. Further, it would be unusual to borrow merely in order to add the money to the Savings-deposits, since the interest payable by borrowers always exceeds the interest allowed to depositors; so that this contingency also we can neglect. Generally speaking, therefore, the proceeds of a new loan are added in the first instance to the Business-deposits.
+
+Some part of this addition to the Business-deposits will probably find its way, more or less directly, into the hands of entrepreneurs, who are encouraged by the easier terms of borrowing, to be used by them to meet an increased earnings-bill M₁V₁. This increased earnings-bill—as we have seen above—may or may not
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 266: reconstruct from the page image -->
+```
+MV
+```
+:::
+
+0, be associated with an increase in 1 the rate of efficiency-earnings. Thus a part of the new money will quickly find its way from M₂ into M₁, the Income-deposits, and a corresponding part will remain in the Business-deposits A to look after the increased turnover of the entrepreneurs corresponding to their increased earnings-bill. Some small increase in Business-deposits A may also be required as a result of the emergence of profits.
+
+The rest of the addition to the Business-deposits—which may conceivably amount in the first instance to the whole of the additional money—will fall into the hands of speculators and financiers, i.e. of persons who wish to buy commodities or securities with borrowed[267]{#v1p267 .pagenum} money. This will raise the price of securities, and the boom in securities thus brought about will probably increase the Stock Exchange turnover. Thus a part, but usually a very small part, of the new money will have to be retained in the Business-deposits B to look after the increased money-turnover of securities. Now for every buyer of a security (or commodity) there must be a seller. The seller may use the proceeds to buy some other security, in which case the rise in price of securities will spread from one category to another. But as the price of securities continues to rise, one or other of two things must, sooner or later, happen. It may be that this price-rise will furnish windfall profits to the producers of new investments, with the result that, via the new issue market or otherwise, increased funds will reach the hands of entrepreneurs for the purpose of increasing, or endeavouring to increase, the output of investments. The further course of events will then be the same as in the case already considered.
+
+The other alternative is that the rising prices of securities will cause a difference of opinion to develop between two sections of the financial community, one section (the "bulls") believing in the continuance of the price-rise and willing to buy with borrowed money, the other section (the "bears ") doubting the continuance and preferring to sell securities for cash or bills or other liquid assets. Or, in so far as the banks are themselves buying securities, it will be sufficient if a "bear" position develops. Now in so far as the bears' funds are lent to the bulls otherwise than through the Banking System, the Stock Exchange boom can continue with the aid not only of the new money but also of the proceeds of the bears' sales. But in so far as the bears add the proceeds of their sales (or of their refraining from buying securities with their current savings) to the Savings-deposits, this uses up part of the new money in appropriately increasing M3.
+
+[268]{#v1p268 .pagenum}Thus all the new money will eventually find its way either to M₁, corresponding to (1) the increased earnings-bill M₁V1, or to M₂ to look after either (2) the increased entrepreneurs' turnover or (3) the increased Stock Exchange turnover, or to M₂ to provide for (4) the enlargement of the "bear" position.
+
+Now so long as the new money is absorbed by (3) and (4), without, however, stimulating the output of new investment, there will be no effect on the purchasing power of money, since, although I (the value of the output of new investment) will have increased, I' (the cost of this output) will not have increased. But in so far as the earnings-bill M₁V₁ is increased, and also in so far as entrepreneurs change over from the production of consumption-goods to that of capital-goods under the influence of the profits obtainable from the production of the latter on account of their rise in price, not only will P increase (i.e. the purchasing power of money decline) but I' - S will increase, with the result that P will increase (temporarily) by more
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 268: reconstruct from the page image -->
+```
+M, V₁
+```
+:::
+
+than 1 has increased. 0
+
+Thus the effect of the new money in the first instance is unless it is needed to balance changes in V₁ or V2:
+
+(i.) To increase M3, M₂ and P' (the price-level of new investment-goods), whilst leaving I' - S, M,V,
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 268: reconstruct from the page image -->
+```
+and P unchanged; or
+```
+:::
+
+(ii.) To increase I' - S and P, whilst leaving M₁V,
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 268: reconstruct from the page image -->
+```
+unchanged; or
+```
+:::
+
+1 1 (iii.) To increase I' - S, M₁V,₁ and P, whilst leaving M₁V₁ 0 unchanged; or M₁V₁ 0 (iv.) To increase I' - S, M₁V1, and P.
+
+Changes in M3, M₂ and P' can, of course, also occur in cases (ii.), (iii.) and (iv.).
+
+[269]{#v1p269 .pagenum}In the last three cases Prises and to a greater extent, in the first instance, than can be accounted
+
+for by any increase in M.V. 0 1
+
+Nevertheless, so long as
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 269: reconstruct from the page image -->
+```
+M₁V1
+```
+:::
+
+P'>P or P> there can be no position of equili—0 brium. For the increase of P' relatively to P and the increase of P, in so far as it is due to an increase in I'—S, cause profits, and thereby stimulate entrepreneurs to improve their bids for the services of the factors of production. This must continue until M₁V1 0
+
+has settled down at a higher figure, which is in equilibrium with the new total quantity of money and also with values of P and P' which are enhanced relatively to their old values in a degree corresponding
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 269: reconstruct from the page image -->
+```
+M₁V₁
+```
+:::
+
+to the amount by which 1 has been increased. 0
+
+## (iii.) The Problems of the Transition {.unnumbered}
+
+We have seen that the price-level will have responded to the increased (or decreased) quantity of money as soon as the second term of the Fundamental Equation is affected. Thus the effect of the new money on prices will be rapid. But, as we have also seen, we must not, therefore, assume that a new equilibrium has been established at this stage. So long as entrepreneurs are enjoying windfall profits (or losses), the position is unstable. If it is a case of profits, they bid against one another for the services of the factors of production, until the latter have risen to a level at which costs of production and sale proceeds are again equal. If it is a case of losses, they throw factors of production out of employment until the latter agree to accept a rate of remuneration at which the costs of production no longer exceed the sale proceeds. Only when the stimulation (or retardation)[270]{#v1p270 .pagenum} of investment has worked itself out in an increase (or decrease) of M₁V, will the lending capacity of the banks be again restored to equilibrium with saving (for the excess loans will be balanced by the accrual of profits at the end of each production period and will, therefore, be again available, directly or indirectly, for the next production period) and with the task of furnishing an Industrial Circulation appropriate to the now increased (or decreased) I'—S earnings-bill. But, finally, the second term will 0 have to fall back again to zero; the banks no longer commanding a surplus lending power wherewith to stimulate investment to outstrip savings (or vice versa). A new equilibrium will have been established
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 270: reconstruct from the page image -->
+```
+M₁V₁
+```
+:::
+
+0 1 with both Pand at a higher (or lower) level corresponding to the increased (or decreased) volume of money.
+
+It must not be supposed, however, that this transition from an enhancement of prices as a result of an increase in the second term of the Fundamental Equation to their enhancement as a result of an increase in the first term will necessarily take place smoothly. If it is a case of reducing the rate of earnings, the factors of production may resist the fall, with the result that their period of unemployment may be prolonged. Moreover investment may continue to exceed (or fall short of) saving after what should be a sufficient alteration of M₁V₁ has taken place, with the result of driving prices to a higher (or lower) value than can be permanently sustained. Thus a series of minor oscillations backwards and forwards will be set up before the final position has been reached. 1
+
+Furthermore, if we are not dealing with a closed system, part of the initial increase (or decrease) in the supply of money relatively to the demand at the old equilibrium will probably be obliterated by an export or import[271]{#v1p271 .pagenum} of gold. For to take the case of an increased supply—the easier terms for lending will tend to increase Foreign Lending, whilst the Foreign Balance, so far from increasing so as to balance this, will tend to diminish under the influence of the rising domestic price-level.
+
+Since the movement of gold will tend to reproduce abroad (though presumably on a relatively smaller scale) the same situation as at home, the effect of the above will be to diffuse the effects of the change of the supply of money over a wide area and so diminish their degree.
+
+If, however, the increased supply of money is in fact due to an import of gold, resulting from a previous excess of the Foreign Balance over Foreign Lending, then the changes at home, which this import of gold sets in train, will all be in the direction of restoring, instead of disturbing, our country's external equilibrium.
+
+We may remark that there is an element of disequilibrium which may continue even when average efficiency-earnings have been reduced to a level which is in equilibrium with the reduced volume of money. If the money-rates of remuneration of the different factors of production could be reduced simultaneously and in an equal proportion, no one need suffer, when once this point has been reached. But there is generally no means of securing this. The effect of contraction is not to secure an equal reduction all round, but to concentrate the reduction on those particular factors which are in the weakest bargaining position or have the shortest contracts governing their rate of money-earnings. It may be a very long time before relative rates of efficiency-earnings are restored to their former proportions. Nor is this an evil peculiar to deflation; there is an analogous mal-distribution of earnings which is equally characteristic of an inflation.
+
+The essential awkwardness lies in the fact that a change in the total quantity of bank-money is algebraically[272]{#v1p272 .pagenum} consistent for a time with more than one set of consequences. A change in the quantity of money will change the rate of investment; the change in the rate of investment will bring with it profit or loss; and the stimulus of profit or loss, if carried far enough and continued long enough, will change sooner or later the average rate of earnings; and at long last the change in individual rates of earnings will again conform appropriately to the change in the average rate of earnings, instead of being dispersed inequitably about the average as they will be at first and perhaps for a period of years. But there is no necessity for these adjustments to come about at once.
+
+Since neither economists nor bankers have been quite clear in their minds as to the character of the causal process through which a reduction in the quantity of money leads eventually to a new equilibrium at a lower level of money-earnings and of prices, they have been apt to contemplate a deflation too light-heartedly. Bankers are over-encouraged by the comparative ease with which they bring prices down, and think that the job is already done when only the first and easiest step has been accomplished; and they are then taken by surprise at the protracted period of unemployment and business losses which ensues before the money-earnings per unit of output are adjusted to the new equilibrium. For economists have tended to overlook both the possibility of a short-period divergence between prices and efficiency-wages and the impossibility of a long-period divergence between them. We are often told (e.g.) that a rise of bank-rate causes prices to fall, which "makes a country a good one to buy in and a bad one to sell in ",, etc., etc. We are not told that a rise of bank-rate causes wages to fall. But if not, what is to happen to entrepreneurs and to employment? And if so, what is the nature of the transition from high bank-rate to low prices and from low prices to low wages?
+
+[273]{#v1p273 .pagenum}It may be considered a defect that the Central Banking Authority has in most modern economic systems no means of acting directly on the first term of the Fundamental Equation that it cannot directly influence the level of efficiency-earnings. In Bolshevist Russia or in Fascist Italy it may be possible by decree to change the money-rate of efficiency-earnings overnight. But no such method is available in the systems of Capitalistic Individualism which prevail in most of the rest of the world. It was not open to the British Treasury when at the time of the return to the Gold Standard the Standard of Value was by its decree raised 10 per cent to decree at the same time that efficiency-earnings should be reduced all round by 10 per cent. On the contrary, the first term of the equation can only be influenced indirectly--raised by stimulating entrepreneurs with abundant credit and abnormal profits, lowered by depressing them with restricted credit and abnormal losses. When bank-rate is raised, not in the interests of equilibrium to keep the second term from rising, but in order to bring the first term down, this means that the object of the higher bank-rate is to involve entrepreneurs in losses and the factors of production in unemployment, for only in this way can the money-rates of efficiency-earnings be reduced. It is not reasonable, therefore, to complain when these results ensue.
+
+Thus there is a vital difference between a change in bank-rate which is intended to prevent a Profit Inflation (or Deflation) and one which is intended to cause an Income Deflation (or Inflation); for the former operates to preserve equilibrium by adjusting the market-rate of interest to the natural-rate, whereas the latter operates via disequilibrium by forcibly divorcing the market-rate from the natural-rate.
+
+For these reasons our existing monetary mechanism, whilst capable of being used efficiently as we shall see—for the avoidance or mitigation of credit fluctuations, is[274]{#v1p274 .pagenum} singularly ill-adapted for achieving an Income Deflation. I am doubtful, therefore, whether those are right who believe that a period of deflation generally does less harm than a period of inflation. It is, of course, true that real wages are apt to be higher (for those who are still employed) during the deflationary phase than during the inflationary phase; for during the former phase entrepreneurs are paying the factors of production more, and during the latter phase less, than the equivalent of what they produce. From the standpoint of distributive justice it may be preferable to rob the entrepreneur for the benefit of the consumer than to rob the consumer for the benefit of the entrepreneur. But we must not overlook the fact that the former is associated with under-employment and with savings running to waste, whilst the latter means full employment, perhaps over-employment, and a large addition to capital wealth. The warmest advocates of the value of leisure would scarcely prefer the leisure of severe unemployment to the over-stimulated activity of a boom, and enthusiasm about a high level of real-wages may be cooled by a realisation that the increment of real-wages is being paid at the expense of the accumulation of wealth by the community.
+
+At any rate, it is certain that the opinion, which I have sometimes heard expressed, that the real wealth of the community increases faster, in spite of appearances to the contrary, during a depression than during a boom, must be erroneous. For it is a high rate of investment which must necessarily by definition be associated with a high rate of increment of accumulated wealth. Thus I am more disposed to sympathise with Mr. D. H. Robertson, who thinks that much of the material progress of the nineteenth century might have been impossible without the artificial stimulus to capital accumulation afforded by the successive periods of boom, than with the puritans of finance—sometimes extreme individualists, who are able, perhaps, to[275]{#v1p275 .pagenum} placate in this way their suppressed reactions against the distastefulness of Capitalism—who draw a gloomy satisfaction from the speculative and business losses, the low prices, and the high real-wages, accompanied, however, by unemployment, which characterise the typical depression.[^v1p275n1] Nor is it a sufficient justification of the latter state of affairs, that, necessity being the mother of invention, there are certain economies and technical improvements which the business world will only make under the stimulus of distress; for there are other improvements which will only mature in an atmosphere of optimism and abundance.
+
+Finally, where our Central Bank is a member of an international monetary system, bank-rate policy will sometimes have to be brought into action, neither to prevent credit fluctuations nor to establish a new equilibrium level of prices, but deliberately to provoke a profit inflation or deflation in order to keep step with a similar disturbance occurring in the outside world.
+
+[^v1p263n1]: Since the rate of remuneration to the factor Capital is less than before, owing to the fall in the rate of interest, the above is compatible with an increase (but probably only a small one) to the other factors of production.
+
+[^v1p264n1]: In this and the succeeding chapters I shall sometimes ignore the distinction between the purchasing power of money and the price-level of output as a whole, and the extra complication due to the fact that I and I' are not necessarily equal. But where the essence of the argument is affected, I shall, of course, draw attention to this.
+
+[^v1p275n1]: See, however, Chapter 19 § (i.) below.
