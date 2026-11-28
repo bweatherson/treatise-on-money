@@ -194,9 +194,26 @@ things the scan settles.
   HTML block. Use Mermaid only for tree diagrams.
 - **Upright (roman) symbols** that the scan sets differently from italic ones
   in the same formula: use `\mathrm{}` (Ch. 6 "PT = MV", Ch. 8).
-- **Misprints in the 1930 text** ("entrepeneurs", "from a a reduction",
-  "willhave") are kept as printed. Flag one with CHECK only if the reading
+- **Misprints in the 1930 text** ("entrepeneurs", "from a a reduction")
+  are kept as printed. Flag one with CHECK only if the reading
   itself is in doubt.
+- **A hyphen at a line end** may belong to the word or only to the line
+  break. Settle it from the same word printed mid-line elsewhere in the
+  Treatise, including the Index. Failing that, use Keynes's other books, the
+  *Economic Consequences of the Peace* and the *General Theory*. With no
+  evidence, keep the hyphen. NOTES.md lists the cases settled so far
+  ("Under-consumption", "inter-allied", "kick-back" with the hyphen;
+  "middlemen", "extraordinary" closed up).
+- **Damaged or badly printed type, and faults in the scan** (a broken sort, a
+  mark that failed to ink, a smudge, a crease that distorts the page) are a
+  different case: print what the sense requires, with no note. Such faults may
+  come from the printing or from this copy, not from the setting, and other
+  copies may not have them. Examples:
+  - i.19: the comma in "partly due, I think," prints as a full stop.
+  - i.268: a smudged subscript is read as $M_3$.
+  - i.359: "willhave" is restored to "will have". The letters are out of line
+    and the line falls short of the margin, which points to a crease, not a
+    missing space in the type.
 
 ## Volume II notes
 

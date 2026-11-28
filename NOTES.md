@@ -91,16 +91,45 @@ done). `build.py` only overwrites files whose status is still `ocr`.
 
 ### Open questions for the editor (CHECK comments still in the text)
 
-- **p. i.19 (Ch. 1):** the mark after "partly due" is damaged. It is read as a
-  comma, but it could be a full stop.
-- **p. i.268 (Ch. 17):** the subscript in "$M_3$ to provide for (4)" is clogged
-  with ink. Context suggests 3, but the glyph could be 2.
-- **p. i.359 (Ch. 21):** the 1930 printing runs "willhave" together, and it is
-  kept as printed. Restore the space?
-- **p. ii.383 (Ch. 37):** "kick-back" is broken at a line end and appears
-  nowhere else, so the hyphen is a guess.
-- **p. ii.402 (Ch. 38):** the same applies to "inter-allied", which keeps its
-  hyphen by analogy with "Inter-governmental".
+None at present.
+
+### CHECK questions resolved by the editor
+
+- **p. i.19 (Ch. 1):** the scan shows a full stop after "partly due" (a round
+  dot with no tail), but the sentence needs a comma: "partly due, I think, to a
+  confusion". The comma is printed. A fault like this may come from the
+  printing rather than the setting, and other printings may not have it.
+  Close-up: `source/pages/v1/zoom/CHECK-i019.png`.
+- **p. i.268 (Ch. 17):** the subscript in "$M_3$ to provide for (4)" is smudged
+  with ink. It is read as 3: its rounded base fits a 3, not the flat base of the
+  2s on the page, and item (4), the "bear" position, belongs to the
+  savings-deposits, $M_3$. Close-up: `source/pages/v1/zoom/CHECK-i268.png`.
+- **p. i.359 (Ch. 21):** the scan runs "willhave" together; the space is
+  restored. The scan looks distorted rather than mis-set: the final "l" of
+  "will" sits a little low, and "have" doesn't reach the right margin. No
+  typesetter would do either deliberately. The likeliest cause is a small
+  crease in the page affecting the scan, or else a printing fault.
+- **Hyphens at line ends** (pp. ii.383, ii.402, and three cases that had no
+  CHECK). Each word is split at a line end, so the scan can't show whether the
+  hyphen is real. Each was settled from the mid-line forms in the Treatise
+  first, then from Keynes's other books:
+  - "Under-consumption" (i.178): hyphen kept. The Treatise's own Index prints
+    "Under-consumption" mid-line, and the *General Theory* hyphenates it
+    7 times.
+  - "inter-allied" (ii.402): hyphen kept. The *Economic Consequences of the
+    Peace* hyphenates it all 3 times ("Inter-Allied" 2×, "inter-allied" 1×).
+  - "middlemen" (i.193): closed up from "middle-men". Volume II prints
+    "middleman" and "middlemen" closed up, mid-line.
+  - "extraordinary" (ii.369): closed up from "extra-ordinary". It is closed
+    up about 15 times in the Treatise, 15 in the *Peace* and 4 in the
+    *General Theory*.
+  - "kick-back" (ii.383): no occurrence in any of the three books. The hyphen
+    is kept as the safer choice.
+  - Sources checked: the *Peace* from Project Gutenberg (1920 Harcourt, Brace
+    and Howe edition), and the *General Theory* from Project Gutenberg
+    Australia (apparently the 1973 *Collected Writings* text). Neither is a
+    Macmillan London printing, so they support the Treatise's own evidence
+    rather than override it.
 
 ### Judgement calls made without a CHECK
 
@@ -115,9 +144,6 @@ done). `build.py` only overwrites files whose status is still `ocr`.
 - **Footnote marks (ii.271):** the table swaps two marks, so Spain's mark
   points to the note about Holland and vice versa. They are kept as printed.
   Consider an editorial note.
-- **Hyphens at line ends:** "middle-men" (i.193), "Under-consumption" (i.178)
-  and "extra-ordinary" (ii.369) are each hyphenated at a line break, so the
-  hyphen is a judgement call.
 
 ### Build-script fixes made for Volume II (learned from Volume I)
 
