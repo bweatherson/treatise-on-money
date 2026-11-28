@@ -14,9 +14,10 @@ held by the University of California
 in Great Britain by R. & R. Clark of Edinburgh, whom Keynes thanks in the
 Preface as the printers of the book, so it appears to share its setting of type,
 and its pagination, with the Macmillan first edition.
-The starting point was the Google OCR of those scans. Volume I has been
+The starting point was the Google OCR of those scans. Both volumes have been
 corrected page by page against the page images, with the equations, tables
-and diagrams reset.
+and diagrams reset. So far that correction has been done automatically (see
+Status below).
 
 ## Conventions
 
@@ -33,9 +34,14 @@ and diagrams reset.
 
 ## Status
 
-Both volumes are complete and proofread against the 1930 scans: Books I–VII,
-the Preface and Keynes's Index. Page references in the Index link to the
-pages they cite.
+Both volumes are complete: Books I–VII, the Preface and Keynes's Index. Page
+references in the Index link to the pages they cite.
+
+The text has so far been proofread **automatically**: AI models compared each
+page with its scan and corrected the OCR, and scripts checked the page
+markers, footnotes and mathematics. **Manual proofreading**, page by page
+against the scans, is in progress. Until it is finished, expect occasional
+errors.
 
 Editorial additions are confined to a few bracketed notes. For example, a note
 under the redrawn chart in Chapter 37 says that its curves are traced by hand.

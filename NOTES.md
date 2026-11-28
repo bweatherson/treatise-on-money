@@ -82,11 +82,20 @@ localhost.
 - **Scans** are extracted from the PDFs when first viewed and cached in
   `source/pages/review/`, which git ignores.
 
-## Status (27 Nov 2026)
+## Status (28 Nov 2026)
 
-- **Volume I is proofread.** All 21 chapters and the Preface have been checked
-  page by page against the scans, and every chapter is marked
-  `status: proofread`.
+- **All proofreading so far is automatic.** Claude agents compared every page
+  with its scan and corrected the text. Scripts then checked page markers,
+  footnotes and MathJax, and Claude spot-checked a few pages against the scan
+  images. The editor has settled the CHECK questions but has not yet read the
+  text.
+  - **What `status: proofread` means:** this automatic pass, plus protection
+    from `build.py`. It does not mean a person has proofread the chapter.
+  - **Manual proofreading** is in progress, page by page, with the review
+    dashboard below. Its progress is recorded in `review/state.json`.
+- **Volume I is automatically proofread.** All 21 chapters and the Preface
+  have been checked page by page against the scans, and every chapter is
+  marked `status: proofread`.
   - All equations (displayed and inline), tables, diagrams (Ch. 1, as
     Mermaid) and graphs (Ch. 20, as SVG) are rebuilt.
   - Italics, em-dashes, quotation marks, paragraph breaks and footnote
@@ -95,12 +104,13 @@ localhost.
   - `scripts/check.py 1` reports no problems: every page from 1 to 363 has
     exactly one marker, and every footnote reference has a definition.
   - The rendered HTML has no MathJax errors.
-  - Spot-checked against the scans by hand: pp. 60 (table), 188 (six
-    footnotes), 239 (equations) and 323 (figures).
+  - Spot-checked against the scan images (by Claude): pp. 60 (table), 188
+    (six footnotes), 239 (equations) and 323 (figures).
 - The first-pass OCR output is kept in `source/firstpass/text/` for
   comparison, e.g. `diff source/firstpass/text/vol1/ch10.qmd text/vol1/ch10.qmd`.
-- **Volume II is proofread** (Chs. 22–38 and Keynes's Index), with every
-  page checked against the scans and every file marked `status: proofread`.
+- **Volume II is automatically proofread** (Chs. 22–38 and Keynes's Index),
+  with every page checked against the scans and every file marked
+  `status: proofread`.
   - **Rebuilt material:** 64 tables (including the sideways gold table on
     p. 295) and the equations throughout, with no MathJax errors.
   - **Chart:** the p. 354 chart is redrawn as SVG, with an editorial note that
@@ -108,8 +118,9 @@ localhost.
   - **Restored:** italics, dashes, quotation marks and footnote positions.
   - **Checker:** `scripts/check.py 2` reports no problems, and pp. 3–408 each
     have one marker.
-  - **Spot-checked by hand:** pp. 295 (gold table), 354 (chart), 397 (table)
-    and 407–408. I also checked Index p. 414, left column.
+  - **Spot-checked against the scan images (by Claude):** pp. 295 (gold
+    table), 354 (chart), 397 (table), 407–408, and the left column of Index
+    p. 414.
   - **The last page, p. 408,** was at first missing from the build, because the
     structure file ended Ch. 38 at p. 407. It has now been added and proofread.
   - **Chapter 30** was split into halves for parallel work and merged back

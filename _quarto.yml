@@ -6,7 +6,9 @@ book:
   title: "A Treatise on Money"
   subtitle: "In Two Volumes"
   author: "John Maynard Keynes"
-  date: "1930"
+  # Quarto reads a bare date as midnight UTC and shows it in local time, so
+  # "1930" (1 January) came out as 1929 in US time zones. Noon keeps it in 1930.
+  date: "1930-01-01T12:00:00"
   date-format: "YYYY"
   chapters:
     - index.qmd
