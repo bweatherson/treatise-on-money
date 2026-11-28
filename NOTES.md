@@ -50,11 +50,23 @@ done). `build.py` only overwrites files whose status is still `ocr`.
 
 ## Page-by-page review dashboard
 
-To start it, run `python3 -I scripts/review_server.py` (or use the "review"
-entry in `.claude/launch.json`), then open <http://localhost:4322/>. It shows
-each printed page's scan beside the text made from it. It only listens on
-localhost.
+Open <http://localhost:4322/>. It shows each printed page's scan beside the
+text made from it. It only listens on localhost.
 
+- **Running it:** a macOS LaunchAgent,
+  `~/Library/LaunchAgents/local.treatise-on-money.review.plist`, starts the
+  server at login and restarts it if it stops. Its output goes to
+  `~/Library/Logs/treatise-review.log`. The "review" entry in
+  `.claude/launch.json` opens the running server but doesn't start one.
+  - **Editing chapter files** needs no restart: the server rereads a file
+    when it changes.
+  - **Restart it** after changing `scripts/review_server.py`:
+    `launchctl kickstart -k gui/$(id -u)/local.treatise-on-money.review`.
+  - **Stop it** until the next login:
+    `launchctl bootout gui/$(id -u)/local.treatise-on-money.review`. To
+    remove it for good, do that and then delete the plist file.
+  - **Without the agent,** run `python3 -I scripts/review_server.py` from the
+    project folder and leave the terminal open.
 - **Pages:** 777 of them: Preface v–viii, Vol. I 1–363, Vol. II 3–408 and the
   Index 409–424, leaving out the Book title pages.
   - **How pages are cut:** each chapter file is cut at its page markers. A

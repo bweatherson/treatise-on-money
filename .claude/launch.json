@@ -9,8 +9,7 @@
     },
     {
       "name": "review",
-      "runtimeExecutable": "python3",
-      "runtimeArgs": ["-I", "scripts/review_server.py", "4322"],
+      "url": "http://localhost:4322",
       "port": 4322
     }
   ]
