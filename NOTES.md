@@ -48,6 +48,40 @@ Every chapter file starts with front matter `status: ocr`. **Before editing a
 chapter by hand, change it to `status: in-progress`** (or `proofread` when
 done). `build.py` only overwrites files whose status is still `ocr`.
 
+## Page-by-page review dashboard
+
+To start it, run `python3 -I scripts/review_server.py` (or use the "review"
+entry in `.claude/launch.json`), then open <http://localhost:4322/>. It shows
+each printed page's scan beside the text made from it. It only listens on
+localhost.
+
+- **Pages:** 777 of them: Preface v–viii, Vol. I 1–363, Vol. II 3–408 and the
+  Index 409–424, leaving out the Book title pages.
+  - **How pages are cut:** each chapter file is cut at its page markers. A
+    page's footnotes are the definitions referenced on it.
+  - **Split tables:** where a page break falls inside a table, the whole
+    table goes with the page that holds most of it. The other page shows it
+    greyed out. This happens at i.46–47, i.236–237, ii.33–34 and ii.160–161.
+- **On each page,** choose one of two actions:
+  - **Correct, next page** (C).
+  - **Suggest a change** (S): a comment, an edit of the page's Markdown, or
+    both, with a preview.
+- **Other keys:**
+  - ← and → turn pages.
+  - N goes to the next unchecked page.
+  - O shows all pages, coloured by status.
+  - G goes to a page (19, i.19, ii.402 or v).
+  - Click the scan to zoom in on that spot.
+- **Saved to `review/state.json`:**
+  - Each mark, with a fingerprint of the page's text. If the text changes
+    later, the page shows as "changed since checked".
+  - Each suggestion: the comment, plus the page's original and proposed text
+    when it was edited.
+- **The server never edits the chapter files.** Applying suggestions is a
+  separate step: each is checked against the current text before it goes in.
+- **Scans** are extracted from the PDFs when first viewed and cached in
+  `source/pages/review/`, which git ignores.
+
 ## Status (27 Nov 2026)
 
 - **Volume I is proofread.** All 21 chapters and the Preface have been checked

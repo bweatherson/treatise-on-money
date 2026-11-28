@@ -6,6 +6,12 @@
       "runtimeExecutable": "python3",
       "runtimeArgs": ["-m", "http.server", "4321", "--directory", "_book"],
       "port": 4321
+    },
+    {
+      "name": "review",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-I", "scripts/review_server.py", "4322"],
+      "port": 4322
     }
   ]
 }
