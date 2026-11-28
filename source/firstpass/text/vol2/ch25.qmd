@@ -1,0 +1,580 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Ratio of Bank Money to Reserve Money {#ch-25}
+
+[49]{#v2p49 .pagenum}
+
+[The]{.smallcaps} crude Quantity Theory of old days—though it protected itself with the words other things being equal—was liable to suggest that the total quantity of money (M) was the main, if not the exclusive, determinant of the supply of cash-facilities. Experience, under war finance and during the post-war monetary inflations, of price fluctuations which did not closely correspond with the changes in the ratio of the total quantity of money to the volume of output, has led almost everyone to-day to lay a more equal stress on the relative importance of the other monetary factors. Nevertheless the total quantity of money remains, if not an overruling factor, at least in the long run a dominant one and of exceptional practical significance because it is the most controllable factor.
+
+Let us, therefore, now proceed to a determination of the causes governing the total quantity of money. We shall move by two stages in this and a later chapter, considering, first of all, how the quantity of Bank-money is related to the quantity of Reserve-money, and then (in Book VII. Chapter 32) what governs the quantity of Reserve-money.
+
+We have seen in Chapter 2 that the aggregate volume of the deposits of the member banks of a modern banking system depends on the reserve-ratio (i.e. the proportion of reserves to deposits) which the member banks aim at keeping, and the amount of [50]{#v2p50 .pagenum}these reserves (in the shape of cash and deposits at the Central Bank). For if any bank finds itself in the possession of an amount of reserves which exceeds this ratio, it proceeds to "create" additional deposits, as described in Chapter 2, by lending and investing more freely; which has the effect of increasing the reserves of the other banks and so causing them to create additional deposits; and so on, until the normal reserve-ratio has been restored for the system as a whole. Thus, although the first bank will not be able to create additional deposits which are the full multiple (measured by the inverse of the reserve-ratio) of the surplus reserve with which it finds itself, since, as soon as it begins to lend more freely, it will lose a part of this additional reserve to other banks, nevertheless the existence of the surplus reserve in the banking system as a whole will set up a reverberation which will end in the aggregate deposits being increased in the same proportion as the aggregate reserves have been increased (after deducting from the initial increment of the latter any loss of cash out of the reserves into the active circulation consequent on the higher level of deposits)—for until this situation is reached some bank will find itself with more than a normal reserve-ratio. Thus the additional reserves and the increase of lending and of deposits will, in the end, be shared in appropriate proportions by all the banks of the system, and it will be of no consequence which particular bank started the ball rolling. Some bankers have been inclined to dispute these propositions. But their objection usually turns out to amount to the contention that any given bank finding itself with surplus reserves cannot then increase its own lending by ten times (or whatever multiple corresponds to the normal reserve-ratio) the amount of this surplus—which is, of course, true.
+
+The precise quantitative effect of the injection of [51]{#v2p51 .pagenum}additional reserve resources into a banking system partly depends on what increment of cash in active circulation corresponds to a given increment in the volume of bank-money, as well as on the ratio of the reserves to the volume of bank-money. For example—to take the simplest possible numerical illustration—if cash in circulation increases by 10 per cent of the increment in the volume of bank-money and if bank-reserves are normally 10 per cent of bank-money, an injection of additional resources will lead ultimately to an increase in deposits of five times their amount, since these additional resources will be eventually half added to the cash in circulation and half left as reserves, which latter half will lead to an increase in deposits of ten times their amount.
+
+In the United States attempts have been made to estimate the actual statistical ratios relevant to this calculation. Governor Strong in his evidence before the U.S. Congress Committee on stabilisation, estimated that the increment of cash in circulation is, in the United States, about 20 per cent of the increment in demand-deposits and the reserves 10 per cent of the demand-deposits. If these figures are correct, an injection of additional resources (in cash or Central-Bank money) will lead to an ultimate increase in demand-deposits equal to 3.3 times the amount of the additional resources.[^v2p51n1]
+
+But whilst the amount of income-cash in circulation might be expected to bear a fairly stable relation to the amount of the income-deposits, it is not at all to be expected that the total amount of cash in circulation will bear any stable relation to the total amount of cash-deposits at any rate over short periods or without an appreciable time-lag. Nor is [52]{#v2p52 .pagenum}the trend of change necessarily the same. For example, from 1921 to 1929 the amount of cash in circulation in the United States remained almost stationary, whereas during the same period the cash-deposits increased by more than 40 per cent. Indeed, one of the causes of disequilibrium in any period of change is sometimes the fact that, when reserves are first increased, bank-money can expand in a greater degree than can be sustained in the long run after there has been time for a corresponding increase in money-incomes and in that part of the income-deposits which consist of cash. It is a tiresome—and indeed a dangerous-feature of existing systems that different amounts of reserves have to be kept against income-deposits in the shape of cash from those which have to be kept against cash-deposits in the shape of bank-money, so that a change-over between the one and the other possesses a practical significance which it ought not, perhaps, to have.
+
+The quantity of Bank-Money, i.e. of Bank-deposits, depends, therefore, on the amount of the reserves of the member banks and on the reserve-ratios at which the member banks are aiming either in conformity with law or convention or to suit their own convenience. In this chapter I propose to assume the amount of the member banks' reserves as given and to consider the amount of deposits which they will create on this reserve basis. In Chapter 32 of Book VII. we shall proceed to the further problem of the factors which determine the amount of the member banks' reserves, and in particular to the question how far, in different monetary systems, the member banks are able themselves to influence the amount of these reserves, and how far the amount is determined for them either by the Central Bank or by external circumstances over which they have no control.
+
+## (i.) The Stability of Reserve-ratios {.unnumbered}
+
+[53]{#v2p53 .pagenum}It has sometimes been suggested that the banks vary their reserve-ratios in accordance with the state of trade. For example, Professor Pigou (Industrial Fluctuations, p. 259) says that "this proportion is not rigid but elastic. In booms the joint-stock banks, feeling optimistic like everybody else, may be willing to cut down their proportion, and in depressions, being pessimistic, may wish to expand it." The only evidence which Professor Pigou quotes in support of this conclusion relates to more than a hundred years ago. As we shall see below, modern statistics do not bear this out, so far as concerns Great Britain and the United States. We shall find that the ratio varies with different types of bank, and that it has been changed, for various reasons, from time to time. But at any given time banks stick closely to their established ratio, and, as the figures to be given below will show, such fluctuations as there are exhibit no correlation with the state of trade. This result is what one would expect. To let the ratio fall below the figure which has been fixed upon as that which is recommended by considerations of prudence and of reputation would be a sign of weakness or, at least, of weak-mindedness; whilst to let it rise above would be to forgo quite unnecessarily a source of profit, since surplus reserves can always be employed in the purchase of bills or of investments.
+
+Accordingly, the statistics (to be quoted below) show that, save in exceptional circumstances, all banks use their reserves up to the hilt; that is to say, they seldom or never maintain idle reserves in excess of what is their conventional or legal proportion for the time being. Indeed, why should they, so long as a perfectly liquid asset can be purchased which yields a rate of interest? The problem [54]{#v2p54 .pagenum}before a bank is not how much to lend the answer to that question, namely the appropriate multiple of its reserves, can be furnished by simple arithmetic—but what proportion of its loans can be safely made in the relatively less liquid forms. Thus, in practice, the Member Banks exercise no effective control whatever over the aggregate of their deposits—unless they are in a position to control the aggregate of their Reserves, to which possibility I will return in Book VII.
+
+The conclusion that banks lend up to the hilt, in the sense that they never maintain idle reserves in excess of their normal ratio, depends, nevertheless, upon two conditions being satisfied:
+
+(i.) It must be the case that interest-yielding assets are available, the liquidity of which is beyond question. Otherwise, a bank may sometimes have to keep excess reserves as the only means of avoiding a deficiency at some subsequent date. If a situation was to arise, such as has happened before now in Italy, where the Treasury could not be relied on to pay its Treasury Bills in cash at their maturity and where the Central Bank was not making new advances to the market against them, or if there was a fear that such a situation might arise, then this condition would not be satisfied. But with Central Banking on modern lines such a situation, or even the fear of it, is abnormal. In the United States the Federal Reserve Banks virtually undertake to discount bills of certain specified types; and in Great Britain the Bank of England does so by long unbroken custom. The obligation of modern Central Banks to buy for cash certain specified types of interest-bearing documents is almost as absolute as their obligation to give legal-tender for their notes (if their notes are not themselves legal-tender). The Bank Bill, therefore, is as good as gold—and better, because it earns interest. There is no reason, therefore[55]{#v2p55 .pagenum}, why a bank should sacrifice the interest thus obtainable (directly, or indirectly by call loans to the market) by holding cash in excess of what is required by the written, or the unwritten, law. run
+
+(ii.) It must also be the case that the cash reserves which a bank habitually keeps, in virtue of law or of binding custom, are in excess of the maximum which it requires for the convenient transaction of business. In former times this was not always the case. It is not the case everywhere to-day. But the diminished use of cash, as compared with cheques, the greater rapidity of the means of transport from headquarters, and the improbability of a serious by the depositors of the banks (at any rate in England in the case of the "Big Five") to turn their deposits into cash, have combined to reduce the amount of cash in proportion to their deposits which the banks strictly need as till-money. In addition to their till-money the Banks require a balance at the Central Bank to meet the contingency of an adverse balance at the "clearing". But beyond these requirements the Banks, provided they have a sufficient amount of absolutely liquid interest-bearing assets to meet all reasonable contingencies, have no need to hold any cash reserves at all if it were not for law or binding custom.
+
+Let us now test these generalisations by reference to the actual facts in England and in the United States.
+
+### 1\. England {.unnumbered}
+
+the proportion of cash which must be held by the member banks against their deposits. The figure is determined by custom and convention; though, once the figure is determined, it would be bad for the prestige of a bank to lower its own ratio of reserves below the prevailing level. But there are two peculiarities about the English custom in this matter.
+
+In the first place, since there is no law governing the question, it is more important to satisfy the custom on the dates for which the figures are published[56]{#v2p56 .pagenum} than on those for which they are not published. Formerly they were only published half-yearly; now they are published monthly. Partly, perhaps, as a survival from the days when these were the only published figures, the banks are still accustomed to work to a much higher customary figure in their annual accounts at the end of the calendar year than in their monthly accounts, publishing indeed in their annual accounts a total of cash in hand and at the Bank of England as much as 50 per cent higher than they normally carry except on the annual balance-sheet day—which seems a stupid practice, whether or not it is intended to deceive. It is also the case—but to what extent no details are available that the figures published in their monthly accounts, being averages of four days in the month, namely, of the day in each week on which their weekly balance-sheets are made up, are higher than their true daily average.[^v2p56n1] Nor is this all: the "Big Five" Banks which follow this practice, being four in number (excluding the Midland Bank), can and do choose different days of the week for their little manœuvre. That is to say, each takes it in turn to call from the money market a certain quantity of resources which will swell their balance at the Bank of England on the day of the week sacred to the particular Bank which is calling. In this way a certain part of the published reserves of the "Big Five" is a stage army which appears four times over. When Bank A's sacred day has passed, it lends to the Money Market that part of its Bank of England balance which is no longer required for publication purposes, for the Money Market to pass on as promptly as possible to Bank B whose sacred day has arrived, so that a Bank of England balance which [57]{#v2p57 .pagenum}belonged to Bank A's reserve at dawn has put in a public appearance before sunset as part of Bank B's; and so on day by day. In short, as Dr. Leaf, when chairman of the Westminster Bank, frankly expressed it, the published reserves are "to a certain extent fictitious". In this way the traditional "strength of the British Joint-Stock Banks is safely preserved and handed on for the admiration of posterity.
+
+In the second place, the banks do not all work to an identical figure for their proportion of reserves. These differences of practice may be due to differences in the class of business transacted or to differences in the amounts held of the next most liquid asset. But they may also be mere survivals from past conditions, which no longer have any distinct meaning, or they may represent different estimates of the advertisement or prestige value of working to a proportion higher than the average. In spite of these differences, each bank—the figures show—is, generally speaking, steadfast to its own figure, with the result that the proportion for the average of the banks as a whole is allowing for the half-yearly movements upwards-remarkably stable also.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 57: reconstruct from the page image -->
+```
+2
+```
+:::
+
+Apart from the higher proportions for the half-yearly balance-sheets, particularly in December, these figures represent for the period 1921 to 1926 something as near absolute stability as one can expect to find. Over these troubled and changing years the figures exhibit no correlation whatever with the state of trade or with the bank-rate or with the fluctuating proportions of the advances (given below, p. 68), or with any such influences; and for the average of each year from 1921 to 1926 the reserves bore a ratio to the deposits stable to within one thousandth part of the latter. The drop in the average since 1927 was mainly due to a[^v2p57n1][^v2p57n2] [58]{#v2p58 .pagenum}change in the practice of the Midland Bank, which will be referred to later, and to a decrease in "window-dressing" at the end of each half-year.
+
+> PERCENTAGE OF THE AMOUNT OF CASH IN HAND AND AT THE BANK
+
+> OF ENGLAND TO THE AMOUNT OF DEPOSITS HELD BY THE NINE 1
+
+> CLEARING BANKS
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 58: reconstruct from the page image -->
+```
+1921. 1922. 1923. 1924. 1925. 1926. 1927. 1928. 1929.
+Jan. 11-3 11-4 12-0 11-7 11.9
+11-7
+11.6
+11.3 10.9
+Feb. 11-0 11-5 11-5 11-6
+11-8
+11-7 11-6
+11.0
+10.5
+```
+:::
+
+[^v2p58n2]
+
+> Mar.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 58: reconstruct from the page image -->
+```
+11-1 11-6
+11-7
+11-6
+11-6
+11-7 11-5
+11-1
+10-6
+April 11-7 11-7
+12-0
+11-6
+11.8
+11-7
+11-7
+11.
+10.8
+May 11-7 11-9
+11.8
+11.5
+11.6
+11.8
+11.6
+11.1
+10.9
+June 12-3 11.8
+11.9
+11-9
+12-2
+12.1 11.8
+11.2
+10.9
+July 11-7 11.5
+11.8
+11.5
+11.9
+11.8 11.5
+11.0
+10-7
+Aug. 11-7 11-7 11.8
+11.6
+11.9 11.8 11.5
+11.1
+10-7
+Sept. 11.8 11-7
+11-9
+11-7
+11.8
+11-7 11.5
+11.2 10.9
+Oct. 12.0 11.6
+11.7
+11.6
+11.6
+11-7 11.4 11.0 10.7
+Nov. 11-3 11-6
+11.6
+11.6
+11.6
+11.6 11.3 11.0 10.6
+Dec. 12-4 12-1 12-2
+12-4
+12-1
+12.0 11.7 11-3 11-3
+Aver. 11-7 11-7 11.8
+11.7
+11.8
+11.8 11.6 11-1 10-8
+```
+:::
+
+[^v2p58n1]
+
+> \* The relatively low figures for the first quarter of 1921 are probably to be explained by the fact that this was the beginning of the post-war publication of monthly figures, so that the conventional ratios of the different banks had not yet had time to settle down.
+
+> † It will be noticed that the outburst of display at the end of the year has the effect of raising somewhat the weekly average for December, and that, until recently, the same thing has also occurred on a smaller scale in June. The figures since 1927, however, suggest that this practice is disappearing.
+
+As between the different banks there are, however, appreciable differences of practice. Of the ten Clearing Banks which publish monthly figures, the Midland Bank used to maintain a reserve ratio much higher than the others, namely from 14.5 to 15 per cent, but now in the neighbourhood of 11 per cent—which may be relatively higher than appears, since it is believed that the Midland Bank's monthly figures are not "window dressed"; 2 Lloyds Bank and [59]{#v2p59 .pagenum}Williams Deacon's Bank, publish reserves of 11 to 11.5 per cent; then five others from 10 to 11 per cent; and finally Coutts' Bank, the business of which is rather different from that of the others, with 8 to 9 per. cent. On the other hand the Midland Bank partly balances its high cash reserves by holding less "cash at call and short notice" than the average, and Coutts' Bank by holding more.
+
+If we turn to pre-war statistics, we find a tendency for the reserve-ratio to change slowly; but changes were very gradual and in no way correlated with bank-rate or the state of trade. The publication of monthly figures was first made by thirteen banks in 1891 at Goschen's suggestion. The proportion of the reserves then amounted to 13 per cent. By 1898 the proportion had risen to 14 per cent, and by 1908 to 15 or 16 per cent, which was still the figure in 1914 before the outbreak of war. The pre-war figures, however, included in the reserves "Balances with and Cheques in course of Collection on other Banks in the United Kingdom", as well as cash in hand and Deposits at the Bank of England. If these were to be included now, they would raise the proportion by something between 3 and 3.3 per cent, thus bringing the post-war average, prior to the Midland Bank's change of ratio, up to about 15 per cent, or nearly the same as the pre-war figure. Such excess as remains in favour of the pre-war figure may be due to the fact that the figures now represent averages for a single day in each week (different for different banks), whilst the pre-war figures, being only for a single day in each month (different for different banks), may have been raised by "window-dressing" even higher above the true average figure than they are now.
+
+As to the division of the banks' reserves between[^v2p59n1] [60]{#v2p60 .pagenum}BK. v A TREATISE ON MONEY cash and Bank of England deposits, it is possible to make an estimate. One bank (The Union of London and Smith's) was accustomed in pre-war days to state separately its cash in hand and its cash at the Bank of England, showing about half its reserves in each form. At the present time (1928) it would seem that fully two-thirds of the aggregate reserves of the Banks must be held in Notes and not more than a third as cash at the Bank of England. For the total deposits at the Bank of England, first published in November 1928,[^v2p60n1] on the occasion of the amalgamation of the Bank and Currency Note Issues, of all British Banks doing mainly domestic business (which include several institutions besides the ten Clearing Banks), stood (Nov. 1928) at no more than £62,500,000; whereas the total published reserves of the ten Banks range from £190,000,000 to £200,000,000. If we assume that the published figures are increased by (say) £22,500,000 as a result of window-dressing, we have left a figure of (say) £172,500,000, of which perhaps as much as £115,000,000 is held in the form of Notes and £57,500,000 at the Bank of England. There is no reason why we should not know precisely, but—like so much else in banking statistics—the figures are kept a secret.
+
+The proportion of the published reserves of the nine Clearing Banks to the total Note Issue (Treasury Notes and Bank Notes combined) plus the total private deposits at the Bank of England is shown below (p. 61).
+
+The figures in the last column, giving the proportion of State Money and Central Bank Money held in reserve by the nine Clearing Banks to the total of such money, show, recently, a steady and fairly substantial increase. Since "window-dressing" has probably been on the decline these figures may understate the increase
+
+> [61]{#v2p61 .pagenum}Total of columns
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 61: reconstruct from the page image -->
+```
+1 and 2.
+```
+:::
+
+Index of this. Private Deposits
+
+> at B. of E.
+
+Bank and Currency
+
+> Notes.
+
+MONTHLY AVERAGES Deposits of Reserves of
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 61: reconstruct from the page image -->
+```
+9 Clearing 9 Clearing
+```
+:::
+
+Banks. Proportion of col. 6 to col. 4. Banks.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 61: reconstruct from the page image -->
+```
+(1923-100.) (1923-100.) (1923-100.)
+(1)
+(2)
+(3)
+```
+:::
+
+(1923–100.)
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 61: reconstruct from the page image -->
+```
+(4)
+(5)
+(6)
+(7)
+```
+:::
+
+£ Mn. £ Mn. £ Mn.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 61: reconstruct from the page image -->
+```
+1921
+124
+435
+559
+113
+108
+107
+95
+1922
+118
+399
+517
+104
+106
+105
+101
+1923
+110
+386
+496
+100
+100
+100
+100
+1924
+110
+389
+499
+101
+100
+98
+1925
+111
+383
+494
+100
+1926
+105
+374
+479
+97
+100
+100
+103
+1927
+101*
+373
+474
+103
+101
+105
+1928
+102
+372
+474
+106
+103
+1929
+361
+460
+93
+108
+106
+```
+:::
+
+> \* This figure is believed to have been vitiated in the spring of 1927 for purposes of comparison, to the extent of at least £5,000,000, by the disappearance of some item arising out of the loan from the Bank of England to the Bank of France which was then paid off.
+
+rather than otherwise. The absolute amount of the published reserves of the nine Clearing Banks was the same in 1929 as in 1924, whereas the total of column (3) had fallen by 8 per cent. This suggests that the notes in the hands of the public must have fallen appreciably, whilst cash deposits as we have seen (p. 40) were practically unchanged. Thus the indications are that the use of Notes is still sensibly declining relatively to the use of cheques. The table also brings out in a striking manner the effect of the Midland Bank's change in its reserve ratio; for, although the Bank of England kept the aggregate of State and Central Bank Money in 1929 4 per cent below that of 1926, of which 1 per cent was reflected in a reduction of the reserves of the Clearing Banks, the Member Bank Money increased by 8 per cent.
+
+### 2\. The United States {.unnumbered}
+
+differs from Great Britain in that the reserve proportions[62]{#v2p62 .pagenum} are a matter of law and not merely of custom. The actual reserves maintained are, as we shall see, much the same in practice.
+
+The Member Banks[^v2p62n1] of the Federal Reserve System are required to hold reserves in the form of deposit accounts with their Reserve Bank in the following percentages: 2
+
+> Demand Deposits (payable on 29 days' notice or
+
+> less).
+
+Time Deposits (payable on 30 days' notice or
+
+> more). Central Reserve Cities
+
+> (New York and Chicago) 63 Reserve Cities Country Towns
+
+13 per cent
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 62: reconstruct from the page image -->
+```
+10
+7
+```
+:::
+
+> 3 per cent
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 62: reconstruct from the page image -->
+```
+3
+3
+```
+:::
+
+\* Before 1914 there was no distinction in the reserve requirements against Demand and Time Deposits respectively. At the inception of the Federal Reserve System the reserve against the latter was fixed at 5 per cent,
+
+> and was reduced to 3 per cent by an amendment to the Act in 1917.
+
+In practice (for reasons into which I need not enter) it is even more complicated than the above table would suggest to compute the amount of the legal reserve from the published figures of the Demand and Time Deposits. The amounts of the legal reserves, as compared with the actual reserves, are, however, compiled at irregular intervals by the Comptroller of the Currency, in order that he may satisfy himself that the banks are duly complying with the requirements of the law. The legal proportion averaged over[^v2p62n2] [63]{#v2p63 .pagenum}the net demand deposits generally works out at between 10 and 11 per cent. Since the proportion against Time Deposits is only 3 per cent, the legal proportion against the total deposits falls when there is a relative increase of the Time Deposits, which cause has reduced it from about 9 per cent in 1918 to 8 per cent in 1922, and 7.2 per cent in 1927. As, however, till-money does not reckon in the United States towards the legal reserve, we have to make an addition to the above of about 2 per cent, to render the figures comparable with those given for England. If an allowance be made for the English practice of window-dressing, it would seem, therefore, that the cash and Central Bank deposits, which law or custom requires the Member Banks to hold in proportion to their own total deposits, are now very nearly the same in the two countries, at (say) 9 to 9.5 per cent.
+
+Furthermore, the percentage of reserves actually held in the United States does not normally differ to any material extent from the legal minima. In the unsettled conditions of the war period the actual reserves were occasionally in excess of the minima by as much as 1 per cent of the deposits; but since the war they have seldom exceeded the minima (except on Dec. 31) by more than 5 per cent of the deposits and are often only 1 or 2 per cent above the minima. For example, in the middle of 1926 the reserves actually held by the National Banks (which represent more than 80 per cent of the member banks) were 7.5 per cent, whilst the prescribed legal minimum was 7.4 per cent. This means that the member banks are using their reserve-bank deposits practically up to the hilt.
+
+These results are confirmed by the express statement of the Federal Reserve Board in their Annual Report for 1924 as follows (p. 9):
+
+"While the proportion of the amount of reserve bank credit outstanding to loans and investments of [64]{#v2p64 .pagenum}member banks is only a fraction of what it was in 1920, the ratio between reserve balances maintained by member banks at the reserve banks to member bank deposit liabilities has remained practically constant at about 10 per cent, which represents on the average the minimum required by law."
+
+That the member banks should wish to work as close as possible to their legal minima is explained by the natural incentive to keep down the assets not earning interest. That they should be able to do so is explained by the existence of certain special facilities. In the first place the law allows the banks' reserves to fall below the prescribed figure on a particular day provided the weekly average is sufficient. Any deficiency in reserve can be quickly made good by discounting at the Federal Reserve Bank. Any excess can be immediately loaned in the Call Market, and used in due course to let bills run off. Thus it is not surprising that it should be the practice of nearly all banks (especially in New York, where the Call Market is near at hand) to shave their reserve close to the legal minimum.
+
+Thus the facts show that, in the banking conditions which now exist in England and the United States, the aggregate of bank-deposits (represented by M in
+
+> our monetary equation) is a multiple, as nearly as
+
+possible constant, of the reserves of the member banks.[^v2p64n3]
+
+### 3\. Elsewhere {.unnumbered}
+
+figures which indicate that the percentage of reserves (including cash) to deposits in several other countries[^v2p64n1][^v2p64n2] [65]{#v2p65 .pagenum}is not very different from what it is in England and the United States. His estimates, based on the years 1925 and 1926, are as follows:
+
+> United States Member Banks Ten London Clearing Banks Four French Credit Companies Swiss private banks Chartered banks of Canada
+
+Typical Reserve.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 65: reconstruct from the page image -->
+```
+9.5
+11-5
+11-5
+8.0
+11.0
+```
+:::
+
+In Germany, however, the position is protected neither by law nor by convention. In the case of the principal Berlin banks the percentage of their deposits covered by cash and balances with banks of issue has been as follows:
+
+> End 1900 12.5 per cent
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 65: reconstruct from the page image -->
+```
+1913
+7.4
+1924
+6.1
+1925
+5.0
+1926
+4.4
+```
+:::
+
+At other periods of the year the position is still worse. For example, on March 31, 1928, the six principal Berlin banks held in cash, foreign currency, coupons and balances with banks of issue and clearing banks no more than 24 per cent of their total deposits, which was also the percentage held by the 83 leading credit banks of the country (including the six Berlin banks) against deposits aggregating £528,000,000. It is true that a smaller percentage of the deposits is repayable at call than in Great Britain (see p. 19 above); but the main explanation of this low percentage seems to be the facility with which cash can be obtained, when it is required, by re-discounting bills at the nearest branch of the Reichsbank, so that a German bank's portfolio of bills eligible for re-discount constitutes its real reserve and the proportion of this portfolio to its liabilities the effective check on expansion. This means, however, that when trade is reviving and the supply of eligible bills consequently expanding, [66]{#v2p66 .pagenum}it may be unduly easy under the German system to force the Reichsbank into a corresponding creation of additional credit. In other words, the German banking system is somewhat unprotected, compared with other countries, against the development of conditions of profit inflation contrary to the wishes of the Central Bank. The authorities of the Reichsbank are aware of the danger and have occasionally put some pressure in recent times on the Berlin banks to reform their ways. As a last resort in times of emergency, the Reichsbank resorts to the rationing of credit, i.e. it sets an arbitrary limit to the amount of eligible bills which it will discount for a given institution. German banking law appears to an outsider to be in urgent need of amendment in the direction of requiring minimum reserves (preferably in the shape of deposits with the Reichsbank) from the member banks.
+
+## (ii.) The Interchangeability of Non-Reserve Bank Assets {.unnumbered}
+
+People often speak as if the aggregate of investments, discounts and advances, etc., held by the Member Banks was, within fairly wide limits, decided by them by an act of intelligent judgment. In arriving at this decision, the banks are supposed to pay attention to the demands of trade, to the soundness of underlying business conditions, to the general condition of their customers' accounts, to the prevalence of speculation, and so forth.
+
+The statistics given above demonstrate, however, that this is a "vulgar error". Apart from the rare occasions of a deliberate change in the conventional ratio, such as that made by the Midland Bank in[^v2p66n1] [67]{#v2p67 .pagenum}1927, and from the possibility of the Member Banks being in a position to influence the amount of their own reserves (a discussion which we are postponing to Book VII.), what bankers are ordinarily deciding is, not how much they will lend in the aggregate—this is mainly settled for them by the state of their reserves—but in what forms they will lend—in what proportions they will divide their resources between the different kinds of investment which are open to them. Broadly there are three categories to choose from—(i.) Bills of Exchange and Call Loans to the Money Market, (ii.) Investments, (iii.) Advances to Customers. As a rule, advances to customers are more profitable than investments, and investments are more profitable than bills and call loans; but this order is not invariable. On the other hand, bills and call loans are more liquid" than investments, i.e. more certainly realisable at short notice without loss, and investments are more liquid" than advances. Accordingly bankers are faced with a never-ceasing problem of weighing one thing against another; the proportions in which their resources are divided between these three categories suffer wide fluctuations; and in deciding upon their course they are influenced by the various considerations mentioned above. When, for example, they feel that a speculative movement or a trade boom may be reaching a dangerous phase, they scrutinise more critically the security behind their less liquid assets and try to move, so far as they can, into a more liquid position. When, on the other hand, demands increase for advances from their trade customers of a kind which the banks deem to be legitimate and desirable, they do their best to meet these demands by reducing their investments and, perhaps, their bills; whilst, if the demand for advances is falling off, they employ the resources thus released by again increasing their investments.
+
+[68]{#v2p68 .pagenum}It will be sufficient, in illustration of this, to give the figures for the proportion of the "advances" of the leading English banks, i.e. of their loans to their customers, to their deposits.
+
+It is evident that the proportion of the banks' deposits employed in advances to their customers is capable of wide fluctuations in conformity with the demands of trade; but it does not follow that the banks lend more or lend less in the aggregate.
+
+> PERCENTAGE OF THE AMOUNT OF THEIR ADVANCES TO THE AMOUNT OF
+
+> THE DEPOSITS HELD BY THE NINE ENGLISH CLEARING BANKS 1
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 68: reconstruct from the page image -->
+```
+1921. 1922. 1923. 1924. 1925. 1926. 1927. 1928. 1929.
+Jan. 46-7 41-2 42.9 45.5 49.5 52.4 53.0 52.8 52-9
+Feb. 48-1 41.5 44.8
+47-2 50.0
+53.8
+54.6 54. 54.5
+Mar. 50-3 42-7 46.5
+49.0
+52.4
+55-2
+55-8 55-6 56-4
+April 49.8 42-9
+46-3
+49.0
+52.8
+55.0 55-6 55-3 56-6
+May 48-6 42-2
+46-2
+48-7
+53-1
+55-2 55-3 55.5
+56.4
+June 46.0 41.2
+46.0
+47-9
+52-4
+53-6
+54-3
+53-7
+55-3
+July 45.5 41.7
+45.6
+48-2
+52-1
+53-1
+54-6 53-3
+55-4
+Aug. 45.3 42.3
+46-1
+49.0 52.1
+53.4 55.0 53.8
+55.7
+Sept. 44-4 42.8
+46.2
+49-3
+51-7
+54-1
+55-2 52-7
+55-4
+Oct. 43.7 42.9
+45.8
+49-4
+51.5
+53-7
+53-7
+53-6
+55-0
+Nov. 43-2 43-9 46.0
+49.8
+51-7
+53.8 54.0
+53.8
+55.4
+Dec. 41.9 43.5 45.2
+49.0
+51-4
+52-7 52-9 52-4 54.9
+Aver. 46-1 42-4 45-6 48.5
+51-7
+53.8 54.5 53-9 55-3
+```
+:::
+
+[^v2p68n1]
+
+## (iii.) How ought the Reserve-ratio to be fixed? {.unnumbered}
+
+In Great Britain the reserve-ratio to be maintained by the banks has never been fixed by law. During the earlier period of English Joint-Stock Banking it was left to the banks themselves to keep [69]{#v2p69 .pagenum}such amount as was dictated to them by considerations of prudence and of convenience; and since the amount so kept was never published except in half-yearly balance-sheets which bore little relation to the normal position, there was no motive for them to keep more. In February 1891, however, Mr. Goschen, the Chancellor of the Exchequer (as he then was), made his celebrated speech at Leeds, in which he took advantage of the uneasiness ensuing on the Baring crisis of the previous year and its attendant circumstances, to argue that the amount of reserves which the banks were in the habit of keeping was insufficient for the safety of the system. The impression produced on public opinion was so great that the banks felt that they must do something. Moreover, Mr. Goschen intimated that he had a scheme of currency reform ready which he proposed to introduce into Parliament. "Owing", as the Economist put it at the time, "to the antagonism of the bankers and the obstructive attitude of the Gladstonian party", nothing came of the scheme, but the banks somewhat strengthened their reserves and began the publication of monthly statements. Since these monthly statements were primarily for public consumption, and since there were no legal requirements to satisfy, the practice of "window-dressing" them, which has continued to this day, was unfortunately adopted. As time went on, the diminished use of cash for daily business, and the progress of amalgamation of the banks amongst themselves [^v2p69n1] (which may be said to have begun on an intensive scale with the formation of Barclay's Bank in 1896), served to reduce the amount of reserves which the banks really required to meet contingencies, whilst the conventional figure [70]{#v2p70 .pagenum}increased slightly on account of the banks, for reasons of advertisement and prestige, tending to aim at the ratio which was maintained at first only by the stronger amongst them. By 1926 the position was such that Dr. Leaf, writing as Chairman of the Westminster Bank, described the ratio as "purely arbitrary "."
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 70: reconstruct from the page image -->
+```
+1
+```
+:::
+
+In the United States the position is, as we have seen, rather different. The ratio, varying somewhat for differing types of banks, is laid down by law. Moreover the ratio is much lower for time-deposits than for demand-deposits. Further, till-money does not reckon at all as part of the lawful reserves, so that in the United States any pretension of the amount of the reserves being governed by the actual requirements of the banks to meet sudden contingencies has been given up.
+
+Why, then, we must ask, should law or custom impose on the banks the maintenance of greater reserves than they really require? In part, no doubt—like so much else in our currency and credit arrangements this practice is a mere survival of a past state of affairs, and a result of our purporting to conduct a representative money system as though it were a kind of commodity money system. But there is also a sound practical reason lying behind it. The custom of requiring banks to hold larger reserves than they strictly require for till-money and for clearing purposes is a means of making them contribute to the expenses which the Central Bank incurs for the maintenance of the currency.
+
+Under conceivable monetary systems this might not be necessary. But where there is an international standard to maintain, the Central Bank must keep a certain amount of idle resources, not earning interest or not earning adequate interest, in the form of metallic or other reserves. If, by virtue of the[^v2p70n1] [71]{#v2p71 .pagenum}practice adopted by the Central Bank of recognising certain bills or certain types of security as " eligible ", there exist perfectly liquid interest-bearing investments, the member banks would be able, in theory, to cut their reserves very fine-limiting them, indeed, to their requirements for till-money and the day's clearing. It is reasonable, therefore, in such circumstances that the member banks should be compelled to share part of the expense of maintaining the ultimate reserves of the system as a whole-without the existence of which the convenient practice of eligible" bills and eligible" collateral might sometimes break down; and this is effected by their being compelled to maintain a certain proportion of non-interest-bearing deposits at the Central Bank or of non-interest-bearing notes.
+
+The greater part of the central metallic reserves of the modern banking system is still generally provided, it is true, by the active note-issue in the hands of the public; but the silent trend of evolution is, I think, in the direction of the Government regarding the note-issue as a legitimate source of revenue [^v2p71n1] and of the member banks being required to provide their quotas towards the maintenance of the central reserves.
+
+So long as the proportion of cash reserves which the member banks are expected to maintain is determined solely by what they need for their own safety and convenience, there is much to be said for the traditional British practice of leaving it to the banks to decide for themselves what the appropriate figure is-especially when a stage has been reached, as is now [72]{#v2p72 .pagenum}the case in Great Britain, when mushroom banking is extinct. But as soon as further considerations are considered relevant considerations, such as the above, affecting the safety and efficiency of the bank ing system as a whole rather than the interests of individual banks—it is by no means so clear that this is the best plan. Post-war developments in the technique of Central Bank management developments both inevitable and desirable which we shall explain more fully in Book VII. below—have brought us to a transitional stage between the two criteria of reserve proportions. Modern methods of Central Bank control, particularly the use of "open-market operations", necessitate that the Central Bank should be in a position to dispose of resources of a certain size in relation to the scale of the banking system as a whole; and it is right and reasonable that the member banks should contribute, in the shape of non-interest-bearing deposits held by them with the Central Bank, the bulk of the resources which are required for the safety of the highly economical and efficient system the existence of which enables the member banks to be so comfortable and profitable. Now it is probable that the normal level of bankers' deposits, required to make the Bank of England strong beyond a doubt and able in all circumstances to impose its will on the market without straining its own earning capacity unduly, is greater than the member banks strictly require for the safe and convenient transaction of their own business. If this is true, then both what one observes and what one would expect concur in raising a doubt whether it is desirable to go on leaving the matter entirely to the discretion of the member banks.
+
+If we were to go back fifty years, we should probably find that the reserves of the member banks were at that time no higher than were required by their own safety and convenience except, perhaps, [73]{#v2p73 .pagenum}on balance-sheet dates. Between balance-sheet dates there was indeed no sufficient motive for locking up resources unnecessarily. The growth of amalgamations, the diminished use of cash by the public, and the general progress of the speed and efficiency of banking machinery generally during the intervening period, have tended to diminish the proportion of reserves which is strictly necessary. Our banks, however, owing to their conservatism, and owing to the unwillingness of any one of them to appear to be the first to lower its reserve ratio below those of its neighbours, have not taken full advantage of this, with the result that we have arrived at the existing rather artificial position in which the banks voluntarily maintain, for reasons which are probably not very clear to their own minds, somewhat larger reserves than they really require. Nevertheless the natural desire to make as much profit as is compatible with safety and with appearances has caused them to employ such a very undesirable ruse as the "window-dressing" operations described above, whereby their real proportions are appreciably lower than their apparent proportions. Nor is there, in fact, any substantial obstacle to their nibbling at their conventional ratios as the result of concerted or sympathetic action continued by slow degrees over a period.
+
+The possibilities of the situation may be illustrated by an interesting episode which occurred in 1927–29. The Midland Bank had, as pointed out above, maintained for some years past a reserve proportion a good deal higher than those of its competitors. It is not obvious that this had really been worth while from its own point of view. Accordingly, beginning in the latter part of 1926, a gradual downward movement became apparent in the Midland Bank's proportion from about 14.5 per cent in 1926 to about 11.5 per cent in 1929. Since the Midland Bank's deposits [74]{#v2p74 .pagenum}amounted during this period to at least £370,000,000, this was equivalent to a release of more than £11,000,000 in cash, and in fact enabled the banks as a whole to increase their deposits (and their advances) by about £100,000,000 without any increase in their aggregate reserves. Thus the result of the total operation is either an acquiescence on the part of the Bank of England in a substantial increase in the volume of bank-money without any increase in the volume of reserves, or a depletion of the Bank of England's resources by £11,000,000-the Midland Bank gaining and the Bank of England losing the interest on this sum.
+
+Now, as it happened, this relaxation of credit was in the particular circumstances greatly in the public interest. For an increase in the total of member bank deposits was needed to balance an increase in their fixed deposits an increase which the Bank of England, if left to itself, might not have allowed in a sufficient degree. Thus the Midland Bank was, in fact, not only acting in its own interest along lines which no one could criticise (for its ratio of reserve was still higher than the average of the other banks), but was also materially aiding the general situation. Nevertheless such an expansion of the resources of the member banks should not, in any sound modern system, depend on the action of an individual member bank, even though it remains within the power of the Central Bank to counteract its effect by appropriate measures. For we ought to be able to assume that the Central Bank will be at least as intelligent as a Member Bank and more to be relied on to act in the general interest.
+
+I conclude, therefore, that the American system of regulating by law the amount of the Member Bank Reserves is preferable to the English system of depending on an ill-defined and somewhat precarious convention.
+
+Moreover, the possibility of all or some of the "Big [75]{#v2p75 .pagenum}Five" nibbling at their proportions is not the only reason for regularising the present system so as to render the control of the Bank of England unchallengeable. At present the reserves of the member banks consist, as pointed out above, not only of their deposits at the Bank of England but also of what they call their "cash", and it is open to them to vary freely the proportions in which their total reserves are divided between the two categories. Normally the "cash" consists of Bank (or, formerly, Treasury) Notes, but it might also consist of gold or, conceivably though never yet in practice so far as I am aware in the case of English banks, in deposits in a Central Bank abroad. Now each of these options contains a possibility of surprise and inconvenience for the Bank of England, as follows:
+
+\(1) So long as the Bank of England calculates its reserve "proportion" by its present formula, the position can be artificially influenced within wide limits if the member banks turn their "cash" into deposits at the Bank of England or vice versa. Indeed the adequacy or inadequacy of the existing fiduciary issue in its effect on the Bank's free reserves largely depends on the policy of the member banks in the above respect.
+
+\(2) If the member banks were to hold a part of their reserves in actual gold, the effect might be to diminish either the profits or the free gold of the Bank of England below the point of safety. A clause was, indeed, wisely inserted in the Bank Note Act of 1928 to provide against this contingency, by which the Bank of England is given the power of compulsory purchase of any gold so held within this country. This clause does not, however, prevent a member bank from reckoning as part of its reserves gold held abroad or in transit; and cases are believed to have occurred recently in which a bank has taken advantage of this liberty.
+
+[76]{#v2p76 .pagenum}(3) There is nothing to prevent an English member bank from holding a part of its reserves "earmarked " with the Federal Reserve Bank of New York. From the point of view of safety, and even of convenience, such deposits would be practically " as good as gold ". But it is obvious that this practice would greatly diminish the Bank of England's power of controlling the volume of Bank-money in England by depriving it of the necessary volume of resources and profits. I am not aware that this option has ever yet been exercised. But the risk is quite a real one. For in the case of Continental member banks the practice of holding some part of their reserves at foreign centres is very common. And sometimes—for example, in Switzerland, as I am informed the practice is carried so far as to impair very greatly the authority of the Central Bank. In Germany at the present time the large proportion of their liquid resources which the leading member banks hold in foreign centres is capable of interfering seriously with the hegemony of the Reichsbank.
+
+Furthermore, there are a great many banks, including London branches of overseas banks, other than the ten Clearing Banks, publishing no monthly or average figures, which take advantage of the facilities of the London Money Market without necessarily contributing proportionately to the resources of the Bank of England.
+
+Finally, there are certain important technical advantages which are impracticable without a legal reserve proportion, the full significance of which will appear in subsequent pages, namely a differentiation between the reserves required against Demand and Time Deposits respectively, and the power to the Bank of England to vary the legal proportions from time to time within prescribed limits.
+
+The question of the principle of establishing legal reserve proportions for all banks is distinct from the [77]{#v2p77 .pagenum}question as to what these regulations should be. I suggest, however, something on the lines following:
+
+(i.) The prescribed proportions to cover all bank[^v2p77n1] deposits payable in sterling in Great Britain.
+
+(ii.) Deposits payable on thirty (or, perhaps, fourteen) days' notice or more to reckon as Time Deposits. (iii.) The prescribed proportions to relate to daily averages over monthly periods.
+
+(iv.) The cash reserves to consist either of Bank of England Notes or of deposit balances at the Bank of England, but not less than 40 per cent of the total to be held in the latter form.
+
+(v.) The normal prescribed proportions of cash reserves to deposits to be as follows:
+
+> Demand Deposits Time Deposits
+
+15 per cent 3 "
+
+(vi.) The Bank of England to have the power on thirty days' notice to vary the prescribed proportions to a figure between 10 and 20 per cent in the case of Demand Deposits and to a figure between 0 and 6 per cent in the case of Time Deposits.
+
+These regulations would greatly strengthen the power of control in the hands of the Bank of England—placing, indeed, in its hands an almost complete control over the total volume of Bank-money-without in any way hampering the legitimate operations of the Joint-Stock Banks. The importance for this purpose of (vi.) will transpire more fully in Chapter 32 (vi.).
+
+Thus in countries where the percentage of reserves to deposits is by law or custom somewhat rigid, we are thrown back for the final determination of M, the Volume of Bank-money, on the factors which determine the amount of these reserves. How far [78]{#v2p78 .pagenum}are they determined by the Central Bank, with the behaviour of the Member Banks necessarily following in a more or less passive way? And how far, if at all, is the amount of the reserves influenced by the Member Banks themselves acting on their own initiative? Only in so far as the latter is true need we modify the statement that the Member Banks do no more than determine in what form they will lend, and not how much they will lend altogether.
+
+The answers to these questions we must postpone to Book VII.
+
+[^v2p51n1]: Professor J. S. Lawrence, in an interesting article in the Quarterly Journal of Economics, 1928, "Borrowed Reserves and Bank Expansion", pp. 593–626, arrives by a complicated argument, which I have not been able clearly to follow, at 4.97 as his "coefficient of ultimate expansion ".
+
+[^v2p56n1]: Except, I think, in the case of the Midland Bank. It is of course essential to the smooth working of the system that a stable average should be compatible with sharp daily fluctuations for individual banks above or below this figure.
+
+[^v2p57n1]: Banking, p. 133.
+
+[^v2p57n2]: This probably explains the high figure to which the Midland Bank worked up to 1927-a figure which dates back to Sir Edward Holden's day, who introduced it and made much of it.
+
+[^v2p58n1]: The National Bank, which is now included in the Clearing House figures, is excluded from this table so as to secure continuity of record.
+
+[^v2p58n2]: It is possible that the true daily averages of the other banks, apart from "window-dressing", might not work out at much above 9 per cent.
+
+[^v2p59n1]: The deposits of these banks were then £122,000,000, which was about 30 per cent of the aggregate deposits of the country.
+
+[^v2p60n1]: That is to say, since 1877. From the passing of the Bank Act in 1844 to 1877 the London bankers' balances were shown as a separate item.
+
+[^v2p62n1]: At the end of 1926 the Member Banks numbered 9260. There were also no less than 17,824 non-member banks. But the assets of the Member Banks represented about 60 per cent of the total.
+
+[^v2p62n2]: Cash in hand does not reckon towards the required proportion. Consequently its amount has been worked down to the minimum needed as till-money. The actual percentage of demand deposits so held on Dec. 31, 1928, was less than 2 per cent for Member Banks in reserve and central reserve cities and 5 per cent for country banks, so that the difference in the legal proportions between reserve cities and country towns was offset by the larger amount of cash held in the latter.
+
+[^v2p64n1]: This must mean, I think, reserves held against net demand deposits.
+
+[^v2p64n2]: As regards current practice in the United States in the above respects I have to thank Prof. B. H. Beckhart for useful information. Some interesting figures to the same effect as the above are also given by Dr. Burgess (The Reserve Banks and the Money Market, pp. 152–155).
+
+[^v2p64n3]: Subject, of course, to the appropriate arithmetical modification when different reserve-ratios are maintained against time-deposits and demand-deposits respectively and the proportion in which the total deposits are divided between the two is changing.
+
+[^v2p66n1]: Cf. Report of the Commissioner of the Reichsbank, Dec. 1927, p. 37: "The Reichsbank objects to this development (i.e. the dwindling percentage of reserves) and has thought it advisable to urge the banks to maintain a sufficient reserve".
+
+[^v2p68n1]: Namely, the Bank of Liverpool, Barclay's, Coutts', Glyn Mills, Lloyds, Midland, National Provincial, Westminster and Williams'. The National Bank, which now publishes monthly figures, is excluded from all the tables in this chapter, since figures for it are not available throughout the period.
+
+[^v2p69n1]: In 1891 there were only four Joint-Stock Banks with deposits exceeding £10,000,000-namely, the London and County with £37,000,000, the London and Western with £27,000,000, the Union with £16,000,000, and the London Joint-Stock with £13,000,000.
+
+[^v2p70n1]: Banking, p. 130.
+
+[^v2p71n1]: Since the above was written, the new Bank Note Act (1928) in Great Britain has assigned the whole of the profits of the fiduciary issue to the Treasury and the whole of the profits of the non-interest-bearing deposits of the member banks to the Bank of England. Since the fiduciary issue is not equal to the active circulation in the hands of the public, whilst the member banks' deposits at the Bank of England are not the whole of their conventional reserves, this arrangement is not as logical as it looks. Nevertheless the figures work out in practice not very far from the arrangement suggested above.
+
+[^v2p77n1]: The legal definition of a "Bank" presents some—not insuperable-difficulties which are legal, rather than economic, in character.

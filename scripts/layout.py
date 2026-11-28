@@ -112,6 +112,7 @@ def group_lines(words, tol=None):
             if bestd is None or d < bestd:
                 best, bestd = ln, d
         best.words.append(w)
+    lines = [ln for ln in lines if ln.words]
     for ln in lines:
         ln.words.sort(key=lambda w: w.x0)
         ln.x0 = min(w.x0 for w in ln.words)

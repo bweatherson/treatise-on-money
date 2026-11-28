@@ -1,0 +1,158 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Problems of International Management—II. The Gold Standard {#ch-35}
+
+[289]{#v2p289 .pagenum}
+
+## (i.) Auri Sacra Fames {.unnumbered}
+
+[The]{.smallcaps} choice of gold as a standard of value is chiefly based on tradition. In the days before the evolution of Representative Money, it was natural, for reasons which have been many times told, to choose one or more of the metals as the most suitable commodity for holding a store of value or a command of purchasing power.
+
+Some four or five thousand years ago the civilised world settled down to the use of gold, silver and copper for pounds, shillings and pence, but with silver in the first place of importance and copper in the second. The Mycenaeans put gold in the first place. Next, under Celtic or Dorian influences, came a brief invasion of iron in place of copper over Europe and the northern shores of the Mediterranean. With the Achaemenid Persian Empire, which maintained a bimetallic standard of gold and silver at a fixed ratio (until Alexander overturned them), the world settled down again to gold, silver and copper, with silver once more of predominant importance; and there followed silver's long hegemony (except for a certain revival of the influence of gold in Roman Constantinople), chequered by imperfectly successful attempts at gold-and-silver bimetallism, especially in the eighteenth century and the first half of the nineteenth, and only concluded by the final victory of gold during the fifty years before the war.
+
+[290]{#v2p290 .pagenum}Dr. Freud relates that there are peculiar reasons deep in our subconsciousness why gold in particular should satisfy strong instincts and serve as a symbol.[^v2p290n1] The magical properties, with which Egyptian priestcraft anciently imbued the yellow metal, it has never altogether lost. Yet, whilst gold as a store of value has always had devoted patrons, it is, as the sole standard of purchasing power, almost a parvenu. In 1914 gold had held this position in Great Britain *de jure* over less than a hundred years (though *de facto* for more than two hundred), and in most other countries over less than sixty. For except during rather brief intervals gold has been too scarce to serve the needs of the world's principal medium of currency. Gold is, and always has been, an extraordinarily scarce commodity. A modern liner could convey across the Atlantic in a single voyage all the gold which has been dredged or mined in seven thousand years. At intervals of five hundred or a thousand years a new source of supply has been discovered—the latter half of the nineteenth century was one of these epochs—and a temporary abundance has ensued. But as a rule, generally speaking, there has been not enough.
+
+Of late years the *auri sacra fames* has sought to envelop itself in a garment of respectability as densely respectable as was ever met with, even in the realms of sex or religion. Whether this was first put on as a necessary armour to win the hard-won fight against bimetallism and is still worn, as the gold-advocates allege, because gold is the sole prophylactic against the [291]{#v2p291 .pagenum}plague of fiat moneys, or whether it is a furtive Freudian cloak, we need not be curious to inquire. But before we proceed with a scientific and would-be unbiassed examination of its claims, we had better remind the reader of what he well knows—namely, that gold has become part of the apparatus of conservatism and is one of the matters which we cannot expect to see handled without prejudice.
+
+One great change, nevertheless—probably, in the end, a fatal change—has been effected by our generation. During the war individuals threw their little stocks into the national melting-pots. Wars have sometimes served to disperse gold, as when Alexander scattered the temple hoards of Persia[^v2p291n1] or Pizarro those of the Incas.[^v2p291n2] But on this occasion war concentrated gold in the vaults of the Central Banks; and these Banks have not released it. Thus, almost throughout the world, gold has been withdrawn from circulation. It no longer passes from hand to hand, and the touch of the metal has been taken away from men's greedy palms. The little household gods, who dwelt in purses and stockings and tin boxes, have been swallowed by a single golden image in each country, which lives underground and is not seen. Gold is out of sight—gone back again into the soil. But when gods are no longer seen in a yellow panoply walking the earth, we begin to rationalise them; and it is not long before there is nothing left.
+
+[292]{#v2p292 .pagenum}Thus the long age of Commodity Money has at last passed finally away before the age of Representative Money. Gold has ceased to be a coin, a hoard, a tangible claim to wealth, of which the value cannot slip away so long as the hand of the individual clutches the material stuff. It has become a much more abstract thing—just a standard of value; and it only keeps this nominal status by being handed round from time to time in quite small quantities amongst a group of Central Banks, on the occasions when one of them has been inflating or deflating its managed representative money in a different degree from what is appropriate to the behaviour of its neighbours. Even the handing round is becoming a little old-fashioned, being the occasion of unnecessary travelling expenses, and the most modern way, called "ear-marking", is to change the ownership without shifting the location.[^v2p292n1] It is not a far step from this to the beginning of arrangements between Central Banks by which, without ever formally renouncing the rule of gold, the quantity of metal actually buried in their vaults may come to stand, by a modern alchemy, for what they please, and its value for what they choose. Thus gold, originally stationed in heaven with his consort silver, as Sun and Moon, having first doffed his sacred attributes and come to earth as an autocrat, may next descend to the sober status of a constitutional king with a cabinet of Banks; and it may never be necessary to proclaim a Republic. But this is not yet—the evolution may be quite otherwise. The friends of gold will have to be extremely wise and moderate if they are to avoid a Revolution.
+
+[293]{#v2p293 .pagenum}
+
+## (ii.) The Case for the Gold Standard {.unnumbered}
+
+What is the case for gold in modern conditions and in the light of recent experience?
+
+\(1) It is claimed for gold that it has been fairly successful over longish periods in maintaining a reasonable stability of purchasing power. I have briefly examined, and partially conceded, this claim in my *Tract on Monetary Reform* (pp. 164 *et seq.*). But this is certainly not to be attributed to any inherent tendency on the part of the supplies of the metal to keep step with the demand for it. As we have pointed out above, the periods prior to the development of Representative Money, during which the rate of supply of gold was such as to make it capable of serving the needs of the world's principal medium of currency, have been rare and intermittent. If any metal is to make this claim on the basis of long historical experience, it must be silver and not gold. The modern rule of gold is contemporary with the development of Representative Money. Such stability of price-levels—which was nothing to be proud of, far from it—which the gold standard can claim to have secured for the fifty years before the war, is certainly to be attributed in large measure to management on the part of the users of gold. During the first half of this period the various countries of the world were gradually adopting the gold standard, and the rate at which they did so was influenced by the relative abundance of the new supplies of gold; and during the second half, when the use of Representative Money was rapidly becoming dominant, the rate of development of methods of "economising" the use of actual gold and the gold-basis of the Representative Money was influenced in the same way.
+
+Thus I think it is an illusion to suppose that there are any special characteristics governing the supply of gold which make it likely to furnish automatically [294]{#v2p294 .pagenum}a stable standard of value, except the characteristic which it shares with all durable goods—namely, that the increment of the total supply in any year is likely to be very small. Apart from this, gold has depended, and will continue to depend, for its stability of value, not so much on the conditions of its supply, as on deliberate regulation of the demand.
+
+Nevertheless, it may be useful to interpolate at this point the latest available data as to the present and prospective supply in relation to the world's requirements on the basis of existing practices.
+
+Mr. Kitchin's estimate of the output of gold since the war and its distribution between different uses is shown in the table on the page opposite.[^v2p294n1]
+
+The only respect in which these figures are open to possible criticism is in the estimate for the present annual consumption in the industrial arts. It may be that Mr. Kitchin has under-estimated the amount of gold, used in this way since the war, which has been supplied out of gold coins previously in circulation and gradually surrendered by their owners. It is arguable that the concealed supplies, which have thus come into the market from European countries, particularly France and Russia, have allowed a larger industrial consumption than Mr. Kitchin estimates—say £20,000,000 to £25,000,000 in place of £15,000,000.[^v2p294n2] If this is the case, the balance available for monetary purposes in the next ensuing years, as the above source of supply for the arts becomes steadily exhausted, may fall below Mr. Kitchin's figure of £50,000,000.
+
+[295]{#v2p295 .pagenum}Unit: Millions of £ Sterling at 85 Shillings per Fine Ounce.
+
+|  | 1919. | 1920. | 1921. | 1922. | 1923. | 1924. | 1925. | 1926. | 1927. | 1928. |
+|:--|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| I. [Output]{.smallcaps}: |  |  |  |  |  |  |  |  |  |  |
+| Transvaal | 35.4 | 34.7 | 34.5 | 29.8 | 38.9 | 40.7 | 40.8 | 42.3 | 43.0 | 44.0 |
+| United States | 12.4 | 10.5 | 10.3 | 9.7 | 10.4 | 10.4 | 9.9 | 9.5 | 9.0 | 9.3 |
+| Canada | 3.3 | 3.3 | 3.9 | 5.4 | 5.2 | 6.5 | 7.4 | 7.5 | 7.8 | 7.9 |
+| Australasia | 5.5 | 4.7 | 3.8 | 3.9 | 3.8 | 3.4 | 2.9 | 2.8 | 2.7 | 2.7 |
+| Other countries | 18.4 | 15.8 | 15.5 | 16.7 | 17.2 | 20.0 | 20.0 | 19.9 | 20.0 | 20.1 |
+| Total World output | 75.0 | 69.0 | 68.0 | 65.5 | 75.5 | 81.0 | 81.0 | 82.0 | 82.5 | 84.0 |
+| II. [Consumption]{.smallcaps}: |  |  |  |  |  |  |  |  |  |  |
+| Industrial arts^1^ | 23.0 | 22.0 | 15.0 | 17.0 | 17.0 | 16.0 | 15.0 | 16.0 | 15.0 | 15.0 |
+| India^2^ | 27.9 | 3.5 | 0.7 | 26.6 | 20.1 | 52.4 | 28.0 | 16.1 | 15.1 | 18.0 |
+| China and Egypt | 11.5 | −3.0 | −2.2 | 1.2 | 1.5 | 0.2 | 1.3 | −0.4 | 0.4 | 0.5 |
+| Consumed in arts and Orient | 62.4 | 22.5 | 13.5 | 44.8 | 38.6 | 68.6 | 44.3 | 31.7 | 30.5 | 33.5 |
+| Balance available for money | 12.6 | 46.5 | 54.5 | 20.7 | 36.9 | 12.4 | 36.7 | 50.3 | 52.0 | 50.5 |
+| Total World supply | 75.0 | 69.0 | 68.0 | 65.5 | 75.5 | 81.0 | 81.0 | 82.0 | 82.5 | 84.0 |
+| III. [World's Stock of Gold Money]{.smallcaps}:^3^ |  |  |  |  |  |  |  |  |  |  |
+| Held by Central Banks and Governments of forty countries | .. | .. | .. | 1716 | 1769 | 1837 | 1832 | 1888 | 1960 | 2055 |
+| Elsewhere (including all gold in circulation) | .. | .. | .. | 327 | 311 | 256 | 297 | 292 | 272 | 227 |
+| Total | 1922 | 1968 | 2023 | 2043 | 2080 | 2093 | 2129 | 2180 | 2232 | 2282 |
+
+^1^ Europe and America. ^2^ Year to March 31 following. ^3^ Dec. 31 of each year.
+
+[296]{#v2p296 .pagenum}As regards future output, Mr. Kitchin estimates that, for the coming quinquennium, the output will be maintained at about its present figure, the increase in the New Rand about balancing the exhaustion of the Old Rand so as to leave the total output of the Transvaal unchanged, and moderate increases in Canada and Russia balancing declines in the rest of the world. After 1940 he expects a sharp decline.[^v2p296n1] On this basis the past and prospective changes in the world's stock of monetary gold can be calculated as follows:
+
+(£1,000,000)
+
+| World's Stock of Monetary Gold. |  | Increase in the Interval. |
+|:--|--:|:--|
+| 1867 | £519 |  |
+|  |  | £255 in 26 years = 1.5% p.a. |
+| 1893 | £774 |  |
+|  |  | £1135 in 25 years = 3.7% p.a. |
+| 1918 | £1909 |  |
+|  |  | £373 in 10 years = 1.8% p.a. |
+| 1928 | £2282 |  |
+|  |  | £290 in 6 years = 2.0% p.a. |
+| 1934 | £2572 |  |
+
+The most usual guess as to the rate of the general economic development of the world is 3 per cent per annum—I think that it was Professor Cassel who made himself responsible for this guess. If this is roughly right,[^v2p296n2] the new supply of gold will not be adequate, [297]{#v2p297 .pagenum}assuming unchanged monetary practices, to maintain the price-level, and there will be a long-period downward trend of 1 per cent per annum (cumulative). But we need not, in my judgment, attach so much importance to this as to the fact that more than 90 per cent of the monetary gold of the world is now held by Central Banks and Governments, and that the distribution of this sum between different countries is exceedingly uneven and bears no steady proportion to the volume of their economic activities, as is shown in the following table:[^v2p297n1]
+
+(£1,000,000)
+
+|  | Gold in Banks and Treasuries and in circulation. End 1913. | Gold in Central Banks and Treasuries. — End 1913. | Gold in Central Banks and Treasuries. — End 1919. | Gold in Central Banks and Treasuries. — End 1927. | Gold in Central Banks and Treasuries. — End 1928. | Gold in Central Banks and Treasuries. — End 1929. |
+|:--|--:|--:|--:|--:|--:|--:|
+| United States | 392 | 266 | 520 | 818 | 770 | 800 |
+| France | 304 | 140 | 143 | 196 | 258 | 336 |
+| Great Britain | 150 | 35 | 120 | 152 | 153 | 146 |
+| Germany | 184 | 57 | 54 | 92 | 134 | 112 |
+| Japan | 17 | 13 | 72 | 111 | 111 | 109 |
+| Spain | 19 | 19 | 97 | 103 | 102 | 102 |
+| Argentine | 59 | 53 | 69 | 109 | 125 | 91 |
+| Italy | 55 | 55 | 41 | 49 | 55 | 56 |
+| Netherlands | 13 | 12 | 53 | 33 | 36 | 37 |
+| Belgium | 16 | 12 | 11 | 20 | 26 | 34 |
+| Russia | 211 | 162 | ? | 20 | 19 | 31 |
+| Switzerland | 9 | 7 | 20 | 20 | 21 | 24 |
+| Australia | 15 | 4 | 24 | 22 | 22 | 18 |
+| Poland | .. | .. | .. | 12 | 14 | 16 |
+| Java | 2 | 2 | 14 | 15 | 14 | 14 |
+| Sweden | 6 | 6 | 15 | 13 | 13 | 13 |
+| Austria and Hungary | 52 | 52 | 9 | 9 | 12 | 11 |
+| Denmark | 4 | 4 | 13 | 10 | 9 | 10 |
+| South Africa | 8 | 8 | 7 | 8 | 8 | 8 |
+| Czechoslovakia | .. | .. | .. | 6 | 7 | 8 |
+| Norway | 2 | 2 | 8 | 8 | 8 | 7 |
+| Other countries | 61 | 56 | 65 | 103 | 105 | 85 |
+| Total | 1579 | 965 | 1355 | 1929 | 2022 | 2078 |
+
+[298]{#v2p298 .pagenum}The percentage distribution of gold between the leading countries at end of each year was as follows:
+
+| Country. | 1913. (*a*) | 1913. (*b*) | 1919. | 1927. | 1928. | 1929. |
+|:--|--:|--:|--:|--:|--:|--:|
+| United Kingdom | 9.5% | 3.6% | 8.9% | 7.9% | 7.6% | 7.0% |
+| France | 19.5 | 14.5 | 10.5 | 10.2 | 12.7 | 16.2 |
+| Germany | 11.7 | 5.9 | 4.0 | 4.8 | 6.6 | 5.4 |
+| United States | 24.8 | 27.6 | 38.4 | 42.4 | 38.0 | 38.5 |
+| Argentine | 3.7 | 5.5 | 5.1 | 5.7 | 6.2 | 4.4 |
+| Japan | 1.1 | 1.3 | 5.3 | 5.8 | 5.5 | 5.2 |
+| Other countries | 29.7 | 41.6 | 27.8 | 23.2 | 23.4 | 23.3 |
+
+| 1913: (*a*) Gold in banks and treasuries and in circulation.
+|            (*b*) Gold in central banks and treasuries.
+
+It appears from these tables that more than half of the total monetary gold in the world is in the United States and France. Moreover, during the last three and a half years France alone has absorbed considerably more than the whole of the new monetary gold becoming available. On the other hand, for six and a half years (*i.e.* since December 1923) the gold holdings of the United States and Great Britain have remained practically stationary. If we consider only the near future, say the next five years, it is evident that the policy of individual Central Banks towards increasing or decreasing their own reserves is likely to be the decisive factor. The new gold will be enough or not enough, according to the decisions taken by the Central Institutions of the United States and France.
+
+I do not, however, attribute decisive importance to the statistical outlook, one way or the other. The most disastrous price fluctuations of modern times have been those associated with Profit (or Commodity) Inflations and Deflations; and these, whilst they may have been indirectly connected with fluctuations in the supply of the metal gold, have directly depended on the combined effect of the policies of the world's Central Banks taken as a whole on the market-rate of interest in relation to the natural-rate. The [299]{#v2p299 .pagenum}long-period tendency of price-levels up or down, which is more likely than the short-period movements to be influenced, even with Representative Money, by the long-period supply of the metal, is of secondary importance to economic welfare compared with the Profit Inflations and Deflations which mark the short and intermediate periods. Thus the International Gold Standard must stand or fall rather by its capacity for dealing with these disturbances—a matter which we shall take up in more detail in subsequent chapters.
+
+\(2) It is claimed for gold that it keeps slovenly currency systems up to the mark. It limits the discretion and fetters the independent action of the Government or Central Bank of any country which has bound itself to the international gold standard. It may not be the ideal system, but—the argument runs—it maintains a certain standard of efficiency and avoids violent disturbances and gross aberrations of policy.
+
+So long as a country continues to adhere to the gold standard, there is force in this. But experience—an experience covering much ground and subject to scarcely any exceptions—shows that, when severe stress comes, the gold standard is usually suspended. There is little evidence to support the view that authorities who cannot be trusted to run a nationally managed standard, can be trusted to run an international gold standard. Indeed the presumption—there can be no evidence as yet of something which has never, so far, been tried—is rather to the contrary. For a nationally managed standard would not subject the country's internal economy to such violent strains as those to which the attempt to continue to conform to an international standard may subject it; so that the inherent difficulty and the necessary sacrifice will be less in the former case than in the latter.
+
+Moreover, even if an international gold standard does serve to keep slovenly countries up to the mark, [300]{#v2p300 .pagenum}it may also keep progressive countries below the standard of monetary management which they might otherwise attain. Thus the gold standard is, as I have said above, part of the apparatus of Conservatism. For Conservatism is always more concerned to prevent backsliding from that degree of progress which human institutions have already attained, than to promote progress in those quarters which are ready for progress, at the risk of "upsetting the ideas" of the weaker brethren and bringing into question precarious and hard-won conventions which have the merit that they do at least preserve a certain modicum of decent behaviour.
+
+\(3) In the main, however, the case for an international gold standard—or some intelligent and scientific modification of it which can still claim the name—must stand or fall, I think, by the answer we give to the question whether the ideal standard of value—whatever it may be in other respects—should be of an international character. For if we attach great importance to our standard of value being an international one, then it is improbable for many years to come that we could secure international adhesion to any standard which was not in some way linked to gold. Moreover, if we could once overcome the many obstacles in the way of a scientifically managed world system, it would not add much to our difficulties to give it a gold camouflage. Provided that the world's currency system is managed with plenary wisdom by a supernational body, and provided that, as a part of this scheme, gold is everywhere excluded from the active circulation, then—since we can make the gold standard worth what we choose—the ideal standard of value, whatever that may be, is compatible with the forms of a gold standard of value;—it is only necessary for the Supernational Authority so to manage gold as to conform to the ideal standard. The formal homage and the courtesy title which we [301]{#v2p301 .pagenum}offer to gold may involve a certain annual expenditure on purchasing the current output of the mines; but this is the worst that can happen.
+
+But is it certain that the ideal standard is an international standard? It has been usual to assume that the answer is so obviously in the affirmative as to need no argument. I do not know where it has been questioned, except in my own *Tract on Monetary Reform*, Chapter iv. The conveniences and facilities which an international standard offers to foreign trade and foreign investment is thought sufficient to clinch the matter. The lack of an international standard of value is assumed to be just one more of these foolish hindrances to international mobility, such as tariffs, which can only serve to impoverish the whole world in the misguided attempt to benefit some separate part of it.
+
+To the considerations which can be advanced on the other side, but which are commonly overlooked, we must attempt to do justice in our next chapter.
+
+[^v2p290n1]: For the Freudian theory of the love of money, and of gold in particular, *vide* Freud, *Collected Papers*, vol. ii., Clinical Paper No. IV.; Ferenczi, *Bausteine zur Psychoanalyse*, vol. i., "Zur Ontogenie des Geldinteresses", p. 109 *et seq.*; and Ernest Jones, *Papers on Psycho-analysis*, chap. vii., "The Theory of Symbolism", also chap. xl. The following prophecy, written by Dr. Jones in 1917, may be reckoned, perhaps, a success for the psycho-analytic method: "The ideas of possession and wealth, therefore, obstinately adhere to the idea of 'money' and gold for definite psychological reasons. This superstitious attitude will cost England in particular many sacrifices after the war, when efforts will probably be made at all costs to reintroduce a gold currency" (*op. cit.* p. 172).
+
+[^v2p291n1]: The gold and silver reserves of the Persian Empire have been estimated at as much as £43,000,000 (this is the figure of E. Meyer, confirmed by Andréadès and other authorities). It was with these funds that Alexander waged his later campaigns (cf. Andréadès, "Les Finances de Guerre d'Alexander", *Annales d'histoire économique*, July 1929), and it is no wonder that the release of this enormous sum into the active circulation should have had a catastrophic effect on the price-level. (When Alexander had set out a few years before to cross the Hellespont, he had less than £20,000 in his treasury!)
+
+[^v2p291n2]: Recent researches, however—by Mr. E. J. Hamilton ("Imports of American Gold and Silver into Spain, 1503–1660", *Quarterly Journal of Economics*, May 1929, p. 436)—seem to show that tradition has much exaggerated the quantity of such gold which reached Spain from South America.
+
+[^v2p292n1]: The earliest example of "ear-marking" is in the case of the stone money of Rossel Island, which, being too heavy to move without difficulty, could be conveniently dealt with in no other way. One of the largest and most valuable of these stones lay at the bottom of the sea, the boat which was importing it having been capsized. But there being no doubt that the stone was there, these civilised islanders saw no objection to including it as a part of their stock of currency—its lawful owner at any time being, in fact, thereby established as the richest man in the island—or to changing its ownership by "ear-marking".
+
+[^v2p294n1]: This table is taken from the latest of Mr. Joseph Kitchin's very valuable estimates of gold statistics (*Review of Economic Statistics*, May 1929, pp. 64–67), with the exception of the figures for gold held by the Central Banks and Governments of forty countries, which have been compiled by the *Federal Reserve Bulletin*, June 1929, p. 396.
+
+[^v2p294n2]: Prof. Edie in his *Capital, the Money Market and Gold* (1929) has criticised Mr. Kitchin's conclusions along these lines. Prof. Edie's own figure—about £35,000,000 a year on the average of the fifteen years 1913 to 1928—may err, however, in the opposite direction. All estimates of the amount of gold coin in active circulation in 1913 must be open to a wide margin of error.
+
+[^v2p296n1]: Now that the world's supplies of alluvial gold have been almost exhausted, there is a very long time-lag between the discovery of new sources and actual supply;—a modern mine in the Rand costs nearly £2,000,000 and takes six or seven years to sink before commencing output. Moreover, it would need a large change in the costs of production to prolong materially the life of existing mines. Thus forecasts for five, and even ten, years ahead can be made with some accuracy.
+
+[^v2p296n2]: For the output of raw materials and the volume of trade which get into the statistics, it seems about right. But it may be much too high if we include the vastly greater volume of unrecorded activities. The population of the world is increasing by about 1 per cent. Surely it is not plausible to maintain that the average standard of life of the human race, including Asia and Africa, is rising at the rate of 2 per cent cumulative. On the other hand, it is the statistically recorded activities which are most relevant to the demand for money.
+
+[^v2p297n1]: From the *Economist*, Feb. 15, 1930, the figures being extracted from the *Federal Reserve Bulletin* and other sources.

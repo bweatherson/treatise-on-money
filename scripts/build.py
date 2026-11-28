@@ -73,7 +73,7 @@ def load_txt(vol, seq):
 class TLine:
     """A text line from the OCR text file, with layout attributes from the PDF."""
 
-    __slots__ = ("text", "x0", "x1", "size", "base", "kind", "para", "seq")
+    __slots__ = ("text", "x0", "x1", "size", "base", "kind", "para", "seq", "col")
 
     def __init__(self, text, seq):
         self.text = text
@@ -115,7 +115,7 @@ def align(tlines, plines):
 
 HEADER_BITS = re.compile(
     r"^(?:\d{1,3}\.?|[ivxlc]{1,7}\.?|[IVXLC]{1,7}\.?|A TREATISE ON MONEY|PREFACE|CONTENTS|"
-    r"(?:BK|CH|Bk|Ch|OH|OB|CB|BE|BX)\s*\.?\s*[IVXLC0-9lΙ|ıшШiIo]{1,6}\.?)(?:\s+|$)"
+    r"(?:BK|CH|Bk|Ch|OH|OB|CB|BE|BX|bk|ch|cH|Вк|ВК)\s*\.?\s*[IVXLC0-9lΙ|ıшШiIoПпI1]{1,6}\.?)(?:\s+|$)"
 )
 
 
@@ -237,9 +237,40 @@ def classify(lines, prev_fn_open):
     margin = body_margin(body)
     lens = sorted(len(l.text) for l in body if l.kind == "body")
     full = lens[int(len(lens) * 0.7)] if lens else 50
-    for idx, l in enumerate(body):
-        if small(l):
+    # block quotations are indented as a whole: measure their paragraph
+    # indents from the quotation's own left edge
+    for l in body:
+        toks = l.text.split()
+        nums = [t for t in toks if re.search(r"\d", t) and re.fullmatch(r"[\d.,·*†%()£$\-–½¼¾⅛]+", t)]
+        if (len(nums) >= 2 and len(nums) >= 0.5 * len(toks)) or \
+                (len(toks) == 1 and nums and len(l.text) <= 8):
+            # a row of figures (or a lone figure/year): part of a table
+            l.kind = "display"
+            l.para = True
+        elif small(l):
             l.kind = "quote"
+    qmargin = {}
+    i = 0
+    while i < len(body):
+        if body[i].kind == "quote":
+            j = i
+            while j < len(body) and body[j].kind == "quote":
+                j += 1
+            xs = [l.x0 for l in body[i:j] if l.x0 is not None]
+            m = min(xs) if xs else None
+            for k in range(i, j):
+                qmargin[k] = m
+            i = j
+        else:
+            i += 1
+    for idx, l in enumerate(body):
+        if l.kind == "display":
+            continue
+        if l.kind == "quote":
+            qm = qmargin.get(idx)
+            prev_quote = idx > 0 and body[idx - 1].kind == "quote"
+            l.para = (not prev_quote) or (qm is not None and l.x0 is not None and l.x0 - qm >= 5)
+            continue
         if l.x0 is None or margin is None:
             continue
         off = l.x0 - margin
@@ -424,11 +455,25 @@ SMALL_WORDS = {"of", "the", "and", "or", "to", "in", "a", "an", "between", "as",
                "due", "at", "from", "with", "under", "is"}
 
 
-def title_case(caps):
+def title_case(caps, like=""):
+    """Title-case a heading printed in capitals, borrowing the casing of the
+    same words in `like` (the Contents form) where possible."""
+    known = {}
+    for w in re.findall(r"[A-Za-z']+", like):
+        known.setdefault(w.lower(), w)
     words = caps.lower().split()
     out = []
     for i, w in enumerate(words):
+        core = re.sub(r"[^a-z'-]", "", w)
+        parts = core.split("-")
         if i > 0 and w in SMALL_WORDS:
+            out.append(w)
+        elif core and all(p in known for p in parts if p):
+            cased = "-".join(known[p] if p else p for p in parts)
+            if i == 0:
+                cased = cased[:1].upper() + cased[1:]
+            out.append(w.replace(core, cased))
+        elif i > 0 and w in SMALL_WORDS:
             out.append(w)
         else:
             out.append("-".join(re.sub(r"[a-z]", lambda m: m.group(0).upper(), p, count=1)
@@ -473,8 +518,12 @@ def build(vol):
     pdf_pages = read_pages(os.path.join(ROOT, "source", "bbox", f"v{vol}.html"))
     report = []
 
-    def page_of_seq(seq):
-        return seq - S.SEQ_OFFSET
+    page_map = getattr(S, "PAGE_MAP", None)
+
+    def seq_of(page):
+        if page_map is not None:
+            return page_map.get(page)
+        return page + S.SEQ_OFFSET
 
     # -------- load every page
     pages = {}
@@ -514,7 +563,7 @@ def build(vol):
         footnotes = []  # (label, text-lines)
         secs = list(c["sections"])
         for page in range(c["start"], c["end"] + 1):
-            seq = page + S.SEQ_OFFSET
+            seq = seq_of(page)
             lines = list(pages.get(seq, []))
             lines, hdr = strip_header(lines, page)
             lines, ftr = strip_footer(lines)
@@ -526,9 +575,18 @@ def build(vol):
                     i += 1
                 if i < len(lines):
                     lines = lines[i + 1:]
-                    while lines and re.fullmatch(r"[A-Z0-9 '\"\-,.;:()&]+", lines[0].text) \
+                    printed = []
+                    while lines and re.fullmatch(r"[A-Z0-9 '\"\-,.;:()&—]+", lines[0].text) \
                             and not lines[0].text.startswith("("):
+                        printed.append(lines[0].text)
                         lines = lines[1:]
+                    # use the title as printed at the chapter head when its words differ
+                    ptitle = re.sub(r"\s+\d$", "", " ".join(printed)).strip()  # drop a footnote mark
+                    if ptitle and norm(ptitle) != norm(c["title"]):
+                        new = title_case(ptitle, c["title"])
+                        report.append(f"Chapter {c['num']}: title printed as '{new}' "
+                                      f"(Contents: '{c['title']}'); using the printed form — check its punctuation")
+                        c["title"] = new
                 else:
                     report.append(f"{where}: could not find CHAPTER heading")
             body, fns, cont = classify(lines, fn_open)
@@ -593,7 +651,8 @@ def build(vol):
             k = 0
             while k < len(body) - 1:
                 a, b = body[k].text, body[k + 1].text
-                if re.fullmatch(r"\((?:[ivx]+|[1-9])\.\)(?:\s+[A-Z'\"\-,]+)*", a) and b.isupper():
+                if re.fullmatch(r"\(?(?:[ivx]+|[1-9a-e6]|[IVX]+)\.?\)?\.?(?:\s+[A-Z0-9'\"\-,.]+)*", a) \
+                        and b.isupper() and len(b) < 60 and not re.match(r"^\(", b):
                     body[k].text = a + " " + b
                     del body[k + 1]
                 k += 1
@@ -616,6 +675,11 @@ def build(vol):
                                 and norm(t) != norm(label):
                             hm = (si, s)
                             break
+                        bare = norm(re.sub(r"^\(?[\w]{1,5}\.?\)?\.?\s+", "", t))
+                        if t.isupper() and len(bare) >= 8 and (cand2.startswith(bare[:max(12, len(bare) - 2)])
+                                                               or bare.startswith(cand2[:20])):
+                            hm = (si, s)
+                            break
                         if len(nt) >= 8 and (cand.startswith(nt[:max(12, len(nt) - 2)]) or nt.startswith(cand[:20])
                                    or (cand2.startswith(nt[:max(12, len(nt) - 2)]) and t.isupper())):
                             hm = (si, s)
@@ -630,7 +694,7 @@ def build(vol):
                     htitle = s[1]
                     printed = t[len(s[0]):].strip() if t.startswith(s[0]) else ""
                     if printed and printed.isupper() and not norm(s[1]).startswith(norm(printed)):
-                        htitle = title_case(printed)
+                        htitle = title_case(printed, s[1])
                         report.append(f"{where}: heading printed as '{htitle}' (Contents: '{s[1]}')")
                     blocks.append(dict(kind="heading", level=level, text=f"{s[0]} {htitle}",
                                        pagemark=page if first else None))
@@ -708,7 +772,7 @@ def build(vol):
                            "reconstruct from the page image -->")
                 out.append("```")
                 for ln in marked:
-                    out.append(ln.replace("⁣", " ").replace(" PAGE", " [p. ").strip())
+                    out.append(re.sub(r"\{\^[^}]+\}", "", ln).replace("⁣", " ").replace(" PAGE", " [p. ").strip())
                 out.append("```")
                 out.append(":::")
                 out.append("")
@@ -753,17 +817,22 @@ def build(vol):
         with open(target, "w", encoding="utf-8") as f:
             f.write("\n".join(front + out).rstrip() + "\n")
 
-    # -------- update _quarto.yml
+    # -------- update _quarto.yml: chapters of every volume built so far
     yml_path = os.path.join(ROOT, "_quarto.yml")
     yml = open(yml_path, encoding="utf-8").read()
     gen = []
-    book = None
-    for c, path in files:
-        if c["book"] != book:
-            book = c["book"]
-            gen.append(f'    - part: "Book {book}. {c["book_title"]}"')
+    for v in (1, 2):
+        if not os.path.isdir(os.path.join(ROOT, "text", f"vol{v}")):
+            continue
+        SV = importlib.import_module(f"structure_v{v}")
+        for bnum, btitle, bpage, chs in SV.BOOKS:
+            gen.append(f'    - part: "Book {bnum}. {btitle}"')
             gen.append("      chapters:")
-        gen.append(f"        - {path}")
+            for ch in chs:
+                gen.append(f"        - text/vol{v}/ch{ch[0]:02d}.qmd")
+
+    if os.path.exists(os.path.join(ROOT, "text", "vol2", "keynes-index.qmd")):
+        gen.append("    - text/vol2/keynes-index.qmd")
     yml = re.sub(r"# BEGIN GENERATED CHAPTERS\n.*?# END GENERATED CHAPTERS",
                  "# BEGIN GENERATED CHAPTERS\n" + "\n".join(gen) + "\n# END GENERATED CHAPTERS",
                  yml, flags=re.S)

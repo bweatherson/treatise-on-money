@@ -33,5 +33,10 @@ and diagrams reset.
 
 ## Status
 
-Volume I (Books I–IV) is complete and proofread against the 1930 scans.
-Volume II is in preparation.
+Both volumes are complete and proofread against the 1930 scans: Books I–VII,
+the Preface and Keynes's Index. Page references in the Index link to the
+pages they cite.
+
+Editorial additions are confined to a few bracketed notes. For example, a note
+under the redrawn chart in Chapter 37 says that its curves are traced by hand.
+Keynes's misprints are kept as printed.

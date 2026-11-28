@@ -1,0 +1,140 @@
+# Build report, volume 2
+
+- p. 8: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 10: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 15: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 17: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 18: two footnotes marked 1; second treated as 2 — check
+- p. 18: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 20: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 22: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 22: heading printed as 'The Velocity of the Income-deposits and of the Business-deposits distinguished' (Contents: 'The Velocities of the Income-deposits and of the Business-deposits distinguished')
+- p. 25: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 27: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 31: two footnotes marked 1; second treated as 2 — check
+- p. 31: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 32: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 35: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 37: footnote marker(s) 2, 3, 4 not found in text; placed at end of page — check position
+- p. 38: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 47: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 57: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 59: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 62: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 64: footnote marker(s) 1, 2 not found in text; placed at end of page — check position
+- p. 66: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 70: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 80: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 82: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 96: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 100: footnote marker(s) 1, 2, 3, 4 not found in text; placed at end of page — check position
+- p. 106: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 108: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 111: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 117: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 128: two footnotes marked *; second treated as 2 — check
+- p. 128: footnote marker(s) 1, *, 2 not found in text; placed at end of page — check position
+- p. 131: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 132: footnote marker(s) 1, 2, 3 not found in text; placed at end of page — check position
+- p. 136: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 137: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 138: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 139: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 141: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 142: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 151: two footnotes marked *; second treated as 3 — check
+- p. 151: footnote marker(s) 1, 2, *, 3 not found in text; placed at end of page — check position
+- p. 153: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 154: footnote marker(s) *, 3 not found in text; placed at end of page — check position
+- p. 155: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 156: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 158: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 165: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 167: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 168: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 171: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 179: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 180: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 181: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 191: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 192: footnote marker(s) 1, 2 not found in text; placed at end of page — check position
+- p. 198: footnote marker(s) 1, 2 not found in text; placed at end of page — check position
+- p. 199: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 201: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 211: heading printed as 'The Control of Prices through the Rate of Investment' (Contents: 'Control of Prices through the Rate of Investment')
+- p. 216: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 236: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 243: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 244: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 245: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 247: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 260: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 260: heading printed as 'Method of Varying Member Bank Reserve-ratios' (Contents: 'The Method of Varying Member Bank Reserve-ratios')
+- p. 267: footnote marker(s) 1, *, 3 not found in text; placed at end of page — check position
+- p. 268: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 271: footnote marker(s) 1, *, 3 not found in text; placed at end of page — check position
+- p. 291: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 292: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 294: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 296: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 297: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 305: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 306: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 317: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 321: footnote marker(s) 1, * not found in text; placed at end of page — check position
+- p. 322: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 323: footnote marker(s) 1, 2, 3 not found in text; placed at end of page — check position
+- p. 326: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 333: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 340: footnote marker(s) 2 not found in text; placed at end of page — check position
+- p. 344: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 354: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 355: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 363: heading printed as 'The Direct Influence of Changes in the Short-term Rate of Interest' (Contents: 'The Direct Influence of the Short-term Rate of Interest')
+- p. 391: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 395: footnote marker(s) * not found in text; placed at end of page — check position
+- p. 396: footnote marker(s) 1, 2 not found in text; placed at end of page — check position
+- p. 402: footnote marker(s) 1 not found in text; placed at end of page — check position
+- p. 7: line-end 'data-provided' kept as hyphen (compound or em-dash?)
+- p. 9: line-end 'month-examples' kept as hyphen (compound or em-dash?)
+- p. 10: line-end 'sufficient-assuming' kept as hyphen (compound or em-dash?)
+- p. 26: line-end 'income-payment' kept as hyphen (compound or em-dash?)
+- p. 28: line-end 'one-twelfth' kept as hyphen (compound or em-dash?)
+- p. 29: line-end 'cash-requirements' kept as hyphen (compound or em-dash?)
+- p. 45: line-end 'money-balances' kept as hyphen (compound or em-dash?)
+- p. 45: line-end 'money-balances' kept as hyphen (compound or em-dash?)
+- p. 50: line-end 'bank-reserves' kept as hyphen (compound or em-dash?)
+- p. 66: line-end 'never-ceasing' kept as hyphen (compound or em-dash?)
+- p. 70: line-end 'whole-without' kept as hyphen (compound or em-dash?)
+- p. 71: line-end 'is-especially' kept as hyphen (compound or em-dash?)
+- v2p77n1: line-end 'insuperable-difficulties' kept as hyphen (compound or em-dash?)
+- p. 100: joined uncertain hyphenation 'Baranov-ski' -> 'Baranovski'
+- p. 118: line-end 'long-run' kept as hyphen (compound or em-dash?)
+- p. 118: line-end 'Thus-taking' kept as hyphen (compound or em-dash?)
+- p. 125: line-end 'real-incomes' kept as hyphen (compound or em-dash?)
+- p. 169: line-end 'money-balances' kept as hyphen (compound or em-dash?)
+- p. 173: line-end 'price-mechanism' kept as hyphen (compound or em-dash?)
+- p. 183: line-end 'sub-mitted' kept as hyphen (compound or em-dash?)
+- p. 204: line-end 'are-subject' kept as hyphen (compound or em-dash?)
+- v2p151n2: line-end 'one-eleventh' kept as hyphen (compound or em-dash?)
+- v2p158n1: line-end 'wheat-wage' kept as hyphen (compound or em-dash?)
+- p. 214: line-end 'cash-accounts' kept as hyphen (compound or em-dash?)
+- p. 223: line-end 'price-stimulus' kept as hyphen (compound or em-dash?)
+- p. 229: line-end 'well-understood' kept as hyphen (compound or em-dash?)
+- p. 247: line-end 'imaginary-deliberately' kept as hyphen (compound or em-dash?)
+- p. 250: line-end 'see-cannot' kept as hyphen (compound or em-dash?)
+- p. 258: line-end 'non-marketable' kept as hyphen (compound or em-dash?)
+- p. 268: line-end 'law-whereas' kept as hyphen (compound or em-dash?)
+- v2p294n2: line-end 'figure-about' kept as hyphen (compound or em-dash?)
+- p. 312: line-end 'world-except' kept as hyphen (compound or em-dash?)
+- p. 318: line-end 'payer-out' kept as hyphen (compound or em-dash?)
+- p. 325: line-end 'centres-provided' kept as hyphen (compound or em-dash?)
+- p. 335: line-end 'movements-net' kept as hyphen (compound or em-dash?)
+- p. 337: line-end 'objecc-tion' kept as hyphen (compound or em-dash?)
+- p. 349: line-end 'over-encouraging' kept as hyphen (compound or em-dash?)
+- p. 357: line-end 'institutions-amongst' kept as hyphen (compound or em-dash?)
+- p. 366: line-end 'reacts-psychologically' kept as hyphen (compound or em-dash?)
+- p. 378: line-end 'large-scale' kept as hyphen (compound or em-dash?)
+- p. 378: line-end 'States-public' kept as hyphen (compound or em-dash?)
+- v2p356n1: line-end 'another-disqualifies' kept as hyphen (compound or em-dash?)
+- p. 405: line-end 'Half-baked' kept as hyphen (compound or em-dash?)

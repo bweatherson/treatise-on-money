@@ -1,0 +1,690 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Problems of National Management—III. The Control of the Rate of Investment {#ch-37}
+
+[339]{#v2p339 .pagenum}
+
+## (i.) Can the Banking System Control the Price-level? {.unnumbered}
+
+I REACH at last the crux of the whole matter. We have endeavoured to analyse and to classify the multifarious factors which determine the price-level and the means by which the Central Bank in a Closed System, or the aggregate behaviour of Central Banks throughout the world, can influence and dominate the behaviour of the banking and monetary system as a whole. But when all is said and done, does it lie within the power of a Central Bank in actual practice to pursue a policy which will have the effect of fixing the value of money at any prescribed level? If, for example, the duty of preserving the stability of the purchasing power of money within narrow limits were to be laid upon a Central Bank by law, would it be possible for the Central Bank to fulfil this obligation in all circumstances?
+
+Those who attribute sovereign power to the monetary authority in the governance of prices do not, of course, claim that the terms on which money is supplied is the only influence affecting the price-level. To maintain that the supplies in a reservoir can be maintained at any required level by pouring enough water into it, is not inconsistent with admitting that the level of the reservoir depends on many other [340]{#v2p340 .pagenum}factors besides how much water is poured in, for example, the natural rainfall, evaporation, leakage and the habits of the users of the system. Such a claim would only be unjustified if the amount of evaporation or leakage or other source of loss, or the consumption of those using the system, were a direct function of the amount of water poured in, of such a character that the more poured in the greater for that reason the consumption or the diminution in the natural rainfall or other occasion of loss, so that no amount of inflow would raise the supplies in the reservoir above a certain level. Which of these alternatives is the true analogy for the effect on the price-level of the creation of additional supplies of money by the banking system?
+
+I have more sympathy to-day than I had a few years ago with some of the doubts and hesitations such as were expressed in 1927 by Governor Strong and other witnesses before the Committee of the United States Congress on Stabilisation. This Committee was appointed to examine the wisdom of a proposed amendment to the Federal Reserve Act, the effect of which would have been to lay upon the Federal Reserve Board the duty of using all the powers at its disposal to "promote a stable price-level for commodities in general". The reasonable doubts of practical men, towards the idea that "the Federal Reserve System has the power to raise or lower the price-level by some automatic method, by some magic mathematical formula ",[^v2p340n1] are well expressed in the following extracts:
+
+> Governor Strong 2 I believe there is a tendency to look at the price-level
+
+as though it operated up and down against a counter-[^v2p340n2]
+
+> [341]{#v2p341 .pagenum}weight of credit, and as if you could open a spigot
+
+when prices are declining and put a little more credit in the counter-weight and raise prices, and if prices are going up you could drain a little credit out of the
+
+> counter-weight and let prices go down. But I am afraid the price problem is much more complicated than
+
+that.
+
+I would like to describe to you a situation which is
+
+> very recent, to show how the relation of a price movement to other elements that we take into consideration presents
+
+a real practical puzzle of management. Two months ago
+
+> there was some concern felt in the country as to the extent of speculation in stocks and the amount of credit which
+
+was being employed in support of that speculation. At
+
+> the same time, our studies of the price structure showed very clearly that there was taking place, and had for some little time taken place, a decline in the wholesale price-level, and when we came to analyse that decline we found
+
+that it was almost entirely due to a decline in the prices
+
+> of cotton and grains. Assume that we here are the directors of the Federal Reserve Bank trying to determine what to do about the discount rate. We have this feeling that there is a growth of speculation; possibly a feeling that it ought to be curbed by the Federal Reserve System in some way. On the other hand, we are faced with a clear indication of some decline in the price of farm
+
+commodities. Now, if very great concern had been felt about the price of farm commodities, and we felt that
+
+> the introduction of credit into the market or lowering interest rate might correct the prices of those individual commodities, what might the consequences be in speculation? There you are between the devil and
+
+the deep sea.
+
+> I believe that administration of credit such as is afforded by the Federal Reserve System is capable of exerting an influence upon the volume of credit employed by the country and upon the cost of that credit. Within the limitations which the volume and the cost of credit exert an influence upon the price-level, and only within that limitation, can the operations of the Federal Reserve System influence prices. But there will be times when even the power to somewhat regulate the volume of credit
+
+and its cost will fail of complete or anything like complete
+
+> [342]{#v2p342 .pagenum}regulation of the price-level, because there are many other things, far beyond the influence of the volume and cost of credit, such as the mood of the people. Therefore, if any expression is contained in the Federal Reserve Act which
+
+appears to represent to the people that the Federal
+
+> Reserve System can do more in stabilising the price-level than the limited control of credit is capable of performing, I am afraid that disappointment will come when there are fluctuations of prices which cannot be controlled within the strict limitations I have described.
+
+> When the Federal Reserve System has an adequate volume of earning assets, it has a very considerable
+
+capacity to control a runaway movement of prices. But when you get to a decline in prices, one of those insidious
+
+> periods of liquidation, and not a sharp movement like in 1921-one of these very difficult slow price movements,
+
+possibly not attributable to credit operations at all-
+
+> what is the Federal Reserve System to do? There is a present decline of prices. Possibly the spirit of optimism of last year has resulted in all merchants contracting for
+
+goods which they expected to sell, but are unable to sell
+
+> when delivered; in other words, there is an overstock of goods beyond what the trade will consume or the people
+
+will consume. If there is a margin of goods for sale
+
+> beyond the capacity of consumption, the introduction of
+
+more credit into the credit system will not correct that
+
+> until the goods are consumed, and that situation arises in the form of contracts long before it can be detected in any reports on volume of business, inventories, or any-
+
+thing of that sort. The amount of goods being trans-
+
+> ported over the railroads will be just the same; the amount
+
+of employment will be just the same. Everything will be marching along with all outward evidence of a sound
+
+> business situation, but when the public, for one or another reason, slows down in buying and consuming goods, which starts a declining price movement, I don't see how we can
+
+correct it.
+
+> If we had such a severe decline in the value of cotton
+
+and all the commodities that are influenced by world
+
+> market prices as to cause a decline in the general price-level, and we should attempt to remedy it just by buying securities and making cheap money, it would not cause an advance, certainly not immediately, in the prices of those
+
+> [343]{#v2p343 .pagenum}commodities whose prices are fixed by world markets and
+
+world competition. It would have an inflationary effect
+
+> which might indeed affect price-levels of purely domestic
+
+commodities; and if it did, it would be thereby advancing
+
+> the price of everything the farmer consumed, at the
+
+same time that the selling price for what he produces
+
+> was being reduced.
+
+> Take the situation at the present time and for quite a period past. We have had a remarkably stable level of prices for general commodities, with the exception in the last few months of a decline in grain and cotton prices. Prices of cattle and hogs have remained pretty steady. There has been a decline in agricultural prices sufficient to bring about a gradual reduction in the index number
+
+of general prices. Now, take the problem of to-day. Is
+
+> the Federal Reserve System to step in and attempt to
+
+regulate this movement which seems to have started;
+
+> and if so, how? That is the practical thing that the price regulator would face from time to time.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 343: reconstruct from the page image -->
+```
+Mr. Williamson
+```
+:::
+
+Do you think that the Federal Reserve Board could,
+
+> as a matter of fact, stabilise price-levels to a greater extent
+
+than they have in the past, by giving greater expansion
+
+> to market operations and restriction or extension of credit facilities?
+
+> Governor Strong
+
+I personally think that the administration of the
+
+> Federal Reserve System since the reaction of 1921 has been just as nearly directed as reasonable human wisdom could direct it toward that very object.
+
+> Then there is another possibility that has always struck me as inherent in any recognition of a power
+
+resting anywhere to regulate prices, and that is in the everlasting contest that takes place with all humanity
+
+> between the producer and the consumer.
+
+It seems to me that if the Federal Reserve System is recognised
+
+> as a price regulator, it is going to be somewhat in the
+
+position of the poor man who tried to stop a row between
+
+> an Irishman and his wife. They both turned in and beat
+
+him.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 344: reconstruct from the page image -->
+```
+[p. 344 Mr. Wingo
+```
+:::
+
+[344]{#v2p344 .pagenum}
+
+And you are afraid that without giving you any power that you do not already possess, or without making it possible for you to have any greater desire or ability to
+
+> serve the common good, the country will be led to believe that by mere legislative declaration the capacity to remove all the economic evils incident to fluctuations of credit
+
+will be lodged in this super-wise Board.
+
+> Governor Strong
+
+Thank you, Mr. Wingo. You express it better than I could. The following from Dr. Stewart's evidence on the same occasion is also instructive:
+
+> Dr. Walter Stewart 1
+
+Let us assume that there is a recession of building activity, that this carries with it some unemployment in the production of automobiles; let us further assume that the crops turn out sufficiently large to enable us to make
+
+> large exports, but because of certain disturbances in Europe and the lack of foreign confidence in investments there develops a sagging tendency in the general level
+
+of commodity prices. What is there that the Federal
+
+> Reserve System can do? Suppose, for instance, these
+
+prices move off 5 per cent. As I understand it, those
+
+> who favour the proposal before the Committee believe that by a change of the discount rate, or by open market operations, the international price-level will be given stability. We are not talking about the price-level in the
+
+United States, for when we speak of the gold price-level we are talking about the international price-level. I
+
+> believe that in such a situation an increase or decrease of a small percentage in the discount rates will have little bearing on the price situation.
+
+To what extent, by an addition to credits at a time when prices are declining, not as an aftermath of war inflation but of maladjustments in business, can you cure the causes which lie back of declining prices? My
+
+> point is that in such circumstances you take a chance of aggravating the very causes which are responsible for[^v2p344n1]
+
+> [345]{#v2p345 .pagenum}the declining prices. If stocks are accumulating and the
+
+mood of the community is speculative, then an attempt
+
+to use credit for the purpose of stabilising prices is more
+
+likely to aggravate the causes responsible for the move-
+
+ment in prices. To assume that declining prices, which are after all
+
+> largely a readjustment to take care of the mistakes made previously, can be overcome by an additional extension
+
+of credit is more likely to add to the difficulties in the
+
+> situation rather than to cure it.
+
+> Ease in the money market will be reflected in the demand for certain investment securities, and possibly in
+
+a bidding up of speculative securities. But we have had
+
+> in this country periods when money has remained very easy for more than a year, as in 1908, and yet business remained depressed, not because money was not available at easy rates, but because business was going through a readjustment. Business will continue to go through such readjustments as long as human judgment has to be used and mistakes are made, and to say you can save business from the risks it necessarily assumes by a credit policy which is exercised by the Reserve Banks is an unwarranted
+
+assumption.
+
+> I think we meet periods in which credit is inflated in
+
+the sense of being extended beyond the capacity of
+
+industry to use it for productive purposes, even on a
+
+> declining price-level.
+
+These are reasonable doubts expressed by persons of great experience. They cannot be dispelled merely by pointing to the truism of a Quantity Equation. In a sense they can only be dispelled by the prolonged success of an actual attempt at scientific control. But I should like to try to show that the prospects of such an attempt are sufficiently promising for it to be worth a trial.
+
+We have claimed to prove in this Treatise that the price-level of output depends on the level of money-incomes relatively to efficiency, on the volume of investment (measured in cost of production) relatively to saving, and on the "bearish" or "bullish" sentiment[346]{#v2p346 .pagenum} of capitalists relatively to the supply of savings-deposits available in the banking system. We have claimed, further, that the banking system can control the supply of savings-deposits, and hence the third factor; that it can by the terms of credit influence to any required extent the volume of investment, and hence the second factor; and that the indirect effects of its influence on the value and the volume of investment determine the money offers which entrepreneurs make to the factors of production, and hence the third factor. But we have not claimed that the banking system can produce any of these effects instantaneously; or that it can be expected always to foresee the operation of non-monetary factors in time to take measures in advance to counteract their influence on prices; or that it can avoid violent fluctuations in the prices of different classes of commodities relatively to one another; or that a Central Bank, which is a member of an international system, can preserve domestic stability irrespective of the behaviour of other Central Banks.
+
+Some of the occasions of doubt expressed by Governor Strong and Dr. Stewart are conceded by these qualifications. Dr. Stewart's evidence, in particular, emphasised the interdependence of American prices and world prices. But putting aside for the moment the question of international complications, to which we will return in a later section of this chapter, how far are we prepared to attribute to a Central Bank a greater degree of influence on the price-level than these authorities believed it to have?
+
+I think that in one fundamental respect they have mistaken the character of the problem and have under-estimated the possibilities of control. For they have not perceived the vital difference between the production of consumption-goods and the production of investment-goods, and have not allowed, in consequence, for the effect of an increased production of [347]{#v2p347 .pagenum}investment-goods on the state of demand for, and hence the price-level of, consumption-goods.
+
+This is partly the result, perhaps, of the traditional view which the banking system has always taken of its own functions. In actual fact the banking system has a dual function—the direction of the supply of resources for working capital through the loans which it makes to producers to cover their outgoings during the period of production (and no longer), and of the supply pari passu of the current cash required for use in the Industrial Circulation; and, on the other hand, the direction of the supply of resources which determines the value of securities through the investments which it purchases directly and the loans which it makes to the Stock Exchange and to other persons who are prepared to carry securities with borrowed bank-money, and of the supply pari passu of the savings-deposits required for use in the Financial Circulation to satisfy the bullishness or bearishness of financial sentiment, so as to prevent its reacting on the value and the volume of new investment. The statistical proportion of a bank's financial activities to its industrial activities varies widely, but, in the modern world, it will seldom be less than one-half, and may sometimes rise to equality. Yet there is a notion kept up amongst respectable bankers (I am speaking of London—perhaps this is not true of New York) that the first function is the proper function of banking, that its needs must always have the first claim on their resources, and that the second function (particularly in so far as it relates to loans for the purpose of carrying securities or other fixed assets) is something to be apologetic about, the importance of which is to be minimised, something which the bankers would like to avoid altogether if they could. The reasons given for this are that the second category of business, namely the financial business, is not self-liquidating and savours of " speculation".
+
+[348]{#v2p348 .pagenum}Yet it is doubtful whether these reasons are as valid as they seem. Any given financial loan is probably more liquid than any given industrial loan, and financial loans, which are seldom made except on good security, probably lead to fewer bad debts than industrial loans; whilst the whole body of financial loans and the whole body of industrial loans are equally non-liquid in the sense that no material reduction in the aggregate of either can be made quickly without disaster, the former if there is anything to choose between them—being probably the easier to curtail of the two, since the assets will be taken over at a price by the holders of savings-deposits. As for "speculation", it is probably true that the banks have to be more on the look-out against ill-informed and reckless borrowers in the case of financial loans than in the case of industrial loans. But, apart from this, the supply of increased credit for providing working capital ought sometimes to be encouraged and sometimes to be discouraged, just as much as the supply of increased credit for carrying fixed capital; and in both cases the pressure of borrowers is likely to be greatest at times when it is least desirable to satisfy it in full, and smallest at times when it is most to be encouraged.
+
+At any rate, when we are considering the regulative powers and functions of the banking system, we must study its influence over the rate of investment in fixed capital at least as much as its influence over the rate of investment in working capital; indeed it is probably true that it cannot, in most cases, exert an effective influence over the latter except through its influence over the former. Therefore we shall not understand the full measure of control which the banking system is capable of exerting on the price-level unless we take account of all the ways in which it can influence the rate of investment as a whole.
+
+A further quotation from Dr. Stewart's evidence [349]{#v2p349 .pagenum}before the U.S. Stabilisation Committee [^v2p349n1] may help to elucidate my point:
+
+> There seems to be in this proposal the suggestion that the aim of Federal Reserve policy should be to stabilise the general level of commodity prices. I would be inclined to state the aim and responsibility of the Federal Reserve System somewhat differently. I would say that the responsibility that rests upon Central Banks abroad and the Federal Reserve System in this country is primarily one of maintenance of sound credit conditions. I realise that the term " sound credit conditions" is a vague one. What is meant depends on what one regards sound functions of credit to be. The function of commercial uses of credit is simply to facilitate the production and
+
+the marketing of commodities with the maintenance of
+
+> adequate stocks of commodities in order that the marketing may be orderly. I can see a situation where prices may be declining, yet inventories of commodities were accumulating, and where, if additional credit were
+
+granted, it would be used for the purpose of adding to
+
+> the stock and would mean simply encouraging the accumulation of additional stocks
+
+so that, rather
+
+> than use the price index as a test, I would prefer to know what the inventories were and whether or not production
+
+was moving promptly into distribution.
+
+For reasons which I have given fully in Chapter 29 above, I should not expect the cheapness and abundance of credit to have much effect, by itself, in over-encouraging the market to carry redundant stocks. The market is never eager to carry redundant stocks, and the degree of its willingness to do so chiefly depends on its expectations of the future course of prices. At the best the existence of such stocks will keep prices below the normal cost of production of the commodities concerned and will act as an effective drag on the volume of current output.
+
+But, in any case, this definition of " sound credit conditions" is, to my way of thinking, too narrow. [350]{#v2p350 .pagenum}It does not allow for the fact that, if the inability to sell current output at the current cost of production is general and not confined to a few special commodities, this is an indication of a maladjustment on the side of demand rather than of supply, that the only way of influencing demand is by increasing investment relatively to saving, and that this ought to lead the thoughts of the controllers of the banking system away from the "commercial uses of credit" to its financial uses. To refrain from lowering the rate of interest during a slump for fear of increasing the accumulation of stocks could only have the effect of accentuating the violence of the Credit Cycle; though
+
+—I should admit—in conceivable circumstances, and as compared with conceivable alternatives, of perhaps shortening its duration.
+
+According to my own definition "sound credit conditions" would, of course, be those in which the market-rate of interest was equal to the natural-rate, and both the value and the cost of new investment were equal to the volume of current savings. If we take this as our criterion, many of Governor Strong's perplexities will become much less formidable. We could, I think, in each case tell him in general terms—what he ought to do to preserve the stability of the general price-level.
+
+Granted, however, that the Banking System can control the price-level if it can control the value and volume of current investment, certain limitations which we have not yet removed are suggested by doubts whether in practice it does always lie within the power of the Banking System to control the rate of investment. To this question we will now address ourselves. But it may be convenient that I should summarise forthwith my final conclusions as to the limitations, which must be ultimately conceded, on the actual power of the Banking System to control the price-level:
+
+[351]{#v2p351 .pagenum}(a) It is much easier to preserve stability than to restore it quickly, after a serious state of disequilibrium has been allowed to set in. Thus, if we are asked to start control operations in a situation which is already unstable, we may find that the position has got, for the time being, beyond effective control.
+
+\(6) Granted all reasonable intelligence and foresight on the part of the managers of the monetary system, non-monetary causes of instability may sometimes arise so suddenly that it is impossible to counteract them in time. In this event it may be inevitable that an interval should elapse before stability can be restored.
+
+\(c) If there are strong social or political forces causing spontaneous changes in the money-rates of efficiency-wages, the control of the price-level may pass beyond the power of the banking system. The effective power of the latter is primarily to prevent forces from operating which tend towards induced changes. It can, of course, provoke induced changes to balance spontaneous changes; but it may not be able, in that case, to control the pace or the route of the journey towards the new position of equilibrium.
+
+\(d) If a country adheres to an international standard and that standard is itself unstable, it is, of course, impossible to preserve the stability of the domestic price-level in face of this. But even if the international standard is itself stable, it may still be impossible to keep the domestic price-level stable if the changes in the demand schedule for capital in terms of the rate of interest are different at home from what they are abroad.
+
+\(e) Even where the banking system is strong enough to preserve the stability of the price-level, it does not follow that it is strong enough both to alter the price-level and to establish equilibrium at the new level without long delays and frictions.
+
+[352]{#v2p352 .pagenum}In short, I should attribute to the banking system much greater power to preserve investment equilibrium than to force the prevailing rate of money-incomes away from the existing level or from the level produced by spontaneous changes, to a new and changed level imposed by conditions abroad or by arbitrary decree at home.
+
+It follows that our existing currency system, in which we frequently impose on our Central Banks the duty of altering their domestic price-levels and rates of money-incomes as the necessary condition of maintaining the convertibility of their domestic currencies in terms of the international standard, puts on them a much more onerous and technically difficult task than that which would confront a Supernational Currency Authority charged with the duty of maintaining stability and armed with full powers and the firm confidence of its constituents.
+
+## (ii.) Short-term Rates of Interest and Long-term Rates {.unnumbered}
+
+The main, direct influence of the Banking System is over the short-term rate of interest. But when it is a question of controlling the rate of investment, not in working capital but in fixed capital, it is the long-term rate of interest which chiefly matters. How can we be sure that the long-term rate of interest will respond to the wishes of a Currency Authority which will be exerting its direct influence, as it must, mainly on the short-term rate? For whilst it is reasonable that long-term rates should bear a definite relation to the prospective short-term rates, quarter by quarter, over the years to come, the contribution of the current three-monthly period to this aggregate expectation should be insignificant in amount so one might suppose. It may, therefore, seem illogical that the rate of interest fixed for a period of three months [353]{#v2p353 .pagenum}should have any noticeable effect on the terms asked for loans of twenty years or more.
+
+In fact, however, experience shows that, as a rule, the influence of the short-term rate of interest on the long-term rate is much greater than anyone who argued on the above lines would have expected. We shall find, moreover, that there are some sound reasons, based on the technical character of the market, why it is not unnatural that this should be so.
+
+The statistics have been worked up in a much more exact and convenient form for the United States than for Great Britain; and up-to-date material has lately become available in Mr. W. W. Riefler's Money Rates and Money Markets in the United States, which is based on work done in the Division of Research and Statistics of the Federal Reserve Board. Unfortunately Mr. Riefler presents his results in the form of a chart only, without tables of the figures on which he has based them. The conclusion of the charts, which are reproduced on the following page, is, however, unmistakeable.
+
+The long-term rates are measured by the average yield of sixty high-grade bonds, and the short-term rates by a weighted average of various typical short-term rates. Mr. Riefler concludes that as indexes they can be used without question to indicate the direction of change of money rates in each market, and as fairly accurate indicators of the amount of change". The generalisations which he draws from his results (which I prefer to give rather than my own, since he is merely interpreting the statistics and is not concerned to lead up to any particular conclusion) are as follows:
+
+\(1) "With the exception of the years 1921 and 1926, all the important movements in short-term rates from 1919 to 1928 were reflected in bond yields. Minor fluctuations in short-term rates were also frequently reflected in bond yields, even in the years 1921 and 1926." Moreover, it is shown subsequently that
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+[p. 354 8
+7
+5
+4
+3
+2 DEVIATION *
+```
+:::
+
+[354]{#v2p354 .pagenum}
+
+SCALE
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+2 SHORT AND LONG-TERM RATES
+```
+:::
+
+ACTUAL MOVEMENTS
+
+> Short-Term Rates
+
+> Wr-ghted Avermed Coro Market & Custom Rates
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+1
+```
+:::
+
+> Long-Term Rates
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+1
+2
+```
+:::
+
+> Long-Term Rates
+
+(Average Yield of 60 Bands) RELATIVE MOVEMENTS
+
+> Short-Term Rates
+
+PER CENT
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+8
+7
+5
+4
+3
+2 DEVIATION
+```
+:::
+
+SCALE
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+2
+1 AVERAGE INTEREST RATE
+0
+1
+2 DEVIATION FROM AVERAGE RATE
+```
+:::
+
+> IN MULTIPLES OF STANDARD DEVIATION
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 354: reconstruct from the page image -->
+```
+3
+3
+1919
+1920
+1921 1922 1923 1924
+1925 1926
+1927 1928
+```
+:::
+
+> The lower section of the chart compares relative rather than actual movements of the two series. Each series is shown in relation to its own average fluctuations over the period charted. In order to obtain comparability between the relative fluctuations in the series, deviations from each average were divided by the standard deviation for the period. The zero line on the chart represents the average of the individual items in each series. When actual figures fall below this average they appear below the zero line, and vice versa.
+
+"the fall of bond yields at that time, despite the fact that short-term rates were rising, was not entirely unconnected with the general credit situation ".[^v2p354n1]
+
+\(2) "Short-term rates moved over a wider actual range than long-term rates, although there was little difference of general levels as between the two series." But, as is brought out in the lower section of the chart, "current changes in each series relative to its general range of fluctuation are in nearly equal amounts as compared with corresponding changes in the other series "."
+
+\(3) "The surprising fact is not that bond yields[^v2p354n2] [355]{#v2p355 .pagenum}are relatively stable in comparison with short-term rates, but rather that they have reflected fluctuations in short-term rates so strikingly and to such a considerable extent." 1
+
+In the case of Great Britain no statistics comparable to the above have been worked out, though the data are, of course, available. I have had to be content, for the corroboration of a general impression gained from watching the data as they have occurred during the last ten years, with a comparison between Bank-rate and the yield on Consols. The great advantage of the figures for the period 1919–1929 is that as it happens—no correction is necessary for the general trend in the rate of interest, since both Bank-rate and the yield on Consols at the end of this period were approximately the same as at the beginning. These figures are given below, together with a third column, to guide the eye, based on the assumption that short-period fluctuations in Bank-rate are four times as wide as those in the yield on Consols (i.e. a 4 per cent fluctuation in the former corresponds to a 1 per cent fluctuation in the latter):
+
+> Index 1924–100. Average Bank-rate for the Year.
+
+> Average
+
+Price of Consols. Ditto with Bank-rate. Fluctuations
+
+> reduced by
+
+Yield on Consols at
+
+> Average Price Three-quarters. of the Year.[^v2p355n1]
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 355: reconstruct from the page image -->
+```
+1919 5.166
+5412
+129
+107
+105
+1920
+6-71
+47
+1
+168
+117
+121
+60
+1921
+6-092
+4729
+152
+113
+119
+30
+1922
+3-692
+567
+92
+98
+100
+32
+1923
+3-496
+57
+63
+87
+97
+98
+64
+1924
+4.0
+568
+63
+100
+100
+100
+1925
+4-575
+56
+114
+103
+101
+1926
+5.0
+54
+125
+106
+104
+30
+1927
+4.650
+5438
+116
+104
+104
+1928
+4-5
+512
+112
+103
+102
+1929
+5-508
+54
+138
+109
+105
+16
+```
+:::
+
+[356]{#v2p356 .pagenum}The last two columns of this table, though by no means an entirely satisfactory index of what we are seeking, show results broadly similar to those found by Mr. Riefler for the United States.[^v2p356n1]
+
+As a measure of the degree in which the terms of new long-term borrowing for current investment are responsible to the short-term rate, the above very much under-states, of course, the sensitiveness of the former. For we have been compelled to take the least sensitive of established long-term bonds. If the fluctuations in the yield on Consols are a quarter of those in Bank-rate, we might find that those in the yield of new long-term borrowing for fixed investment are nearly as much as a half, averaged over yearly periods. This means that a change of 2 per cent in Bank-rate, if continued for a year, may be capable of effecting a change in the cost of long-term borrowing (assuming fluctuations round 5 per cent as the basic rate) of as much as 10 to 20 per cent.
+
+Indeed the facts are undoubted. The effect of
+
+cheap money on the price of bonds is a commonplace of the investment market. What is the explanation?[357]{#v2p357 .pagenum} There are several reasons, I think, why we need not be surprised at the above results.
+
+\(a) If the running yield on bonds is greater than the rate payable on short-term loans, a profit is obtainable by borrowing short in order to carry long-term securities, so long as the latter do not actually fall in value during the currency of the loan. Thus the pressure of transactions of this kind will initiate an upward trend, and this, for a time at least, will confirm the investor in a " bullish" feeling towards the bond market. Moreover, firms, which need to utilise in their business some part of their liquid reserves which they have been keeping in high-grade bonds, will tend to borrow on the security of these bonds when the cost of such borrowing is less than the running yield on the bonds; whilst they will sell the bonds outright when the contrary is the case.[^v2p357n1]
+
+Thus it is a matter of significance when the short-term open-market rate crosses the running yield on bonds. It is rarely the case that bond yields will fail to rise (or fall) if the short-term rate remains at an absolutely higher (or lower) level than the bond yield even for a few weeks.
+
+\(b) There are a number of financial institutions-amongst which the banks themselves are the most important, but also including Insurance Offices, Investment Trusts, Finance Houses, etc. which vary from time to time the proportionate division of their assets between long-term and short-term securities respectively. Where short-term yields are high, the safety and liquidity of short-term securities appear extremely attractive. But when short-term yields are [358]{#v2p358 .pagenum}very low, not only does this attraction disappear, but another motive enters in, namely, a fear lest the institution may be unable to maintain its established level of income, any serious falling off in which would be injurious to its reputation. A point comes, therefore, when they hasten to move into long-dated securities; the movement itself sends up the price of the latter; and this movement seems to confirm the wisdom of those who were recommending the policy of the change-over. Thus, unless there is a serious reason in the minds of the majority of those controlling funds for positively fearing long-term securities at their existing price-level, this price will tend to rise a little, and the initial small price will tend to become a bigger one through its increasing the general anxiety amongst those who cannot afford to see their income from running yield suffer a serious fall, lest they miss the bus.
+
+This is particularly the case with the banks themselves. I believe it would be found, both in Great Britain and in the United States, that the purchase and sale of securities by the banks for their own account have been the dominating factor in determining the turning-points in the price-level of bonds. For they hold a very large volume of such securities in the United States of the order of \$10,000,000,000, in Great Britain of the order of £250,000,000, so that any considerable change-over on their part between short-term assets and long-term assets has an important effect on the price of the latter.
+
+Now banks above all prefer short-term assets, if they can afford to hold them. But when their yield falls below a certain point, they cannot afford to hold them. This may be illustrated as follows from the results of the Member Banks in the Boston Federal Reserve District in 1929. Worked out as a percentage of their earning assets, i.e. their loans, discounts and investments, the interest they earned was nearly 6 per cent, the interest they paid out was nearly 2½ per [359]{#v2p359 .pagenum}cent, and their other expenses were a little more than 2 per cent, so that their profits were about 1½ per cent. It is evident, therefore, that there is not room for much fall in their average interest earnings without a serious reaction on their profits. There are no such detailed figures available for Great Britain, but London banks probably do not make a net profit of much more than 1 per cent of their deposits (they publish a smaller profit than this). If we set off changes in the rate they earn on advances against changes in the rate they pay on deposits, we are left with their other short-term assets (bills and call-money) and their longer-term securities, the former being round 25 per cent of their deposits and the latter round 15 per cent (these are, of course, fluctuating figures). Thus a drop of 2 per cent in the yield on their bills and call-money will reduce their aggregate profits by an amount equal to per cent on their deposits, i.e. will reduce their profits by somewhere near a half. Thus the motive for a shift from short-term assets to long-term assets when the yield from the former falls sharply is obviously a strong one—a conclusion which is corroborated by the statistics.[^v2p359n1]
+
+\(c) How far the motives which I have been attributing above to the market are strictly rational, I leave it to others to judge. They are best regarded, I think, as an example of how sensitive-over-sensitive if you like to the near future, about which we may think that we know a little, even the best-informed must be, because, in truth, we know almost nothing about the more remote future. And the exaggerations of this same tendency, to which we now come, also play a part.
+
+[360]{#v2p360 .pagenum}For part of the explanation which we are seeking is to be found in a psychological phenomenon which appears even more strikingly in the current market valuation of ordinary shares. The value of a company's shares, and even of its bonds, will be found to be sensitive to a degree, which a rational observer from outside might consider quite absurd, to short-period fluctuations in its known or anticipated profits. The shares of a railway company will be highly sensitive to its weekly traffic returns, even if it be well known that these are influenced by necessarily transient factors, such as an exceptionally good or bad harvest in the country concerned, or a strike in the district served by the railway, or even an international exhibition. Such events will often cause the capital value of the shares to fluctuate by an amount which far exceeds any possible change in its profits due to the event in question. These are extreme cases, perhaps; but it must be well known to anyone who follows the prices of ordinary shares that their market valuation shows a strong bias towards the assumption that whatever conditions and results have been characteristic of the present and the recent past, and even more those which are expected to be characteristic of the near future, will be lasting and permanent. And the Bond Market is not exempt from the same weakness.
+
+Nor need we be surprised. The ignorance of even the best-informed investor about the more remote future is much greater than his knowledge, and he cannot but be influenced to a degree which would seem wildly disproportionate to anyone who really knew the future, by the little which he knows for certain, or almost for certain, about the recent past and the near future, and be forced to seek a clue mainly here to trends further ahead. But if this is true of the best-informed, the vast majority of those who are concerned with the buying and selling of securities know almost nothing whatever about what they are doing. They do not [361]{#v2p361 .pagenum}possess even the rudiments of what is required for a valid judgment, and are the prey of hopes and fears easily aroused by transient events and as easily dispelled. This is one of the odd characteristics of the Capitalist System under which we live, which, when we are dealing with the real world, is not to be overlooked.
+
+But there is also a further reason why it may often profit the wisest to anticipate mob psychology rather than the real trend of events, and to ape unreason proleptically. For the value of a security is determined, not by the terms on which one could expect to purchase the whole block of the outstanding interest, but by the small fringe which is the subject of actual dealing;—just as current new investment is only a small fringe on the edge of the totality of existing investments. Now this fringe is largely dealt in by professional financiers-speculators you may call them—who have no intention of holding the securities long enough for the influence of distant events to have its effect;—their object is to re-sell to the mob after a few weeks or at most a few months. It is natural, therefore, that they should be influenced by the cost of borrowing, and still more by their expectations on the basis of past experience of the trend of mob psychology. Thus, so long as the crowd can be relied on to act in a certain way, even if it be misguided, it will be to the advantage of the better informed professional to act in the same way—a short period ahead. Apart, moreover, from calculations of greater or less ignorance, most people are too timid and too greedy, too impatient and too nervous about their investments, the fluctuations in the paper value of which can so easily obliterate the results of so much honest effort, to take long views or to place even as much reliance as they reasonably might on the dubieties of the long period; -the apparent certainties of the short period, however deceptive we may suspect them to be, are much more attractive.
+
+[362]{#v2p362 .pagenum}Nor is it so precarious as might be supposed to depend upon these psychological characteristics of the market. It is a case, indeed, of a homœopathic cure. For it is just these half-unreasonable characteristics of the market which are the source of many of the troubles which it is the object of management to remedy. If investors were capable of taking longer views, the fluctuations in the natural-rate of interest would not be so great as they are. The real prospects do not suffer such large and quick changes as does the spirit of enterprise. The willingness to invest is stimulated and depressed by the immediate prospects. It is not unreasonable, therefore, to depend on short-period influences for counteracting a violent, and perhaps unreasoning, change in sentiment.
+
+We may carry away, therefore, to the next section of our argument the conclusion that short-term rates influence long-term rates more than the reader might expect, and that it is not difficult to find sufficient explanations for this observed fact.
+
+## (iii.) Can the Banking System control the Rate of Investment? {.unnumbered}
+
+We have not, as yet, made more than a very little progress towards answering this question in the affirmative. We have shown that the long-term market-rate of interest can be influenced to a certain extent in the desired direction by movements of the short-term rate. But even if the market-rate changes a little, the natural-rate may be changing much faster. For our conclusion to hold, it is necessary, therefore, that we should raise a presumption of an ability on the part of the Banking System to cause the market-rate of interest to move as much and as quickly as the natural-rate is likely to move in any ordinary circumstances.
+
+We shall not be able to prove this by an appeal to statistics. For the mere occurrence of a Credit Cycle [363]{#v2p363 .pagenum}is in itself a demonstration of the fact that the Banking System has failed to change the market-rate so as to keep pace with changes in the natural-rate. It is certain, therefore, that hitherto the Banking System has not succeeded in controlling the Rate of Investment with sufficient success to avoid serious instability.
+
+Thus we cannot do more at present than marshal the various means at the disposal of the Banking System. Only the future can show for certain whether the conscious and well-directed use of all these means, confidently employed in the right degree and at the right time, is capable of solving the problem.
+
+### \(a) The Direct Influence of Changes in the Short-term Rate of Interest {.unnumbered}
+
+Apart from international complications which we are putting on one side for the present, there is no reason to doubt the ability of a Central Bank to make its short-term rate of interest effective in the market. These changes in themselves must have some effect in the desired direction; for they at least determine the interest-cost of the revolving fund of working capital and of carrying liquid stocks. I do not believe, however—for reasons already given in Book VI.—that the volume of investment either in working capital or in liquid capital is sensitive to changes in the short-term rate of interest by itself and unless these changes create an expectation of changes in prices. Fluctuations in the volume of investment in working and liquid capital play a large part, of course, in the accentuation of booms and depressions; but I doubt if they can be either caused or avoided merely by changes of bank-rate. They generally represent a belated response to changes in the price-level which have been brought about by an unbalanced volume of investment in fixed capital.
+
+[364]{#v2p364 .pagenum}Such effects as can be produced directly on the willingness to invest in working and liquid capital are attributable, I think, rather to the greater or less degree in which the fringe of "unsatisfied" borrowers, as I shall call them in (6) below, is satisfied than to the cheapness or dearness of money in itself.
+
+On the other hand, the direct effects of cheap money operating through changes, even small ones, in the bond market, as described in Section (ii.) of this chapter, on the volume of new investment is probably of more importance. Willingness to invest more or less in manufacturing plant is not likely to be very sensitive to small changes in bond-rate. But the quantity of new fixed capital required by industry is relatively trifling even at the best times, and is not a big factor in the situation. Almost the whole of the fixed capital of the world is represented by buildings, transport and public utilities; and the sensitiveness of these activities even to small changes in the long-term rate of interest, though with an appreciable time-lag, is surely considerable.
+
+### \(b) The Fringe of Unsatisfied Borrowers {.unnumbered}
+
+The relaxation or contraction of credit by the Banking System does not operate, however, merely through a change in the rate charged to borrowers; it also functions through a change in the abundance of credit. If the supply of credit were distributed in an absolutely free competitive market, these two conditions-quantity and price—would be uniquely correlated with one another and we should not need to consider them separately. But in practice there is the contingency to be considered that the conditions of a free competitive market for bank-loans are imperfectly fulfilled. For it is not in fact the case—at least not in Great Britain, I believe that the market in the United States is much more freely [365]{#v2p365 .pagenum}competitive that anyone offering security can borrow as much as he likes from the British banking system merely by offering a rate of interest high enough to outbid other borrowers. There is, that is to say, in Great Britain an habitual system of rationing in the attitude of banks to borrowers—the amount lent to any individual being governed not solely by the security and the rate of interest offered, but also by reference to the borrower's purposes and his standing with the bank as a valuable or influential client. Thus there is normally a fringe of unsatisfied borrowers who are not considered to have the first claims on a bank's favours, but to whom the bank would be quite ready to lend if it were to find itself in a position to lend more.
+
+The existence of this unsatisfied fringe and of a variability in the banks' standards of eligibility of borrowers in respects other than the rate of interest, allows the Banking System a means of influencing the rate of investment supplementary to mere changes in the short-term rate of interest. The process of stimulating investment in this way cannot be continued beyond the point at which there is no longer any unsatisfied fringe; nor can the reverse process be continued beyond the point at which the unsatisfied fringe begins to include borrowers so influential that they can find ways round, e.g. by creating bills of first-class quality or by borrowing direct from the banks' depositors. But within these limits the banks can produce effects on the rate of investment out of proportion to what properly corresponds to the changes, if any, in the short-term rate of interest which are taking place at the same time.
+
+That is to say, the Bank of England does not fix bank-rate and leave the quantity of bank-money to find its own level; nor does it fix the quantity of bank-money and leave bank-rate to find its own level. It fixes both and fixes them, to a certain extent, [366]{#v2p366 .pagenum}independently. It then in effect invites the member banks and the money-market to co-operate in keeping the bank-rate, thus fixed, effective on the basis of the quantity of bank-money also thus fixed.
+
+Its weapons for securing this co-operation are terror, agreement and convention. The Bank can influence the situation per terrorem, because in the last resort it always lies within its power to make its bank-rate effective by altering the quantity of bank-money; so that it is not safe, when the official bank-rate is ineffective, to enter into transactions which are based on the assumption that it will remain so for some little time. Thus the latent threat to alter the quantity of bank-money if necessary may, in the appropriate conditions, have much the same effect on money-rates as an actual alteration.
+
+The element of agreement comes in because the Clearing Banks have agreed to pay interest to their fixed depositors in London at a rate bearing a defined relationship to the official bank-rate-formerly 1½ per cent less and now 2 per cent less. This reacts-psychologically, perhaps, rather than rationally—on the rates at which the banks are disposed to lend, in particular on the rates at which they will lend money at call to the money-market, which rates have also been subject from time to time to an agreed minimum settled amongst themselves by the Clearing Banks. And in addition to these matters of agreement, there are a number of customs and conventions by which the rate of interest charged for bank-loans bears a more or less fixed relationship to the official bank-rate; for example loans to the Stock Exchange, and the innumerable standing arrangements for overdrafts and advances, the rate for which is agreed beforehand at a figure fixed relatively to the official bank-rate and is not lightly altered. Accordingly when, for example, the official rate is raised, the rate for many bank-loans goes up automatically by the same amount. If some [367]{#v2p367 .pagenum}previous borrowers no longer care to borrow at the higher rate, then more of the unsatisfied fringe gets the accommodation for which it has been asking. This power of the Bank of England to fix independently-within limits the bank-rate and the quantity of bank-money is of particular importance when international complications are requiring a level of bank-rate which may interfere with the equilibrium rate of home investment.
+
+The above analysis relates primarily to London, where the course of events cannot be understood without it. In the United States the influence on a Member Bank of the amount of its indebtedness to its Reserve Bank has acquired an almost analogous importance, especially in the last few years. The most marked change in the practical operation of the Federal Reserve System since the Boom and Slump of 1920–22 has been the gradual evolution of a conventional unwillingness on the part of Member Banks to be continuously indebted to the Reserve Banks. Thus it makes a great difference to the practical help which the Member Banks accord to projects for new investment whether the volume of federal reserve credit existing at the moment is based on member-bank discounting or on gold and open-market operations by the Reserve Banks themselves. In the former case the Member Banks will be struggling to lend less and to fob off borrowers of marginal eligibility; in the latter case they will be eagerly seeking an outlet for their funds. Which of these two situations prevails at any given time, it lies within the power of the Federal Reserve Banks to determine.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 367: reconstruct from the page image -->
+```
+(C) THE POSITION OF ISSUE HOUSES AND
+UNDERWRITERS
+```
+:::
+
+In the modern world the volume of long-term borrowing for purposes of new investment depends [368]{#v2p368 .pagenum}most directly on the attitude of the leading Issue Houses and Underwriters, who act as middlemen between the ultimate borrowers and lenders. The system in its present phase is a somewhat peculiar one, a full and accurate account of which is not yet to be found in print, nor indeed a history of the evolution of the underwriting system, which is less than fifty years old.
+
+Now Issue Houses on a large scale are few in number and often act in accord with one another. They are also subject to the influence of the Central Bank, without whose goodwill their operations would become unduly risky. They are very much concerned with their reputation and with the success of their issues from the point of those who have purchased them. Thus if the price of bonds is a slowly rising one, so that recent previous issues show a profit on their issue price rather than a loss, the Issue Houses will tend to facilitate further borrowing, and to restrain it, on the other hand, if there is falling tendency;—for in the latter case they will try to protect" the market for their previous issues by restricting the output of new ones. Here again in effect there is an unsatisfied fringe of would—be borrowers at the existing market-rate, and the market is not an entirely free one. a
+
+Thus easy credit conditions and an atmosphere in which the Central Bank is encouraging Issue Houses to operate may make an immense difference to the rate at which new investment can get itself financed, as compared with the opposite state of affairs in which the Central Bank is frowning on new issues, -a difference which may be quite out of proportion to the change, which may be slight, in the quoted price of bonds.[^v2p368n1]
+
+[369]{#v2p369 .pagenum}This is another illustration of the sensitiveness of long-term operations to short-term considerations, and how much the Central Authority can do to retard or stimulate the rate of investment over the short period merely by creating an atmosphere and without any sensational change in the rate charged for loans.
+
+### \(d) Open-market operations to the point of Saturation {.unnumbered}
+
+So far we have been dealing with the normal and orthodox methods by which a Central Bank can use its powers for easing (or stiffening) the credit situation to stimulate (or retard) the rate of new investment. If these measures are applied in the right degree and at the right time, I doubt whether it would often be necessary to go beyond them or to apply the extraordinary methods next to be considered. It is only, that is to say, if the milder remedies have not been applied in time, so that conditions of acute slump or boom have been allowed to develop, that more extreme measures will have to be invoked and that [370]{#v2p370 .pagenum}doubts may be reasonably entertained whether even these more extreme measures will be wholly efficacious.
+
+These extra-ordinary methods are, in fact, no more than an intensification of the normal procedure of open-market operations. I do not know of any case in which the method of open-market operations has been carried out à outrance. Central Banks have always been too nervous hitherto partly, perhaps, under the influence of crude versions of the Quantity Theory of taking measures which would have the effect of causing the total volume of bank-money to depart widely from its normal volume, whether in excess or in defect. But this attitude of mind neglects, I think, the part which the "bullishness" or "bearishness" of the public plays in the demand for bank-money; it forgets the financial circulation in its concern for the industrial circulation, and overlooks the statistical fact that the former may be quite as large as the latter and much more capable of sharp variation.
+
+I suggest, therefore, that bolder measures are sometimes advisable, and that they are quite free from serious danger whenever there has developed on the part of the capitalist public an obstinate " bullishness" or "bearishness" towards securities. On such occasions the Central Bank should carry its open-market operations to the point of satisfying to saturation the desire of the public to hold savings-deposits, or of exhausting the supply of such deposits in the contrary case.
+
+The risk of bringing to bear too rapidly and severely on the industrial circulation, when it is the financial circulation which is being aimed at, is greater I think in the case of a contraction of credit than in the case of an expansion. But, on the other hand, it is less likely to be necessary to resort to extreme measures to check a boom than to check a slump. Booms, I suspect, are almost always due to tardy or inadequate action by the banking system such as should be avoidable[371]{#v2p371 .pagenum}; there is much more foundation for the view that it is slumps which may sometimes get out of hand and defy all normal methods of control. It will be, therefore, on the problem of checking a slump that we shall now concentrate our attention.
+
+My remedy in the event of the obstinate persistence of a slump would consist, therefore, in the purchase of securities by the Central Bank until the long-term market-rate of interest has been brought down to the limiting point, which we shall have to admit a few paragraphs further on. It should not be beyond the power of a Central Bank (international complications apart) to bring down the long-term market-rate of interest to any figure at which it is itself prepared to buy long-term securities. For the bearishness of the capitalist public is never very obstinate, and when the rate of interest on savings-deposits is next door to nothing the saturation point can fairly soon be reached. If the Central Bank supplies the member banks with more funds than they can lend at short-term, in the first place the short-term rate of interest will decline towards zero, and in the second place the member banks will soon begin, if only to maintain their profits, to second the efforts of the Central Bank by themselves buying securities. This means that the price of bonds will rise unless there are many persons to be found who, as they see the prices of long-term bonds rising, prefer to sell them and hold the proceeds liquid at a very low rate of interest. If (e.g.) the long-term rate is 3 per cent per annum above the short-term rate, this means that the mathematical expectation for bond prices in the minds of such persons is for a fall of 3 per cent per annum; and at a time when bond prices are in fact rising and the Central Bank is accentuating the cheapness of money, there is not likely to be a large volume of such selling—unless the price of bonds has been driven to a level which is generally believed to be quite excessive from the long-period point of view, a [372]{#v2p372 .pagenum}contingency and a limiting factor to the consideration of which we will return shortly. If the effect of such measures is to raise the price of "equities" (e.g. ordinary shares) more than the price of bonds, no harm in a time of slump will result from this; for investment can be stimulated by its being unusually easy to raise resources by the sale of ordinary shares
+
+as well as by high bond-prices. Moreover, a very excessive price for equities is not likely to occur at a time of depression and business losses.
+
+Thus I see small reason to doubt that the Central Bank can produce a large effect on the cost of raising new resources for long-term investment, if it is prepared to persist with its open-market policy far enough. What, however, are in practice the factors limiting the degree in which it can push such a policy home?
+
+There is, first of all, the question of the sufficiency of its " ammunition ", i.e. of its power to go on buying or selling in adequate quantity securities of a suitable kind. The lack of suitable ammunition is more likely to hamper a Central Bank when it is seeking to contract the volume of bank-money than when it is seeking to expand it, since its stock of securities at the commencement of its contraction policy is necessarily limited. But it also operates, in a sense, against an expansionist policy, since a Central Bank is generally limited in the type of securities which it purchases, so that, if it continues such purchases beyond a certain point, it may create an entirely artificial position in them relatively to other securities. It is to provide against the contingency of insufficient ammunition for the carrying on of open-market operations à outrance, that I have suggested above (p. 77) that the Central Bank should have power to vary within limits the reserve requirements of its member banks.
+
+In the second place, circumstances can arise when, for a time, the natural-rate of interest falls so low that there is a very wide and quite unusual gap between [373]{#v2p373 .pagenum}the ideas of borrowers and of lenders in the market on long-term. When prices are falling, profits low, the future uncertain and financial sentiment depressed and alarmed, the natural-rate of interest may fall, for a short period, almost to nothing. But it is precisely at such a time as this that lenders are most exigent and least inclined to embark their resources on long-term unless it be on the most unexceptionable security; so that the bond-rate, far from falling towards nothing, may be expected-apart from the operations of the Central Bank—to be higher than normal. How is it possible in such circumstances, we may reasonably ask, to keep the market-rate and the natural-rate of long-term interest at an equality with one another, unless we impose on the Central Bank the duty of purchasing bonds up to a price far beyond what it considers to be the long-period norm. Yet, if its instincts as to the long-period norm are correct, this will mean that these purchases, when in due course they have to be reversed by sales at a later date, may show a serious financial loss. This contingency—the reader should notice can only arise as the result of inaccurate forecasting by the capitalist public and of a difference of opinion between the Central Bank and long-term borrowers as to the prospective rate of returns.
+
+We might perhaps expect the Central Bank, as representing the public interest, to be ready to run the risks of future prospects when private interests reckon these risks to be unusually high. But the choice may conceivably lie between assuming the burden of a prospective loss, allowing the slump to continue, and socialistic action by which some official body steps into the shoes which the feet of the entrepreneurs are too cold to occupy. I would repeat, however, that these extreme situations are not likely to arise except as the result of some previous mistake which has prevented the slumping [374]{#v2p374 .pagenum}tendency from being remedied at an earlier stage before so complete a lack of confidence had sapped the spirits and the energies of enterprise.
+
+The third limiting factor arises out of the presence of international complications which we have been excluding so far from our purview but to which we must now attend.
+
+### \(e) International Complications {.unnumbered}
+
+We come finally to what is in the world of to-day the insuperable limitation on the power of skilled monetary management to avoid booms and depressions, a limitation which it would be foolish to overlook or to minimise. No national Central Bank which is a member of an international system, not even the Federal Reserve System of the United States, can expect to preserve the stability of its price-level, if it is acting in isolation and is not assisted by corresponding action on the part of the other Central Banks. Moreover, whilst the broad interests of the various Central Banks are likely to be concordant, we cannot rely on their being so in detail and at all times. For the reasons which we have explained above in dealing with the problem whether the standard of value should be international in character, the immediate interests of different countries may be divergent, and action calculated to preserve the stability of employment in one of them may not necessarily have the same result in another.
+
+Against the international complications which at present prevent any successful attempt at managing our Standard of Value scientifically and preserving investment equilibrium throughout the world, the only adequate remedy could be found in a system of supernational management such as we shall outline very briefly in the next chapter.
+
+Meanwhile the only courses capable of mitigating [375]{#v2p375 .pagenum}the evils of the rule of Hap-hazard, which is so firmly riveted on our shoulders, seem to be the following.
+
+In the first place, one need not exaggerate the importance of international dependence. A country can do a great deal by sound internal management to keep its employment and its business life on a level keel. If international trade and international lending make up a comparatively small proportion of its economic life, the extent to which it will be compelled to share in international disturbances will be correspondingly limited.[^v2p375n1] Moreover, any country can at least prevent itself from being a storm-centre of trouble and the initiator of disequilibrium elsewhere and can contribute its quota of stability, for what it is worth, to the general situation.
+
+In the second place, one need not exaggerate the degree of the divergence of interest between different countries. When it is a question of a major disturbance, everyone is in the same boat. For example, in 1929 it was plausible to suppose that the interests of the United States were divergent from those of the rest of the world; but by acting on this assumption the authorities of that country were in fact making certain the bursting in 1930 of the storm—which was already incipient for causes for which Great Britain was perhaps primarily responsible which has affected them at least as severely as anyone else. Broadly speaking, therefore, co-operation, rightly understood, is in everyone's interests.
+
+Now it is the action of the lending countries of the world which mainly determines the market-rate of interest and the volume of investment everywhere. Thus, if the chief lending countries would co-operate, they might do much to avoid the major investment [376]{#v2p376 .pagenum}disequilibria; that is to say, Great Britain, the United States and France. And if France prefers to live in a gilded grotto, Great Britain and the United States acting together could usually dominate the position.
+
+Finally, there remains in reserve a weapon by which a country can partially rescue itself when its international disequilibrium is involving it in severe unemployment. In such an event open-market operations by the Central Bank intended to bring down the market-rate of interest and stimulate investment may, by misadventure, stimulate foreign lending instead and so provoke an outward flow of gold on a larger scale than it can afford. In such a case it is not sufficient for the Central Authority to stand ready to lend—for the money may flow into the wrong hands;—it must also stand ready to borrow. In other words, the Government must itself promote a programme of domestic investment. It may be a choice betweeen employing labour to create capital wealth, which will yield less than the market-rate of interest, or not employing it at all. If this is the position, the national interest, both immediate and prospective, will be promoted by choosing the first alternative. But if foreign borrowers are ready and eager, it will be impossible in a competitive open market to bring the rate down to the level appropriate to domestic investment. Thus the desired result can only be obtained through some method by which, in effect, the Government subsidises approved types of domestic investment or itself directs domestic schemes of capital development.
+
+About the application of this method to the position of Great Britain in 1929–30 I have written much elsewhere, and need not enlarge on it here. Assuming that it was not practicable, at least for a time, to bring costs down relatively to costs abroad sufficiently to increase the foreign balance by a large amount, then a policy of subsidising home investment by promoting [377]{#v2p377 .pagenum}(say) 3 per cent schemes of national development was a valid means of increasing both employment to-day and the national wealth hereafter. The only alternative remedy of immediate applicability, in such circumstances, was to subsidise foreign investment by the exclusion of foreign imports, so that the failure of increased exports to raise the foreign balance to the equilibrium level might be made good by diminishing the volume of imports.
+
+## (iv.) The Slump of 1930 {.unnumbered}
+
+I am writing these concluding lines in the midst of the world-wide slump of 1930. The wholesale Indexes have fallen by 20 per cent in a year. The prices of a large group of the world's most important staple commodities-wheat, oats, barley, sugar, coffee; cotton, wool, jute, silk; copper, tin, spelter; rubber-stood a year ago 50 per cent higher in price than they do now. The American Index of Production has receded by more than 20 per cent. In Great Britain, Germany and the United States at least 10,000,000 workers stand unemployed. One cannot but be moved by a feeling of the importance of diagnosing correctly the scientific causes of these misfortunes. Was the catastrophe avoidable? Can it be remedied?
+
+Thus I am lured on to the rash course of giving an opinion on contemporary events which are too near to be visible distinctly; namely, my view of the root causes of what has happened, which is as follows.
+
+The most striking change in the investment factors of the post-war world compared with the pre-war world is to be found in the high level of the market-rate of interest. As a rough generalisation one may say that the long-term rate of interest is nearly 50 per cent higher to-day than twenty years ago. Yet the population of the industrial countries is not increasing as fast as formerly, and is a good deal better equipped [378]{#v2p378 .pagenum}per head than it was with housing, transport and machines. On the other hand, the volume of lending to the less advanced parts of the world is not markedly large—indeed the contrary, since Russia, China and India, which include within their borders a substantial proportion of the population of the world, are able, for one reason or another, to borrow next to nothing on the international markets; whilst the United States has converted itself from a borrowing to a lending country. Why, then, should the rate of interest be so high? The answer is, I suggest, that for some years after the war sundry causes, to be enumerated, interposed to maintain the natural-rate of interest at a high level; that these, more recently, have ceased to operate; that sundry other causes have nevertheless maintained the market-rate of interest; and that, consequently, there has now developed, somewhat suddenly, an unusually wide gap between the ideas of borrowers and those of lenders, that is, between the natural-rate of interest and the market-rate.
+
+For a few years after the war there were obvious reasons why the natural-rate of interest should stand for a time above its long-period norm. In particular, a large volume of investment was required to restore the revolving fund of working capital for peace-time production. Then there was war damage to be made good, arrears of housing, etc., to be made up. Perhaps this phase was coming to an end in 1924–25. Meanwhile, certain new industries were leading to large-scale investment, especially in the United States-public utilities based on the use of electricity (and also natural gas), the motor industry and roads[^v2p378n1] to serve motorists, the cinema and radio industries. These operated to maintain the natural-rate of interest to [379]{#v2p379 .pagenum}some extent. But, looking back, I am inclined to think that the seeds of the recent collapse were already being sown so long ago as 1925. By that date the natural-rate of interest, outside the United States, was probably due for a fall. But round about that date—some of them beginning rather earlier, others rather later—there supervened two sets of events, not wholly disconnected, which served to maintain the market-rate of interest somewhat regardless of the underlying realities of the natural-rate—namely, the general return to the Gold Standard, and the settlement of Reparations and the War Debts.
+
+For these events, though they had no bearing whatever on the real yield of new investment, were a powerful influence on the market-rate of interest. Those Central Banks which had entered upon the new responsibility of maintaining gold parity, were naturally nervous and disposed to take no risks—some of them because they had but just emerged from currency catastrophes attended by a total loss of credit, others (especially Great Britain) because they had returned to the Gold Standard at a dangerously high parity probably inconsistent with their existing domestic equilibrium. This nervousness inevitably tended in the direction of credit restriction, which was not in the least called for by the real underlying economic facts, throughout Europe and, sympathetically, in many other quarters. Great Britain played a leading part in tightening the hold on credit and in urging a hurried all-round return back to gold. The inadequacy of free gold supplies (i.e. gold in the hands of ready sellers of the metal) much aggravated the position. At this stage, indeed, only the United States was entirely exempt from some measure of credit restriction.
+
+Whilst this tendency towards restriction was tightening the terms of lending and stiffening the attitude of the purchasers of securities, another aspect of the same set of events was providing a supply of [380]{#v2p380 .pagenum}borrowers who were prepared to pay terms which were not based on any calculation of the probable yield of actual new investment. These borrowers were of two types. The first were the "distress" borrowers—as they are conveniently called-chiefly governments, who were borrowing, not for investment in productive enterprise, but to meet their urgent liabilities, to satisfy their creditors, and to comply with their treaty obligations. The terms which such borrowers will pay have but little to do with the prospective returns of current investment and are dictated by the borrowers. The second class were the "banking" borrowers—sometimes governments and sometimes banks—who were borrowing, again not for investment in productive enterprise, but to build up liquid reserves, partly gold and partly foreign balances, with which to protect their newly restored currencies. We had the extraordinary situation in 1927–28 of the United States lending on long-term at high rates of interest, largely to Europe, amounts several times greater than her favourable balance, and being able to do so because these borrowers at once re-deposited with her on short-term the major part of what they had just borrowed on long-term at rates nearly double, perhaps, those which they could obtain on short-term for their re-deposits. In two or three years some £500,000,000 was thus borrowed on long-term and re-deposited on short-term—which naturally had a tendency to upset the normal relation between short-term and long-term rates of interest, such as these would be, if they were mainly determined, as in the long run they must be, by the ideas of those who are borrowing for actual investment.
+
+Finally, in 1928–29 these " artificial" borrowers on long-term—if we may so designate borrowers who are not influenced by the return on actual current investment were reinforced by a third class of " artificial" borrowers, this time on short-term, namely, the "speculative"[381]{#v2p381 .pagenum} borrowers, who, once more, were borrowing not for investment in new productive enterprise, but in order to participate in the feverish "bull" movement in "equities" (mostly of a semi-monopolistic character which could not easily be duplicated), which was occurring most sensationally in the United States but also in varying degrees on most of the Stock Exchanges of the world. Moreover, the anxiety of conservative banking opinion to bring this speculative fever somehow to an end provided a new motive for credit restriction by the Central Banks.
+
+By the middle of 1929 "genuine" borrowers—if we may so designate borrowers for purposes of actual new investment which they deem profitable on the terms offering—whose activities were already, in my judgment, below par in most countries other than the United States, were becoming squeezed out. The more urgent needs of post-war reconstruction and of the new types of industry having been satisfied, it simply was not worth their while to borrow on a scale equal to the volume of savings at the high market-rate of interest, which was being maintained partly by the "artificial" borrowers and partly by the credit policy of the Central Banks.
+
+The divergence thus arising between the market-rate of interest and the natural-rate was, therefore, the primary cause of the sagging price-level. But once this had proceeded far enough to generate "slump psychology in the minds of entrepreneurs, it was, of course, reinforced, as usual, by other, and perhaps quantitatively greater, influences.
+
+For I should not suppose that-taking the world as a whole the deficiency of current investment relatively to saving, which initially engendered the slump, would be responsible by itself for a fall in the price-level of much more than 5 per cent. But as soon as the losses thus caused have become sufficiently patent to entrepreneurs to lead them to curtail output, there [382]{#v2p382 .pagenum}is at once developed a far greater deficiency in net investment, due to the reduction in the volume of working capital corresponding to the lower level of production. Thus each curtailment of production by further reducing net investment causes a further fall of prices, which increases the losses of those entrepreneurs who are still carrying on and thus tends to reproduce itself in the shape of a still further curtailment. In Chapter 30 (vii.) we have estimated the influence of this factor in respect of the working capital of the United States.
+
+During the earliest phase of the slump this reduction in working capital was probably partly offset by an increase in liquid capital as a result of the accumulation in stocks. In the second phase, stocks usually begin to fall, and this prolongs the period during which the aggregate deficiency of net investment exceeds the deficiency of fixed investment. But in the end a point comes because firms cannot keep together their organisation and their connections if they cut output any further, even though they are making a loss, or because the expectations of the business world change, or because stocks are at a minimum, or, if for no other reason prior in time, because the general impoverishment of the community reduces saving—when neither working capital nor liquid capital are falling any further; and when this point is reached the slump touches bottom.
+
+For the dis-investment in working capital, which so greatly aggravates the deficiency of investment in fixed capital, only proceeds so long as production is in the act of slumping. When production has got down to a low level and remains there, the reduction of working capital ceases; for the latter is a function, not of a low level of output, but of a declining level of output. Thus, as soon as the Index of Production ceases to fall further, the deficiency of net investment is immediately decreased, which by itself tends in the direction [383]{#v2p383 .pagenum}of raising prices and diminishing losses; for the low level reached by prices is one which is only possible so long as output is declining, and when output ceases to decline prices must necessarily take a kick upwards again. Not only so as soon as the Index of Production is rising again, increased investment in working capital will be necessary to balance the previous dis-investment. During the time that this is going on, the re-investment in working capital may balance, partly or wholly, the deficiency of investment in fixed capital, and the natural-rate of interest will temporarily catch up the market-rate. But as soon as the Index of Production ceases to rise, then, if the excess of the long-term market-rate of interest over the long-term natural-rate has not been remedied by a decrease of the former or an increase of the latter, again a kickback of prices will be started. In this way, as a result of these self-generating secondary oscillations, an intermediate revival of quite impressive dimensions might be staged in spite of the basic conditions being unfavourable to a lasting recovery.
+
+A partial recovery, therefore, is to be anticipated merely through the elapse of time and without the application of purposeful remedies. But if my diagnosis is correct, we cannot hope for a complete or lasting recovery until there has been a very great fall in the long-term market-rate of interest throughout the world towards something nearer pre-war levels. Failing this, there will be a steady pressure towards profit deflation and a sagging price-level. Yet the fall in the rate of interest is likely to be a long and a tedious process, unless it is accelerated by deliberate policy. For the slump itself produces a new queue of "distress borrowers who have to raise money on the best terms available to meet their losses, particularly governments of countries whose international equilibrium has been upset by the fall in the price of their exports, Australia and Brazil being notable [384]{#v2p384 .pagenum}examples. The thing will never cure itself by the lack of borrowers forcing down the rate; for it absorbs just
+
+> as much savings to finance losses as to finance investment.
+
+In the second place, lenders have now been long accustomed to high rates of interest. The war, the post-war reconstruction, the epoch of "artificial" borrowing have kept rates up for fifteen years to a level which would have seemed a generation ago quite beyond reasonable probability. Consequently a first-class bond yielding 41 to 5 per cent, at a time when the short-term rate is not much above 2 per cent, does not strike the modern financier as the outstanding bargain that it would have seemed to his father. For there are very few people whose test of the normal and the permanent is not mainly fixed by the actual experience of the last fifteen years.
+
+Yet who can reasonably doubt the ultimate outcome unless the obstinate maintenance of misguided monetary policies is going to continue to sap the foundations of capitalist society? In the leading financial countries savings are high enough, when they are being embodied in investment and are not being spilt in the financing of losses, to cause capital to increase five times faster than population. Unless we spill our savings, how are we to go on year after year finding an outlet for them in projects which will yield anything approaching the present long-term rate of interest? I am bold to predict, therefore, that to the economic historians of the future the slump of 1930 may present itself as the death struggle of the war-rates of interest and the re-emergence of the pre-war rates.
+
+Now, at long last, this will doubtless come by itself. In Great Britain, perhaps £1,000,000,000, and in the United States, perhaps £4,000,000,000 of investment resources, not required as cash, are being held on short-term. Until quite lately these funds have earned a handsome rate of interest. In these difficult [385]{#v2p385 .pagenum}and dangerous days their holders may be slow and reluctant to move them. But in time they will. It will bore them in time to be earning 2 per cent or 1 per cent or nothing, when they might be earning 6 per cent or 5 per cent or 4 per cent. In time the multitude will move; and then it will suddenly be found that the supply of bonds at the present rate of interest is very strictly limited.
+
+If, then, these are the causes, was the slump avoidable? And is it remediable? The causes to which we have assigned it were the outcome of policy; and in a sense, therefore, it was avoidable. Yet it is evident that the policy could not have been radically different, unless the mentality and ideas of our rulers had also been greatly changed. That is to say, what has occurred is not exactly an accident; it has been deeply rooted in our general way of doing things.
+
+But, granted that the past belongs to the past, need we be fatalistic about the future also? If we leave matters to cure themselves, the results may be disastrous. Prices may continue below the cost of production for a sufficiently long time for entrepreneurs to feel that they have no recourse except an assault on the money-incomes of the factors of production. This is a dangerous enterprise in a society which is both capitalist and democratic. It would be foolish of us to come to grief at a time when the pace of technical improvements is so great that we might, if we choose, be raising our standard of life by a measurable percentage every year. It has been my rôle for the last eleven years to play the part of Cassandra, first on the Economic Consequences of the Peace and next on those of the Return to Gold;—I hope that it may not be so on this occasion.
+
+The level at which prices will ultimately settle down will depend on whether a fall in the rate of interest or a successful assault on the earnings of the factors of production comes first; for, in so far as the
+
+VOL. II 2 c [386]{#v2p386 .pagenum}latter comes first and an income deflation is accomplished, the equilibrium price-level, after profit deflation has come to an end, will be correspondingly lower. The risk ahead of us is, as I have suggested in Chapter 30 (viii.), lest we are to experience the operation of the "Gibson Paradox", that is to say, of a market-rate of interest which is falling but never fast enough to catch up the natural-rate of interest, so that there is a recurrent profit deflation leading to a recurrent income deflation and a sagging price-level. If this occurs, our present régime of capitalistic individualism will assuredly be replaced by a far-reaching socialism.
+
+The remedy should come, I suggest, from a general recognition that the rate of investment need not be beyond our control, if we are prepared to use our banking systems to effect a proper adjustment of the market-rate of interest. It might be sufficient merely to produce a general belief in the long continuance of a very low rate of short-term interest. The change, once it has begun, will feed on itself.
+
+Of specific remedies the argument of this chapter suggests two as appropriate to the occasion. The Bank of England and the Federal Reserve Board might put pressure on their member banks to do what would be to the private advantage of these banks if they were all to act together, namely, to reduce the rate of interest which they allow to depositors to a very low figure, say per cent. At the same time these two central institutions should pursue bank-rate policy and open-market operations à outrance, having first agreed amongst themselves that they will take steps to prevent difficulties due to international gold movements from interfering with this. That is to say, they should combine to maintain a very low level of the short-term rate of interest, and buy long-dated securities either against an expansion of Central Bank money or against the sale of short-dated securities until the short-term market is saturated. It happens [387]{#v2p387 .pagenum}that this is an occasion when, if I am right, one of the conditions limiting open-market operations à outrance does not exist; for it is not an occasion at least not yet—when bonds are standing at a price above reasonable expectations as to their long-term normal, so that they can still be purchased without the prospect of a loss.
+
+Not until deliberate and vigorous action has been taken along such lines as these and has failed, need we, in the light of the argument of this Treatise, admit that the Banking System can not, on this occasion, control the rate of investment and, therefore, the level of prices.
+
+[^v2p340n1]: Governor Strong before the Stabilisation Committee, p. 295.
+
+[^v2p340n2]: I have pieced the following into a continuous narrative from scattered passages in Governor Strong's evidence before the Stabilisation Committee—pp. 295, 359, 550, 577,
+
+[^v2p344n1]: Pieced together from passages op. cit. pp. 769–775.
+
+[^v2p349n1]: Op. cit. p. 763.
+
+[^v2p354n1]: Op. cit. p. 117.
+
+[^v2p354n2]: Op. cit. p. 9.
+
+[^v2p355n1]: Op. cit. p. 123.
+
+[^v2p356n1]: So far as pre-war British statistics are concerned, a chart by Mr. E. G. Peake will be found in the Bankers' Magazine (May 1928, p. 720), showing the rate of interest on floating money against the yield on L. and N.W. Railway Debentures plotted year by year for the period 1882–1913. For the period before (say) 1894 the extreme insensitiveness of Consols—there was no year between 1867 and 1924 in which the yield on the average price of Consols varied more than 1s. 6d. per cent from one year to another-disqualifies it as an index of the price at which current long-term borrowing could be arranged. For the twenty years before the war, the results corrected for trend would not, I think, be very different from those quoted above for the post-war period. The index for the eight years before the war (taking 1909= 100), corrected for trend and with the fluctuations of Bank-rate damped down to a quarter as above, is as follows: Yield Year. Bank-rate. Year. Bank-rate. on Consols. Yield on Consols. 1906 110 104 1910 104 102 1907 113 105 1911 102 103 1908 100 100 1912 103 104 1909 104 100 109 100 1913
+
+[^v2p357n1]: Cf. Riefler (op. cit. p. 119): "Securities are widely used as collateral for loans and are carried in large volume on the basis of bank-credit. The continued availability of short-term credit, the level of short-term rates and the relation of these rates to the yield of the securities is naturally a factor with all of these borrowers in making decisions as to whether they shall continue to carry the securities on bank-credit or dispose of them in the long-term markets."
+
+[^v2p359n1]: Mr. Riefler's very detailed figures for the United States bear this out in a most striking way. Through their own purchases and sales of investments," he concludes (op. cit. p. 119), " commercial banks have exercised a marked pressure on the market for bonds and contributed to a considerable extent to the agreement in relative movements between bond yields and short-term money rates."
+
+[^v2p368n1]: Cf. Riefler (op. cit. p. 121): "When the market for bonds is under pressure and bond prices are falling, the full current demand for long-term loans is subject to a measure of restraint. During these periods, for example, the volume of new bond flotations usually shrinks to small proportions. In part this reflects the fact that borrowers are unwilling to pay current rates, but it is also affected by the fact that investment houses are loath to add further to the pressure that is already apparent in the market. Even borrowers who are willing to pay current rates, consequently are apt to find it difficult to obtain the accommodation they desire. Some may be rejected entirely when they undertake negotiations with investment houses for new loans, or possibly advised to wait. Others may be temporarily accommodated with bank loans or issues of short-term notes, which banks are willing to buy. "At times when bond prices are rising, on the other hand, and bond yields are falling in response to an increase in the volume of investment funds, the full effect of this increase in supply of funds may not be wholly reflected in a decline in bond yields. Some portion of the funds, instead, may be absorbed in the rapid increase in new security issues which almost always appears at such times. Demands originating in sources which under other conditions would not have been exploited are permitted to enter the market. Some of this increase in flotations represents a stimulation of demand arising out of lower interest charges, but much of it represents in addition the release of a partially controlled demand which enters the market mainly when other conditions as well as rates are favourable."
+
+[^v2p375n1]: The problem of maintaining internal stability in the United States is for this reason a much simpler one than the corresponding problem in Great Britain. Foreign investment, for example, absorbs, say, 5 per cent of the national savings in the United States but perhaps (in equilibrium) more nearly 40 per cent in Great Britain.
+
+[^v2p378n1]: In 1904 expenditure on roads and bridges in the United States was \$59,500,000, and in 1914 \$240,000,000. By 1928 the figure had risen to nearly \$1,660,000,000 (cf. Planning and Control of Public Works, p. 127).

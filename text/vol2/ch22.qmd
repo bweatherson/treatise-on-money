@@ -1,0 +1,34 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Applied Theory of Money {#ch-22}
+
+[3]{#v2p3 .pagenum}
+
+[We]{.smallcaps} now pass from the Pure Theory of Money and a qualitative study of the characteristics of a System of Representative Money to the Applied Theory and a quantitative study of the facts as they exist in the leading Monetary Systems of to-day, chiefly in Great Britain and in the United States.
+
+The plan of this volume is as follows.
+
+In Book V. we shall treat of the Monetary Factors and their statistical fluctuations, such as the proportions in which the aggregate of Bank-money is divided between Savings-deposits and Cash-deposits, the Velocity of Circulation of Bank-money, and the causes which make this aggregate of Bank-money to be what it is. The somewhat detailed character of these chapters is essential to enable us to judge of the relative quantitative importance of different factors. For, when the aggregate of Bank-money has been determined, the statistics of the Savings-deposits are the most important indication as to how much of this aggregate is being employed in the Financial Circulation and how much is left for the Industrial Circulation; and given the volume of the Industrial Circulation, the Velocities of Circulation determine, broadly speaking, what level of output and incomes this is capable of supporting.
+
+In Book VI. we turn aside from what might be called "influences on the side of money" to "influences[4]{#v2p4 .pagenum} on the side of investment", examining the causes of fluctuations in the rate of investment and illustrating the argument of this and the preceding Books by analysing what happened on several typical occasions in recent history.
+
+In Book VII. we reach for the first time the normative side of our subject—namely, the question of what ideal objectives ought to be aimed at by the Currency Authorities of National Monetary Systems and also of the world as a whole, of the obstacles in the way of the attainment of these objectives, of the dilemmas which sometimes present themselves, and of the best means of solution.
+
+In Book V. I may appear to the reader to be reverting to the old-fashioned "quantity of money" approach to the problem of price-determination, inasmuch as I shall be concentrating on the *supply* of monetary facilities, or rather on the amount of them available for the Industrial Circulation. It may be well, therefore, that I should say a precautionary word as to the relationship, as I conceive it, between the quantity of money and the price-level.
+
+If habits and methods in the receipt and disposal of incomes are assumed unchanged, if the level of incomes and the volume of output are given, and if there is no change in the velocity of circulation of the business-deposits A, the amount of monetary facilities needed in the Industrial Circulation is uniquely determined. If less than this is *available* after providing for the requirements of the Financial Circulation, it will be impossible to maintain the existing volume of incomes. Furthermore, in equilibrium, when all the factors of production are employed and Savings are equal to Investment, not only does the volume of the Industrial Circulation determine the volume of incomes, but it also determines the level of prices and, subject to correction for fluctuations in the volume of output and employment, the rate of earnings. That [5]{#v2p5 .pagenum}is to say, *when the price-level is in equilibrium with the cost of production* the quantity of money available for the Industrial Circulation *does* (if habits and methods are unchanged) rule the situation; and the only modification which we need introduce into the traditional formula is the addition of the words "available for the Industrial Circulation". The significance of the changes in the accepted theory which we have developed in Books III. and IV. lie in their application to the *modus operandi* of price-determination when equilibrium is disturbed, by reason of inequality between Savings and Investment, and during the transition from one position of equilibrium to another.
+
+This change is, of course, formally compatible with the traditional Quantity Theory;—indeed it must be, since the latter is an identity, a truism. But it is not brought out by the traditional theory in an instructive and intelligible form, and lies covered up, along with other factors, under the omnibus conception "velocity of circulation".
+
+Let us write our Quantity Equation as follows:
+
+$$
+M' \cdot V' = \Pi \cdot O
+$$
+
+where $M'$ is the volume of the Industrial Circulation, $O$ the volume of output, and $\Pi$ the price-level of output; then—so we have claimed—$V'$ is a complex notion not identified with $V$, the Velocity of Circulation. It is compounded of two elements;—one of them dependent on habits and methods of banking, business and industry, which is of a similar character to the traditional velocities of circulation, and the other dependent on the balance between Saving and Investment, being greater than unity when investment is in excess, equal to unity when investment and saving are equal, and less than unity when saving is in excess.
+
+Now Book V. of this Treatise consists, in the main, [6]{#v2p6 .pagenum}of a statistical study of the monetary elements on the left-hand side of this Equation, as distinguished from what we have called the investment elements; and these purely monetary elements are the same as, or similar to, those of which the traditional Quantity Equation takes account.

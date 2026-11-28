@@ -1,0 +1,1238 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build_index.py only regenerates the file while its status is 'ocr'
+---
+
+# Index {.unnumbered}
+
+::: {.book-index}
+
+- [409]{#v2p409 .pagenum} Abbati, Mr., i. [172](../vol1/ch12.qmd#v1p172) n.
+    - "Abortive" saving, i. [174](../vol1/ch12.qmd#v1p174)
+- Abrahams, Sir L., ii. [276](ch33.qmd#v2p276)
+- Achaemenid Persian Empire and bimetallism, ii. [289](ch35.qmd#v2p289)
+- Advances of a Central Bank: definition, ii. [226](ch32.qmd#v2p226)
+- Africa, copper of, ii. [150](ch30.qmd#v2p150)
+- Agriculture, working capital in, ii. [105](ch28.qmd#v2p105)
+    - and size of harvest, ii. [122–4](ch28.qmd#v2p122)
+    - fluctuations in 1921–24, ii. [121](ch28.qmd#v2p121)
+- Alexander and bimetallism, ii. [289](ch35.qmd#v2p289)
+    - and reserves of Persia, ii. [150](ch30.qmd#v2p150), [291](ch35.qmd#v2p291)
+    - spoils of, ii. [152](ch30.qmd#v2p152)
+- Andréadès, Prof., and reserves of the Persian Empire, ii. [291](ch35.qmd#v2p291) n.
+- Angell, Prof., ii. [80](ch26.qmd#v2p80)
+- Arabia, gold of, ii. [150](ch30.qmd#v2p150)
+- Athenian currency, i. [13](../vol1/ch01.qmd#v1p13)
+- Athens, origin of greatness, ii. [150](ch30.qmd#v2p150)
+- Australia, crisis of 1893, ii. [168](ch30.qmd#v2p168)
+    - fixed deposits in, ii. [19](ch23.qmd#v2p19)
+    - imaginary case (and Great Britain), i. [348](../vol1/ch21.qmd#v1p348)
+    - reserves against Note-Issue, ii. [267](ch33.qmd#v2p267)
+    - wool valorisation scheme, ii. [141](ch29.qmd#v2p141)
+- Austria, mines of, ii. [151](ch30.qmd#v2p151) n.
+    - reserves against Note-Issue, ii. [269–270](ch33.qmd#v2p269)
+- Automatic gold system, i. [216](../vol1/ch13.qmd#v1p216)
+    - "Automatic lacking", i. [172](../vol1/ch12.qmd#v1p172) n., [175](../vol1/ch12.qmd#v1p175)
+    - "Automatic" money, i. [20](../vol1/ch01.qmd#v1p20)
+- Available output: definition, i. [127](../vol1/ch09.qmd#v1p127)
+- Aztec spoils, ii. [152](ch30.qmd#v2p152), [155](ch30.qmd#v2p155)
+- Babylon, and reform of standard of weight, i. [12](../vol1/ch01.qmd#v1p12)
+    - "Backwardation", ii. [143](ch29.qmd#v2p143)
+- Bagehot, and Bank-rate, i. [190](../vol1/ch13.qmd#v1p190) and bankers, ii. [405](ch38.qmd#v2p405)
+- Bananas, parable of, i. [176–8](../vol1/ch12.qmd#v1p176)
+- Bank Act of 1844, *see* Great Britain
+- Bank, Central, *see* Central Banks
+- Bank clearings, i. [235](../vol1/ch14.qmd#v1p235) n.
+    - statistics of, ii. [32–3](ch24.qmd#v2p32)
+    - and volume of trade, ii. [82–8](ch26.qmd#v2p82)
+- Bank debits, i. [235](../vol1/ch14.qmd#v1p235) n.; ii. [33](ch24.qmd#v2p33)
+- Bank deposits, *see* Deposits
+- Bank of England, *see* under Great Britain
+- Bank for International Settlements, ii. [402–5](ch38.qmd#v2p402)
+    - *See also* Supernational Bank
+- Bank loans, destination of, i. [266–8](../vol1/ch17.qmd#v1p266)
+- Bank money, analysis of, i. [34–49](../vol1/ch03.qmd#v1p34)
+    - "creation" of, i. [23–30](../vol1/ch02.qmd#v1p23); ii. [50](ch25.qmd#v2p50)
+    - relative importance, i. [31–3](../vol1/ch02.qmd#v1p31)
+    - *See also* Deposits
+- Bank Note Act (1928), ii. [71](ch25.qmd#v2p71) n., [75](ch25.qmd#v2p75)
+- Bank Notes, *see* Note-Issue
+- Bank-rate: definition, i. [200](../vol1/ch13.qmd#v1p200)
+    - effect of changes in, i. [154–5](../vol1/ch11.qmd#v1p154), [272–3](../vol1/ch17.qmd#v1p272)
+    - compared with effect of open-market policy, ii. [250–60](ch32.qmd#v2p250)
+    - on international equilibrium, i. [350](../vol1/ch21.qmd#v1p350)
+    - and external equilibrium, i. [213–16](../vol1/ch13.qmd#v1p213)
+    - General Theory, i. [200–20](../vol1/ch13.qmd#v1p200)
+    - policy, evolution of, i. [17](../vol1/ch01.qmd#v1p17)
+    - and quantity of money, i. [216–19](../vol1/ch13.qmd#v1p216)
+    - and stocks, ii. [131–2](ch29.qmd#v2p131), [145](ch29.qmd#v2p145)
+    - traditional doctrine, i. [181–200](../vol1/ch12.qmd#v1p181)
+    - *See also* Interest-rate
+- Bankers, attitude toward deflation, i. [272](../vol1/ch17.qmd#v1p272)
+    - and cranks, ii. [215](ch31.qmd#v2p215)
+    - criterion of policy, ii. [222](ch31.qmd#v2p222)
+    - and economists, ii. [407](ch38.qmd#v2p407), 408
+    - and "speculation", ii. [347](ch37.qmd#v2p347), [348](ch37.qmd#v2p348)
+- Banking, expenses and profits, ii. [245](ch32.qmd#v2p245) n., [358](ch37.qmd#v2p358), [9](ch23.qmd#v2p9)
+- Banking System, acquiescence in Credit Cycle, i. [285–6](../vol1/ch18.qmd#v1p285), [291](../vol1/ch18.qmd#v1p291), [302–4](../vol1/ch19.qmd#v1p302)
+    - borrowing from Central Bank, ii. [243–50](ch32.qmd#v2p243)
+- [410]{#v2p410 .pagenum} Banking System—*continued*
+    - control of reserves by Central Bank, ii. [225–61](ch32.qmd#v2p225)
+    - deciding factor in investment, i. [279](../vol1/ch18.qmd#v1p279); ii. [339](ch37.qmd#v2p339) f.
+    - dual function of, ii. [213–24](ch31.qmd#v2p213)
+    - helplessness in case of international disequilibrium, i. [349](../vol1/ch21.qmd#v1p349); ii. [302](ch36.qmd#v2p302) f.
+    - injection of money by, i. [262–75](../vol1/ch17.qmd#v1p262)
+    - maintenance of equilibrium by, i. [161–4](../vol1/ch11.qmd#v1p161)
+    - powers of, i. [152–4](../vol1/ch11.qmd#v1p152), [181–3](../vol1/ch12.qmd#v1p181); ii. [149](ch30.qmd#v2p149), [211–13](ch31.qmd#v2p211), [339](ch37.qmd#v2p339) f., 351, 362–87
+    - profits of, ii. [245](ch32.qmd#v2p245) n., [358](ch37.qmd#v2p358), [359](ch37.qmd#v2p359)
+- Banks, Member, *see* Member Banks
+- Barclays Bank, ii. [32](ch24.qmd#v2p32), [68](ch25.qmd#v2p68) n., [69](ch25.qmd#v2p69), [245](ch32.qmd#v2p245) n.
+- Baring crisis, ii. [167](ch30.qmd#v2p167)
+- B.A.W.R.A., ii. [141](ch29.qmd#v2p141)
+    - "Bearishness", i. [142–6](../vol1/ch10.qmd#v1p142)
+    - "Bear" market, two types, i. [253](../vol1/ch15.qmd#v1p253)
+    - position, i. [250](../vol1/ch15.qmd#v1p250)
+    - and savings deposits, i. [267](../vol1/ch17.qmd#v1p267)
+    - *See also* "Two Views"
+- Beckhart, Prof. B. H., ii. [64](ch25.qmd#v2p64) n., [263](ch33.qmd#v2p263) n.
+- Belgium, reserves against Note-Issue, ii. [267](ch33.qmd#v2p267)
+- Beveridge, Sir W., ii. [171](ch30.qmd#v2p171) n.
+    - and terms of trade, 72 n.
+- Bill-brokers, and Bank of England, ii. [228](ch32.qmd#v2p228)
+- Bimetallism, ii. [289](ch35.qmd#v2p289)
+    - "Bliss", ii. [163](ch30.qmd#v2p163)
+- Board of Trade, and research, ii.
+    - 408
+- Bowley, Prof. continued
+    - and International Standard, i. [73](../vol1/ch05.qmd#v1p73) n.
+    - and Terms of Trade Index, i. [72](../vol1/ch05.qmd#v1p72), [72](../vol1/ch05.qmd#v1p72) n.
+- Brazil, and coffee valorisation scheme, ii. [141](ch29.qmd#v2p141)
+- British Association Committee (1888), i. [85](../vol1/ch06.qmd#v1p85)
+- Building Permits in U.S.A., ii. [98](ch27.qmd#v2p98)
+    - "Bull-bear" position, *see* "Two Views"
+    - "Bull" market, two types, i. [252–3](../vol1/ch15.qmd#v1p252)
+    - "Bull" position, i. [251](../vol1/ch15.qmd#v1p251)
+- Burgess, Dr., and open-market operations, ii. [257](ch32.qmd#v2p257)
+    - and reserve-ratio, ii. [64](ch25.qmd#v2p64), [64](ch25.qmd#v2p64) n.
+    - and time deposits, ii. [17](ch23.qmd#v2p17)
+    - and velocity of bank deposits, ii. [29](ch24.qmd#v2p29), [35](ch24.qmd#v2p35), [37](ch24.qmd#v2p37)
+- Business deposits: definition, i. [35](../vol1/ch03.qmd#v1p35)
+    - A and B deposits, i. [244–8](../vol1/ch15.qmd#v1p244)
+    - amount in Great Britain, ii. [28](ch24.qmd#v2p28)
+    - velocity of circulation, i. [46–8](../vol1/ch03.qmd#v1p46), [248](../vol1/ch15.qmd#v1p248); ii. [30–43](ch24.qmd#v2p30)
+- Call-money, ii. [238](ch32.qmd#v2p238)
+    - "Cambridge" Quantity Equation, i. [229–33](../vol1/ch14.qmd#v1p229), [238](../vol1/ch14.qmd#v1p238)
+- Cambridge Modern History, ii. [156](ch30.qmd#v2p156) n.
+- Canada, gold points in 1929, ii. [329](ch36.qmd#v2p329)
+    - reserve-ratio, ii. [65](ch25.qmd#v2p65)
+- Cantillon, i. [229](../vol1/ch14.qmd#v1p229), [230](../vol1/ch14.qmd#v1p230) n.
+- Capital: classification, i. [128](../vol1/ch09.qmd#v1p128)
+    - new issues, volume of, ii. [97–8](ch27.qmd#v2p97), [113](ch28.qmd#v2p113)
+- Capital-goods: definition, i. [130](../vol1/ch09.qmd#v1p130)
+    - and investment-goods, i. [130](../vol1/ch09.qmd#v1p130), [201](../vol1/ch13.qmd#v1p201)
+    - See Fixed, Liquid and Working Capitals
+- Capital Inflation, *see* Inflation
+- Capital Levy, ii. [175](ch30.qmd#v2p175)
+    - "Carrying" cost, ii. [135–42](ch29.qmd#v2p135)
+- Carthage, ii. [151](ch30.qmd#v2p151)
+    - and coinage, i. [12](../vol1/ch01.qmd#v1p12)
+- Cash Balances and Real Balances, i. [224–8](../vol1/ch14.qmd#v1p224)
+- Cash Balances Standard, i. [78](../vol1/ch06.qmd#v1p78), [223](../vol1/ch14.qmd#v1p223), [238](../vol1/ch14.qmd#v1p238)
+- Boer War, effect on fixed deposits, ii. [8](ch23.qmd#v2p8) n.
+- Bond-rate: definition, i. [201](../vol1/ch13.qmd#v1p201)
+- Boom, of 1896, i. [168](../vol1/ch11.qmd#v1p168) n.
+    - of 1919–20, ii. [176–81](ch30.qmd#v2p176)
+    - of 1929, *see* United States-Wall Street
+- Boom, speculative, policy of Central Bank during, i. [254–7](../vol1/ch15.qmd#v1p254)
+- Booms and slumps, essence of, i. [183](../vol1/ch12.qmd#v1p183)
+- Borrowers, unsatisfied fringe of, i. [212](../vol1/ch13.qmd#v1p212), [263](../vol1/ch17.qmd#v1p263); ii. [364](ch37.qmd#v2p364) f.
+- Borrowing by Member from Central Banks, profitability of, ii. [248–9](ch32.qmd#v2p248)
+- Bouniatian, i. [178](../vol1/ch12.qmd#v1p178)
+- Bowley, Prof., and composite commodities, i. [104](../vol1/ch08.qmd#v1p104) n.
+    - and a general price-level, i. [80](../vol1/ch06.qmd#v1p80), [83](../vol1/ch06.qmd#v1p83), [85](../vol1/ch06.qmd#v1p85) n.
+    - and Index-Numbers, i. [111](../vol1/ch08.qmd#v1p111) n., [120](../vol1/ch08.qmd#v1p120)
+    - and Wage Index, ii. [165](ch30.qmd#v2p165), [167](ch30.qmd#v2p167), [178](ch30.qmd#v2p178),
+- Cash deposits: definition, i. [35](../vol1/ch03.qmd#v1p35)
+    - relative importance, ii. [7–14](ch23.qmd#v2p7)
+- Cash facilities, i. [42](../vol1/ch03.qmd#v1p42), [236](../vol1/ch14.qmd#v1p236); ii. [35](ch24.qmd#v2p35)
+- Cash Transactions Standard, i. [78](../vol1/ch06.qmd#v1p78), [234–6](../vol1/ch14.qmd#v1p234), [238](../vol1/ch14.qmd#v1p238)
+- Cassel, Prof., and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186), [186](../vol1/ch13.qmd#v1p186) n., [188](../vol1/ch13.qmd#v1p188), [190](../vol1/ch13.qmd#v1p190), [196–8](../vol1/ch13.qmd#v1p196)
+    - and Purchasing Power Parity theory, i. [72](../vol1/ch05.qmd#v1p72), [74](../vol1/ch05.qmd#v1p74), [74](../vol1/ch05.qmd#v1p74) n., [336](../vol1/ch21.qmd#v1p336) 184
+    - and rate of world's progress, ii. [296](ch35.qmd#v2p296)
+- [411]{#v2p411 .pagenum} Castor-oil and bismuth, analogy of, ❘ Coates, W. H., and Gibson paradox, ii. [223–4](ch31.qmd#v2p223)
+- Celtic influences and the use of iron, ii. [289](ch35.qmd#v2p289)
+- Central Banks, i. [9](../vol1/ch01.qmd#v1p9); ii. [279](ch34.qmd#v2p279) f.
+    - assets, ii. [226](ch32.qmd#v2p226)
+    - in Continental countries, ii. [233–4](ch32.qmd#v2p233)
+    - influence of volume of bills, i. [286](../vol1/ch18.qmd#v1p286) n.
+    - and control of Member Banks, i. [30](../vol1/ch02.qmd#v1p30); ii. [225–60](ch32.qmd#v2p225)
+    - and "dear money" policies, ii. [190](ch30.qmd#v2p190)
+    - and Exchange Management, i. [350–56](../vol1/ch21.qmd#v1p350); ii. [396](ch38.qmd#v2p396), [397](ch38.qmd#v2p397)
+    - and external equilibrium, i. [163–4](../vol1/ch11.qmd#v1p163), [213–16](../vol1/ch13.qmd#v1p213), [275](../vol1/ch17.qmd#v1p275), [337](../vol1/ch21.qmd#v1p337), [342](../vol1/ch21.qmd#v1p342), [349](../vol1/ch21.qmd#v1p349); ii. [302](ch36.qmd#v2p302) f.
+    - foreign holdings of, ii. [397](ch38.qmd#v2p397)
+    - and Income Deflation, i. [273](../vol1/ch17.qmd#v1p273)
+    - and "management" in nineteenth century, ii. [205–6](ch30.qmd#v2p205)
+    - powers of, ii. [339](ch37.qmd#v2p339) f.
+    - and problem of management of money, ii. [211–78](ch31.qmd#v2p211)
+    - relations of, ii. [279](ch34.qmd#v2p279) f.
+    - reserves of, ii. [282](ch34.qmd#v2p282), [310](ch36.qmd#v2p310)
+    - and speculative booms, i. [253–7](../vol1/ch15.qmd#v1p253)
+    - and statutory regulation of reserves, ii. [263–70](ch33.qmd#v2p263)
+    - *See also* Banking System
+- Ceylon, and rubber restriction, ii. [141–2](ch29.qmd#v2p141)
+- Chain Method in comparisons of purchasing power, i. [107](../vol1/ch08.qmd#v1p107), [116–120](../vol1/ch08.qmd#v1p116)
+- Chandler, Dr., ii. [257](ch32.qmd#v2p257), [260](ch32.qmd#v2p260)
+- Chartalism, i. [4](../vol1/ch01.qmd#v1p4)
+- Chile, reserves against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- China, and coinage, i. [12](../vol1/ch01.qmd#v1p12)
+    - and paper money, i. [15](../vol1/ch01.qmd#v1p15)
+- Chinaman's shirt, "process" of, ii. [104](ch28.qmd#v2p104)
+- Christmas sales, and velocity of circulation, ii. [29](ch24.qmd#v2p29)
+- Churchill, Winston, ii. [173](ch30.qmd#v2p173) n.
+    - Circulating capital", ii. [128–9](ch28.qmd#v2p128) ii. [200–201](ch30.qmd#v2p200)
+- Coffee, valorisation scheme, ii. [141](ch29.qmd#v2p141)
+- Coinage, beginnings of, i. [11–14](../vol1/ch01.qmd#v1p11)
+- Collapse of a boom, *see* Slumps
+- Colombia, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Commodity Inflation, *see* Inflation
+- Commodity Money, i. [20](../vol1/ch01.qmd#v1p20), [36](../vol1/ch03.qmd#v1p36); ii. [292](ch35.qmd#v2p292)
+- Commodity Speculation, i. [247–8](../vol1/ch15.qmd#v1p247)
+- Composite Commodities, i. [53](../vol1/ch04.qmd#v1p53), [102–5](../vol1/ch08.qmd#v1p102)
+- Congo, copper in, ii. [150](ch30.qmd#v2p150) n.
+- Conservatism and gold, gold, ii. [291](ch35.qmd#v2p291), [300](ch35.qmd#v2p300)
+- Constantinople, Roman, influence of gold in, ii. [289](ch35.qmd#v2p289)
+- Consumption-goods: definition, i. [130](../vol1/ch09.qmd#v1p130)
+    - price-level of, i. [134–40](../vol1/ch10.qmd#v1p134)
+- Consumption Index, *see* Purchasing Power of Money
+- Consumption, productive and unproductive, ii. [124–7](ch28.qmd#v2p124)
+    - unproductive, in a slump, ii. [133](ch29.qmd#v2p133)
+- Consumption Standard, *see* Purchasing Power of Money
+    - Contango", ii. [141](ch29.qmd#v2p141)
+- Contraction, coefficient of, ii. [249–50](ch32.qmd#v2p249), [250](ch32.qmd#v2p250) n.
+- Copper, in the ancient world, ii. [150](ch30.qmd#v2p150) n.
+    - restriction in U.S.A., ii. [141](ch29.qmd#v2p141)
+    - stocks in 1920–21, ii. [139](ch29.qmd#v2p139)
+    - working capital in production of, ii. [105](ch28.qmd#v2p105)
+- Cost of production: definition, i. [123](../vol1/ch09.qmd#v1p123)
+- Cotton, stocks in 1920–21, ii. [138](ch29.qmd#v2p138)
+- Cournot, and "intrinsic value of money," i. [80](../vol1/ch06.qmd#v1p80)
+- Coutts' Bank, ii. [59](ch25.qmd#v2p59), [68](ch25.qmd#v2p68) n.
+- Cranks, *see* Heretic monetary reformers
+    - "Creation" of bank deposits, i. [23–30](../vol1/ch02.qmd#v1p23); ii. [50](ch25.qmd#v2p50)
+- Credit Cycles, i. [277–325](../vol1/ch18.qmd#v1p277)
+    - an analogy, ii. [223–4](ch31.qmd#v2p223)
+    - correlation with harvests, ii. [124](ch28.qmd#v2p124) n.
+    - and the Gold Standard, ii. [221](ch31.qmd#v2p221)
+    - an ideal case, i. [305–25](../vol1/ch20.qmd#v1p305)
+    - international character, ii. [287](ch34.qmd#v2p287)
+    - non-monetary factors, i. [287](../vol1/ch18.qmd#v1p287), [302](../vol1/ch19.qmd#v1p302)
+    - normal course, i. [302–4](../vol1/ch19.qmd#v1p302)
+    - phases: primary, i. [282–7](../vol1/ch18.qmd#v1p282)
+    - secondary, i. [287–8](../vol1/ch18.qmd#v1p287)
+    - collapse, i. [289–92](../vol1/ch18.qmd#v1p289)
+- Crick, F. W., on the genesis of bank deposits, i. [25](../vol1/ch02.qmd#v1p25) n.
+    - Crossing the Formulae", in com-
+- Circulation, Financial, i. [48](../vol1/ch03.qmd#v1p48), [243–4](../vol1/ch15.qmd#v1p243), [248–57](../vol1/ch15.qmd#v1p248)
+    - Industrial, i. [47](../vol1/ch03.qmd#v1p47), [243–8](../vol1/ch15.qmd#v1p243)
+- City, mentality of the, ii. [308](ch36.qmd#v2p308)
+- Clapham, Prof., ii. [158](ch30.qmd#v2p158) n.
+- Clearing Banks, *see* Great Britain
+- Clearing House, i. [28](../vol1/ch02.qmd#v1p28)
+- Clearings, *see* Bank Clearings
+- Clearings Index of Production, ii. parisons of purchasing 86–8 power, i. [111–16](../vol1/ch08.qmd#v1p111)
+    - [412]{#v2p412 .pagenum} "Crossing the Weights", i. [114](../vol1/ch08.qmd#v1p114)
+- Currency and Bank of England Note Issues, Report of Committee on, i. [208](../vol1/ch13.qmd#v1p208) n.
+- Currency Standards, i. [76–88](../vol1/ch06.qmd#v1p76)
+    - Currency theory ", the, i. [195](../vol1/ch13.qmd#v1p195)
+- Current Accounts, *see* under Great Britain
+- Cycle, *see* Credit Cycle
+- Cyclical character of certain fluctuations, i. [217](../vol1/ch13.qmd#v1p217)
+- Czecho-Slovakia, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Danzig, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Darwin, ii. [154](ch30.qmd#v2p154) n.
+- d'Avenel, ii. [155](ch30.qmd#v2p155)
+- Deflation, difficulties of, i. [274](../vol1/ch17.qmd#v1p274); ii. [184](ch30.qmd#v2p184)
+- Discount Quota, ii. [401](ch38.qmd#v2p401)
+- Discount rate, *see* Interest rate
+- Discrimination between Bank borrowers, i. [254](../vol1/ch15.qmd#v1p254)
+- Disequilibrium, causes of, i. [258–61](../vol1/ch16.qmd#v1p258)
+    - international, i. [326–63](../vol1/ch21.qmd#v1p326)
+    - investment, i. [276–92](../vol1/ch18.qmd#v1p276)
+    - monetary, i. [262–75](../vol1/ch17.qmd#v1p262)
+- Divisia, M., and Index-Numbers, 78 n., 81 n., 86 n. i.
+- Dodge Corporation statistics, ii. [191–2](ch30.qmd#v2p191)
+- Dopsch, Dr., ii. [151](ch30.qmd#v2p151) n.
+- Doric influences and the use of iron, ii. [289](ch35.qmd#v2p289)
+- Drake and Spanish treasure, ii. [151](ch30.qmd#v2p151) n., [156–7](ch30.qmd#v2p156), [156](ch30.qmd#v2p156) n.
+- Drobisch, i. [108](../vol1/ch08.qmd#v1p108) n. 292
+- "Ear-marked" gold, i. [132](../vol1/ch09.qmd#v1p132) n.; ii.
+    - *See also* Inflation
+- Demand deposits and Time deposits, *see* under United States
+- Denmark, reserve against Note-Issue, ii. [267](ch33.qmd#v2p267)
+- Deposit Accounts, *see* under Great Britain
+- Deposits, analysis of, i. [35–49](../vol1/ch03.qmd#v1p35)
+    - Business: definition, i. [35](../vol1/ch03.qmd#v1p35)
+    - Cash: definition, i. [35](../vol1/ch03.qmd#v1p35)
+    - Income: definition, i. [35](../vol1/ch03.qmd#v1p35)
+    - Savings: definition, i. [36](../vol1/ch03.qmd#v1p36)
+    - Cash and Savings, i. [35–40](../vol1/ch03.qmd#v1p35); ii. [7–19](ch23.qmd#v2p7)
+    - desirability of separate statistics for, ii. [13–14](ch23.qmd#v2p13)
+    - in Germany, ii. [19](ch23.qmd#v2p19)
+    - in Great Britain, i. [37–9](../vol1/ch03.qmd#v1p37); ii. [8–14](ch23.qmd#v2p8)
+    - in U.S.A., i. [38–9](../vol1/ch03.qmd#v1p38); ii. [14–19](ch23.qmd#v2p14)
+    - Cash and Total, in Great Britain, i. [31–3](../vol1/ch02.qmd#v1p31), [39–40](../vol1/ch03.qmd#v1p39)
+    - in U.S.A., ii. [8–14](ch23.qmd#v2p8)
+    - "creation" of, i. [23–30](../vol1/ch02.qmd#v1p23); ii. [50](ch25.qmd#v2p50)
+    - and overdrafts, i. [41–3](../vol1/ch03.qmd#v1p41) velocity of, *see* Velocity of circulation
+    - volume of, i. [43–9](../vol1/ch03.qmd#v1p43)
+    - effect of changes in, i. [262–75](../vol1/ch17.qmd#v1p262)
+    - *See also* Business, Income and Savings deposits
+- Diarrhœa-constipation cycle, analogy of, ii. [223–4](ch31.qmd#v2p223)
+- Differential rates of interest for home and foreign lending, ii. [187–9](ch30.qmd#v2p187)
+- Diffusion of a change in total deposits, i. [265–9](../vol1/ch17.qmd#v1p265)
+- Earnings of Factors of Production: definition, i. [123](../vol1/ch09.qmd#v1p123)
+- Earnings Standard, i. [63](../vol1/ch04.qmd#v1p63); ii. [337](ch36.qmd#v2p337), [391](ch38.qmd#v2p391)
+- Earnings System, control of, i. [167–8](../vol1/ch11.qmd#v1p167)
+- East India Company, ii. [157](ch30.qmd#v2p157)
+- Economic history, new view of, ii. [150–52](ch30.qmd#v2p150), [155](ch30.qmd#v2p155) n., [156](ch30.qmd#v2p156) n., [161](ch30.qmd#v2p161)
+- Economics, future of, ii. [406–8](ch38.qmd#v2p406)
+- Economist's Index-Number, i. [67](../vol1/ch05.qmd#v1p67)
+- Economy Campaign, ii. [207](ch30.qmd#v2p207)
+- Ecuador, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Edgeworth, on a general price-level, i. [80–83](../vol1/ch06.qmd#v1p80)
+    - and Indefinite Standard, i. [65](../vol1/ch05.qmd#v1p65), [82](../vol1/ch06.qmd#v1p82), [87](../vol1/ch06.qmd#v1p87)
+    - on plurality of price-levels, i. [65](../vol1/ch05.qmd#v1p65)
+    - on Index-Numbers, i. [55](../vol1/ch04.qmd#v1p55), [55](../vol1/ch04.qmd#v1p55) n., [62](../vol1/ch04.qmd#v1p62) n., [63](../vol1/ch04.qmd#v1p63) n., [65](../vol1/ch05.qmd#v1p65), [78](../vol1/ch06.qmd#v1p78)
+    - and composite commodities, i. [104](../vol1/ch08.qmd#v1p104) n.
+    - and crossing the weights, i. [114](../vol1/ch08.qmd#v1p114)
+    - and "equivalent substitution", 104 n., 108 n.
+- Edie, Prof., and gold statistics, ii. [294](ch35.qmd#v2p294) n.
+    - "Efficiency" of Bank-money, ii. [22](ch24.qmd#v2p22)
+- Egypt (ancient), civilisation of, ii. [150](ch30.qmd#v2p150)
+    - and coinage, i. [12](../vol1/ch01.qmd#v1p12)
+    - and copper, ii. [150](ch30.qmd#v2p150) n.
+- Egypt, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Egyptian priesthood and gold, ii. [290](ch35.qmd#v2p290)
+- Einzig, Dr., and the gold points, ii. [322](ch36.qmd#v2p322) n., [323](ch36.qmd#v2p323) n., [328](ch36.qmd#v2p328) n.
+    - and Bank for International Settle-of price-levels, i. [89–94](../vol1/ch07.qmd#v1p89) ments, ii. [402](ch38.qmd#v2p402) n.
+- [413]{#v2p413 .pagenum} Elasticity of demand for wheat, ii. [123](ch28.qmd#v2p123) n.
+- Elizabeth and foreign debt, ii. [156](ch30.qmd#v2p156)
+- Employment, fluctuations of, ii. [110](ch28.qmd#v2p110)
+    - See Unemployment
+- England, *see* Great Britain
+- Enterprise and thrift, ii. [148–9](ch30.qmd#v2p148)
+- Entrepreneurs, behaviour of, i. [159–161](../vol1/ch11.qmd#v1p159)
+- Fisher—*continued*
+- and Index-Numbers, i. [55](../vol1/ch04.qmd#v1p55), [56](../vol1/ch04.qmd#v1p56) n.
+    - and "crossing the formulae", i. [111–16](../vol1/ch08.qmd#v1p111)
+- and the Quantity Equation, i. [78](../vol1/ch06.qmd#v1p78), [150](../vol1/ch10.qmd#v1p150), [233–9](../vol1/ch14.qmd#v1p233)
+- and "real" rate of interest, i. [197](../vol1/ch13.qmd#v1p197) n.; ii. [202](ch30.qmd#v2p202)
+- Fixed capital: definition, i. [128](../vol1/ch09.qmd#v1p128)
+    - fluctuations of investment in, ii. [95–101](ch27.qmd#v2p95), [191–3](ch30.qmd#v2p191), [348](ch37.qmd#v2p348) f.
+- Fixed interest securities, price in Great Britain, ii. [84](ch26.qmd#v2p84)
+- Fleetwood, Bishop, i. [55](../vol1/ch04.qmd#v1p55) ii. [46–8](ch24.qmd#v2p46)
+- "Forced saving" in German writ-
+- "Flight" from a currency, i. [335](../vol1/ch21.qmd#v1p335);
+- Flux, A. W., ii. [106](ch28.qmd#v2p106) n. ings, i. [171](../vol1/ch12.qmd#v1p171) n.
+- Forecasting, imperfection of, i. [211](../vol1/ch13.qmd#v1p211), [324](../vol1/ch20.qmd#v1p324)
+- Foreign Balance: definition, i. [131](../vol1/ch09.qmd#v1p131)
+    - and conditions of equilibrium, i. [162–5](../vol1/ch11.qmd#v1p162)
+    - inelasticity of, ii. [309](ch36.qmd#v2p309)
+    - and lending by Great Britain, ii. [185–90](ch30.qmd#v2p185)
+    - and mitigating influence in Credit Cycle, i. [317](../vol1/ch20.qmd#v1p317)
+- Foreign Exchanges, *see* Exchange
+- Foreign Lending: definition, i. [131](../vol1/ch09.qmd#v1p131)
+    - and conditions of equilibrium, i. [162–5](../vol1/ch11.qmd#v1p162) rates
+    - and differential rate of interest, ii. [187–9](ch30.qmd#v2p187)
+    - effects of, i. [329–42](../vol1/ch21.qmd#v1p329); ii. [376](ch37.qmd#v2p376)
+    - and export trade, ii. [335](ch36.qmd#v2p335)
+    - mobility of, i. [348–9](../vol1/ch21.qmd#v1p348)
+    - net advantages of, i. [335](../vol1/ch21.qmd#v1p335), [343–5](../vol1/ch21.qmd#v1p343)
+    - regulation of, ii. [306](ch36.qmd#v2p306) f.
+- Foreign trade goods: definition, i. [357](../vol1/ch21.qmd#v1p357)
+- Forward exchanges, ii. [323–6](ch36.qmd#v2p323), [330](ch36.qmd#v2p330), [333](ch36.qmd#v2p333)
+    - remuneration of, i. [123–5](../vol1/ch09.qmd#v1p123)
+    - response to changes of Bank-rate, i. [210–11](../vol1/ch13.qmd#v1p210)
+    - *See also* Profits
+- Equilibrium, conditions of, i. [151–70](../vol1/ch11.qmd#v1p151)
+    - external, i. [161–6](../vol1/ch11.qmd#v1p161), [183–4](../vol1/ch12.qmd#v1p183); ii. [275](ch33.qmd#v2p275)
+    - and Bank-rate, i. [213–16](../vol1/ch13.qmd#v1p213), [350–60](../vol1/ch21.qmd#v1p350)
+    - and exchange rates, i. [356–63](../vol1/ch21.qmd#v1p356)
+    - internal, i. [151–61](../vol1/ch11.qmd#v1p151)
+- Equivalence, criterion of, in com-of purchasing parisons power, i. [97](../vol1/ch08.qmd#v1p97)
+- Estonia, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Exchange Management, i. [18](../vol1/ch01.qmd#v1p18), [331](../vol1/ch21.qmd#v1p331), [350–56](../vol1/ch21.qmd#v1p350); ii. [311](ch36.qmd#v2p311), [396–7](ch38.qmd#v2p396) and Note-Issue in various countries, ii. [269](ch33.qmd#v2p269)
+- Exchange rates, in the absence of an International Standard, i. [357–63](../vol1/ch21.qmd#v1p357)
+    - fluctuations in, and foreign lending, ii. [334](ch36.qmd#v2p334)
+    - fluctuations in, and foreign trade, ii. [333](ch36.qmd#v2p333)
+    - and the International Index, i. [70](../vol1/ch05.qmd#v1p70)
+    - Purchasing Power Parity theory of, i. [72](../vol1/ch05.qmd#v1p72), [89](../vol1/ch07.qmd#v1p89), [336](../vol1/ch21.qmd#v1p336)
+- Exchange Standard, i. [18](../vol1/ch01.qmd#v1p18); ii. [396](ch38.qmd#v2p396)
+- Expansion, coefficient of, ii. [248](ch32.qmd#v2p248),
+- Federated Malay States, ii. [141](ch29.qmd#v2p141) 249 n.
+- Federal funds, ii. [243](ch32.qmd#v2p243) n.
+- Federal Reserve System, *see* under United States
+    - price, i. [314](../vol1/ch20.qmd#v1p314)
+- Foster and Catchings, i. [178](../vol1/ch12.qmd#v1p178); ii. [25](ch24.qmd#v2p25) n.
+- Foxwell, Prof., and Currency Stand-48, 243–4 ard, i. [78](../vol1/ch06.qmd#v1p78)
+- Ferenczi and the love of gold, ii. [290](ch35.qmd#v2p290) Forward market, ii. [142–4](ch29.qmd#v2p142)
+- Fiduciary issue, ii. [75](ch25.qmd#v2p75), [266](ch33.qmd#v2p266)
+- Final goods: definition, i. [129](../vol1/ch09.qmd#v1p129)
+- Financial circulation: definition, i.
+    - effect of Bank-rate on, i. [219](../vol1/ch13.qmd#v1p219)
+    - and reserve requirements, ii. [13–16](ch23.qmd#v2p13)
+    - volume of, i. [248–57](../vol1/ch15.qmd#v1p248)
+- Financial situation, effect of Bank-rate on, i. [211](../vol1/ch13.qmd#v1p211)
+- Finished goods: definition, i. [129](../vol1/ch09.qmd#v1p129)
+- Fisher, Irving, and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186)
+- France: Bank of, behaviour of in 1930, ii. [287](ch34.qmd#v2p287)
+    - and gold, ii. [336](ch36.qmd#v2p336)
+    - distrust of currency in, ii. [48](ch24.qmd#v2p48)
+    - foreign lending, ii. [312](ch36.qmd#v2p312), [313](ch36.qmd#v2p313), [376](ch37.qmd#v2p376)
+    - gold coinage, ii. [275](ch33.qmd#v2p275), [396](ch38.qmd#v2p396)
+    - gold holdings, ii. [271](ch33.qmd#v2p271)
+    - and a general price-level, i. [81](../vol1/ch06.qmd#v1p81)
+    - gold imports, ii. [328](ch36.qmd#v2p328)
+- [414]{#v2p414 .pagenum} France—*continued*
+    - gold points, ii. [320](ch36.qmd#v2p320)
+    - and gold standard, ii. [306](ch36.qmd#v2p306)
+    - international co-operation, ii. [336](ch36.qmd#v2p336)
+    - international influence, i. [164](../vol1/ch11.qmd#v1p164); ii. [307](ch36.qmd#v2p307)
+    - prices and wages in sixteenth and seventeenth centuries, ii. [153–9](ch30.qmd#v2p153)
+    - regulation of Note-Issue, ii. [265](ch33.qmd#v2p265), [267](ch33.qmd#v2p267), [270](ch33.qmd#v2p270) reserve-ratio, ii. [65](ch25.qmd#v2p65)
+    - situation in 1930, ii. [161–2](ch30.qmd#v2p161)
+- Frank, Tenney, ii. [151](ch30.qmd#v2p151) n.
+- Freud and love for gold, ii. [290](ch35.qmd#v2p290) ons for the
+- Fundamental Equations value of Money, ii. [35–50](ch24.qmd#v2p35)
+    - advantages of, i. [221](../vol1/ch14.qmd#v1p221)
+    - alternative forms of, i. [221–40](../vol1/ch14.qmd#v1p221)
+    - compared with "Cambridge" equation, i. [229–33](../vol1/ch14.qmd#v1p229)
+    - Fisher equation, i. [239–40](../vol1/ch14.qmd#v1p239)
+    - in an international system, i. [162](../vol1/ch11.qmd#v1p162)
+- General Strike (1926), ii. [184](ch30.qmd#v2p184)
+- Genoa Conference, ii. [269](ch33.qmd#v2p269), [338](ch36.qmd#v2p338), [389](ch38.qmd#v2p389), [395](ch38.qmd#v2p395) Gold—*continued*
+- reserves of, against Note-Issues, ii. [269–71](ch33.qmd#v2p269)
+- statistics of output, consumption and stocks, ii. [294–8](ch35.qmd#v2p294)
+- supplies of, and the price-level, ii. [205–6](ch30.qmd#v2p205) *see* in 1890–96, ii. [165](ch30.qmd#v2p165) in sixteenth and seventeenth centuries, ii. [150–61](ch30.qmd#v2p150) value of (1925–27), ii. [181](ch30.qmd#v2p181) n.
+- Gold Exchange Management,
+    - Exchange Management
+- Gold points, ints, ii. [319–31](ch36.qmd#v2p319), [397](ch38.qmd#v2p397), [398](ch38.qmd#v2p398)
+- Gold reserves of Central Banks, ii. [310](ch36.qmd#v2p310)
+- Gold and Silver Commission, i. [191](../vol1/ch13.qmd#v1p191)
+- Gold Standard, ii. [289](ch35.qmd#v2p289) f.
+- Germany, and Exchange Management, i. [19](../vol1/ch01.qmd#v1p19)
+    - Exchange Standard, i. [18](../vol1/ch01.qmd#v1p18)
+    - and gold holdings, ii. [271](ch33.qmd#v2p271)
+    - recovery in 1925, ii. [115](ch28.qmd#v2p115)
+    - Reichsbank and gold, ii. [336](ch36.qmd#v2p336)
+    - lack of control of, ii. [66](ch25.qmd#v2p66), [76](ch25.qmd#v2p76), [234](ch32.qmd#v2p234)
+    - reparations, *see* Transfer problem
+    - reserve-ratio in, ii. [65](ch25.qmd#v2p65)
+    - reserves held at foreign centres by, ii. [76](ch25.qmd#v2p76)
+    - against Note-Issue in, ii. [267](ch33.qmd#v2p267)
+    - savings deposits in, ii. [19](ch23.qmd#v2p19)
+    - transfer problem, *see* Transfer problem
+- Gibson, A. H., and Bank-rate, i. [187](../vol1/ch13.qmd#v1p187) n.; ii. [198](ch30.qmd#v2p198), [200](ch30.qmd#v2p200) n., [201](ch30.qmd#v2p201) n.
+    - "Gibson paradox", ii. [198–208](ch30.qmd#v2p198), [386](ch37.qmd#v2p386)
+- Giffen, Sir R., and Bank-rate, i. [188](../vol1/ch13.qmd#v1p188)
+- Gini, Prof., and a general price-level, 181 n.
+- Glyn Mills Bank, ii. [68](ch25.qmd#v2p68) n.
+- Goats, as monetary standard, i. [13](../vol1/ch01.qmd#v1p13)
+- Gold, ii. [289](ch35.qmd#v2p289) f.
+    - in ancient world, ii. [150–51](ch30.qmd#v2p150)
+    - and the bankers, ii. [218–19](ch31.qmd#v2p218), [222](ch31.qmd#v2p222)
+    - economy of Exchange Management, i. [351–4](../vol1/ch21.qmd#v1p351)
+    - holdings, by Member Banks, ii. [75](ch25.qmd#v2p75)
+    - sterilisation of, ii. [271](ch33.qmd#v2p271)
+    - "automatic" system, ii. [230](ch32.qmd#v2p230), [281](ch34.qmd#v2p281), [305](ch36.qmd#v2p305), [306](ch36.qmd#v2p306)
+- phenomena in absence of, i. [356–63](../vol1/ch21.qmd#v1p356)
+- return to, ii. [207](ch30.qmd#v2p207), [304](ch36.qmd#v2p304)
+    - by Great Britain, i. [20–22](../vol1/ch01.qmd#v1p20), [74](../vol1/ch05.qmd#v1p74), [89](../vol1/ch07.qmd#v1p89), [208](../vol1/ch13.qmd#v1p208) n., [273](../vol1/ch17.qmd#v1p273), [348](../vol1/ch21.qmd#v1p348) n.; ii. [175](ch30.qmd#v2p175), [179](ch30.qmd#v2p179) n., [180](ch30.qmd#v2p180) n., [181–9](ch30.qmd#v2p181), [308](ch36.qmd#v2p308), [311](ch36.qmd#v2p311)
+- Goldenweiser, Dr., and Federal Reserve System, ii. [238](ch32.qmd#v2p238), [242](ch32.qmd#v2p242)
+- and statistical research, ii. [407](ch38.qmd#v2p407)
+- Goschen, and Bank-rate, i. [189](../vol1/ch13.qmd#v1p189)
+- reserves, ii. [59](ch25.qmd#v2p59), [69](ch25.qmd#v2p69)
+- Great Britain: Bank Act (1844), i. [16](../vol1/ch01.qmd#v1p16), [186](../vol1/ch13.qmd#v1p186); ii. [214](ch31.qmd#v2p214), [266–7](ch33.qmd#v2p266)
+- Bank clearings, i. [235](../vol1/ch14.qmd#v1p235) n.; ii. [31–3](ch24.qmd#v2p31), [40–41](ch24.qmd#v2p40), [85](ch26.qmd#v2p85)
+- Bank deposits, advances, ratio to, ii. [68](ch25.qmd#v2p68)
+    - constitution of, ii. [8–14](ch23.qmd#v2p8), [27–9](ch24.qmd#v2p27)
+    - velocity of, ii. [31–5](ch24.qmd#v2p31), [38](ch24.qmd#v2p38)
+    - volume of, ii. [31–2](ch24.qmd#v2p31)
+- *See also* Clearing Banks (G.B.)
+- Bank of England, advances of, ii. [227–30](ch32.qmd#v2p227)
+    - Bank-rate policy, growth of, i. [189](../vol1/ch13.qmd#v1p189)
+    - behaviour of, in nineteenth century, ii. [287](ch34.qmd#v2p287)
+    - control of market, ii. [365–7](ch37.qmd#v2p365)
+    - control of Member Banks, ii. [227–33](ch32.qmd#v2p227)
+    - depression (1891–96), ii. [170](ch30.qmd#v2p170)
+    - discounting of bills by, ii. [54](ch25.qmd#v2p54)
+    - foreign lending, control of, ii. [314](ch36.qmd#v2p314), [315](ch36.qmd#v2p315), [318](ch36.qmd#v2p318)
+    - foundation of, i. [189](../vol1/ch13.qmd#v1p189)
+    - and gold, ii. [336](ch36.qmd#v2p336)
+    - gold exports to France, ii. [328](ch36.qmd#v2p328)
+    - gold points, ii. [321](ch36.qmd#v2p321), [322](ch36.qmd#v2p322)
+    - means of economising, ii. [395–8](ch38.qmd#v2p395)
+- gold reserves of, ii. [277](ch33.qmd#v2p277)
+- [415]{#v2p415 .pagenum} Great Britain—*continued*
+    - and Gold Standard, return to, ii. [182](ch30.qmd#v2p182)
+    - policy of, ii. [287](ch34.qmd#v2p287), [288](ch34.qmd#v2p288)
+    - public spirit of, ii. [389](ch38.qmd#v2p389)
+    - and Wall Street boom, ii. [326](ch36.qmd#v2p326)
+    - and Ways and Means Advances, ii. [228](ch32.qmd#v2p228)
+- bankers' profits, ii. [359](ch37.qmd#v2p359)
+- Banking System, ii. [227–33](ch32.qmd#v2p227)
+- Boom (1919–20), ii. [176–81](ch30.qmd#v2p176)
+- cash, *see* Note circulation (G.B.)
+- cheque payments, volume of, i. [48](../vol1/ch03.qmd#v1p48)
+- Clearing Banks, statistics for, i. [61](../vol1/ch04.qmd#v1p61), [68](../vol1/ch05.qmd#v1p68); ii. [9–10](ch23.qmd#v2p9)
+- Consols, yield of (1791–1928), and wholesale prices, ii. [199–207](ch30.qmd#v2p199)
+- consumption, volume of, ii. [114](ch28.qmd#v2p114)
+- Consumption Index, *see* Prices (G.B.)
+- Currency Act (1925), i. [20](../vol1/ch01.qmd#v1p20)
+- Current and Deposit Accounts, i. [31–3](../vol1/ch02.qmd#v1p31), [39–40](../vol1/ch03.qmd#v1p39); ii. [9–15](ch23.qmd#v2p9)
+- Depression (1891–96), ii. [164–70](ch30.qmd#v2p164)
+- equilibrium, external and internal, choice between, i. [164](../vol1/ch11.qmd#v1p164)
+- Exchange Management (1916–19), i. [19](../vol1/ch01.qmd#v1p19)
+- foreign balance and foreign lending, ii. [185–90](ch30.qmd#v2p185)
+    - investment, relative importance of, ii. [375](ch37.qmd#v2p375) n.
+    - lending, ii. [311](ch36.qmd#v2p311), [312](ch36.qmd#v2p312), [318](ch36.qmd#v2p318), [376](ch37.qmd#v2p376)
+    - 1891–96, i. [340](../vol1/ch21.qmd#v1p340) n.; ii. [168](ch30.qmd#v2p168)
+    - embargo on, ii. [314](ch36.qmd#v2p314)
+    - in nineteenth century, i. [335](../vol1/ch21.qmd#v1p335)
+- Gold Standard, return to, *see* Gold Standard
+- imaginary case (with Australia), i. [348](../vol1/ch21.qmd#v1p348)
+- index of production, ii. [108](ch28.qmd#v2p108)
+- Inflation and Deflation (1920–29), ii. [90](ch26.qmd#v2p90), [91](ch26.qmd#v2p91)
+- interest, rates of, post-war, ii. [355](ch37.qmd#v2p355), [356](ch37.qmd#v2p356)
+- international influence, i. [164](../vol1/ch11.qmd#v1p164)
+    - in nineteenth century, ii. [306](ch36.qmd#v2p306), [308](ch36.qmd#v2p308), [316](ch36.qmd#v2p316)
+- investment, volume of, ii. [113–14](ch28.qmd#v2p113)
+    - foreign, *see* Foreign lending (G.B.)
+- London as a money market, ii. [306–8](ch36.qmd#v2p306), [314–16](ch36.qmd#v2p314), [318](ch36.qmd#v2p318), [330](ch36.qmd#v2p330)
+- monetary position, 1929–30, i. [348](../vol1/ch21.qmd#v1p348) n.
+- Note circulation, active, lack of statistics for, i. [40](../vol1/ch03.qmd#v1p40) n.
+- Great Britain—*continued*
+    - regulation of, ii. [266–7](ch33.qmd#v2p266)
+    - overdraft facilities, i. [42](../vol1/ch03.qmd#v1p42), [236](../vol1/ch14.qmd#v1p236)
+    - prices, and wages in sixteenth and seventeenth centuries, ii. [153–60](ch30.qmd#v2p153)
+    - in 1919–24, ii. [178](ch30.qmd#v2p178)
+    - Consumption, Snyder's, and Wholesale Indexes (1913–1929), i. [62](../vol1/ch04.qmd#v1p62)
+    - of fixed interest and ordinary shares, ii. [84](ch26.qmd#v2p84)
+    - Production Index, composition of, ii. [86–7](ch26.qmd#v2p86)
+    - production, volume of, ii. [106–109](ch28.qmd#v2p106)
+    - reserve-ratio, ii. [55–61](ch25.qmd#v2p55), [69–78](ch25.qmd#v2p69)
+    - saving, corporate, ii. [193](ch30.qmd#v2p193)
+    - volume of, ii. [112](ch28.qmd#v2p112)
+    - short funds held by, ii. [316](ch36.qmd#v2p316)
+    - Slump (1920–21), ii. [115](ch28.qmd#v2p115)
+    - velocity of circulation, *see* Bank deposits (G.B.)
+    - wages, in sixteenth and seventeenth centuries, ii. [153–60](ch30.qmd#v2p153)
+    - 1889–96, ii. [165](ch30.qmd#v2p165)
+    - working capital, ii. [106](ch28.qmd#v2p106), [111](ch28.qmd#v2p111)
+- Greece, reserve against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Haber, Dr., and cranks, ii. [216](ch31.qmd#v2p216) n.
+- Haberler, Dr., on Index-Numbers, i. [56](../vol1/ch04.qmd#v1p56) n., [97](../vol1/ch08.qmd#v1p97) n.
+    - and a general price-level, i. [81](../vol1/ch06.qmd#v1p81) n.
+    - and method of limits, i. [111](../vol1/ch08.qmd#v1p111)
+- Hahn, A., on savings and investment, i. [171](../vol1/ch12.qmd#v1p171) n.
+- Hall, Ray, and American short-loan position, ii. [317](ch36.qmd#v2p317)
+- Hamilton, Prof. E. J., and Spanish treasure, ii. [152–60](ch30.qmd#v2p152), [291](ch35.qmd#v2p291) n.
+- Hannibal, ii. [151](ch30.qmd#v2p151) n.
+- Harvard Bureau of Business Research, ii. [407](ch38.qmd#v2p407)
+- Harvard Economic Society, ii. [407](ch38.qmd#v2p407)
+- Harvests, and working capital, ii. [122–4](ch28.qmd#v2p122)
+    - and the Credit Cycle, ii. [124](ch28.qmd#v2p124) n.
+- Harz, mines of, ii. [151](ch30.qmd#v2p151) n.
+- Hawtrey, R. G., and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186), [188](../vol1/ch13.qmd#v1p188), [193–5](../vol1/ch13.qmd#v1p193)
+    - and stocks in the Credit Cycle, ii. [103](ch28.qmd#v2p103) n., [130–32](ch29.qmd#v2p130), [135](ch29.qmd#v2p135)
+- Hayek, F., and Bank-rate, i. [199](../vol1/ch13.qmd#v1p199)
+    - and "real" rate of interest, i. [197](../vol1/ch13.qmd#v1p197) n.
+    - Hedging", ii. [143](ch29.qmd#v2p143)
+- Heretic monetary reformers, ii. [213](ch31.qmd#v2p213), volume, i. [27–8](../vol1/ch02.qmd#v1p27), [32](../vol1/ch02.qmd#v1p32), [40](../vol1/ch03.qmd#v1p40) n.; ii. [60–61](ch25.qmd#v2p60) 215–23
+- [416]{#v2p416 .pagenum} Herodotus, and first coinage, i. [11](../vol1/ch01.qmd#v1p11)
+    - "Hidden hand", ii. [232](ch32.qmd#v2p232)
+    - Highest Common Factor" method in comparisons of purchasing power, i. [105–9](../vol1/ch08.qmd#v1p105)
+- History, *see* Economic history
+    - "Hoarding" of money, i. [141–4](../vol1/ch10.qmd#v1p141)
+    - conditions for, i. [321–2](../vol1/ch20.qmd#v1p321)
+    - "Hoards": definition, i. [128–9](../vol1/ch09.qmd#v1p128)
+- Hobson, J. A., on savings and investment, i. [178](../vol1/ch12.qmd#v1p178)
+- Holden, Sir E., and reserve-ratio of Midland Bank, ii. [57](ch25.qmd#v2p57) n.
+- Holland, reserves against Note-Issue, ii. [267](ch33.qmd#v2p267)
+    - gold holdings, ii. [271](ch33.qmd#v2p271)
+- Holland-Martin, R., and bank clearings, ii. [41](ch24.qmd#v2p41)
+- Holtrop, Dr., and velocity of circulation, ii. [20](ch24.qmd#v2p20) n., [23](ch24.qmd#v2p23), [25](ch24.qmd#v2p25) n.
+- Home investment, *see* Investment
+    - saving, *see* Saving
+- Home-trade goods: definition, i. [358](../vol1/ch21.qmd#v1p358)
+- Houses, investment in, ii. [98](ch27.qmd#v2p98)
+- Hudson's Bay Company, ii. [157](ch30.qmd#v2p157)
+- Hull, G. H., and Trade Cycle, ii. [99](ch27.qmd#v2p99) n., [100](ch27.qmd#v2p100)
+- Index-Numbers—*continued*
+- U.S. Bureau of Labour, i. [67](../vol1/ch05.qmd#v1p67)
+- India, currency in 1890, ii. [168](ch30.qmd#v2p168)
+- and Exchange difficulties, ii. [309](ch36.qmd#v2p309)
+- and Exchange Management, i. [19](../vol1/ch01.qmd#v1p19)
+    - Standard, i. [18](../vol1/ch01.qmd#v1p18), [276–7](../vol1/ch18.qmd#v1p276)
+- velocity of circulation in, ii. [21](ch24.qmd#v2p21)
+- Indian Currency Commission (1926), ii. [13](ch23.qmd#v2p13) n.
+- Indian Currency Committee (1898), i. [191](../vol1/ch13.qmd#v1p191)
+- "Induced" changes in earnings, i. [168](../vol1/ch11.qmd#v1p168)
+- "Induced lacking", i. [172](../vol1/ch12.qmd#v1p172) n., [299–300](../vol1/ch19.qmd#v1p299)
+- Industrial circulation, i. [47](../vol1/ch03.qmd#v1p47), [243–8](../vol1/ch15.qmd#v1p243)
+- Inflation, Capital, i. [155](../vol1/ch11.qmd#v1p155)
+    - and reserve requirements, ii. [14–16](ch23.qmd#v2p14)
+- Commodity, i. [155](../vol1/ch11.qmd#v1p155)
+- and cranks, ii. [217–18](ch31.qmd#v2p217)
+- and Deflation, i. [155–6](../vol1/ch11.qmd#v1p155), [274](../vol1/ch17.qmd#v1p274), [277](../vol1/ch18.qmd#v1p277)
+- Income, i. [155](../vol1/ch11.qmd#v1p155), [277](../vol1/ch18.qmd#v1p277)
+    - uses in war, ii. [173](ch30.qmd#v2p173)
+- Profit, i. [155](../vol1/ch11.qmd#v1p155), [277](../vol1/ch18.qmd#v1p277); ii. [220](ch31.qmd#v2p220)
+    - advantages and disadvantages, ii. [162–3](ch30.qmd#v2p162)
+    - incidence of, i. [298–302](../vol1/ch19.qmd#v1p298), [316](../vol1/ch20.qmd#v1p316)
+    - justification" of, i. [293–8](../vol1/ch19.qmd#v1p293)
+    - literature and, ii. [154](ch30.qmd#v2p154) n.
+    - in war, ii. [172–6](ch30.qmd#v2p172)
+- Ingalls, W. R., and working capital, ii. [105](ch28.qmd#v2p105) n., [111](ch28.qmd#v2p111) n.
+- Instrumental goods: definition, i. [129](../vol1/ch09.qmd#v1p129)
+- Hume, Joseph, and Bank-rate, i. [195](../vol1/ch13.qmd#v1p195)
+- Hungary, reserve against Note-Issue, ii. [269–70](ch33.qmd#v2p269)
+- Imports and Exports, relative variation in boom and slump, ii. [119–20](ch28.qmd#v2p119)
+    - See Terms of Trade
+- Incan booty, ii. [152](ch30.qmd#v2p152), [291](ch35.qmd#v2p291)
+- Income: definition, i. [123](../vol1/ch09.qmd#v1p123)
+- Income Deflation, difficulty of, ii. [184](ch30.qmd#v2p184)
+- Income deposits: definition, i. [35](../vol1/ch03.qmd#v1p35)
+    - in Great Britain, ii. [28–9](ch24.qmd#v2p28)
+    - in U.S.A., ii. [35–9](ch24.qmd#v2p35)
+    - velocity of, i. [44–6](../vol1/ch03.qmd#v1p44); ii. [23–30](ch24.qmd#v2p23)
+- Income Inflation, *see* Inflation
+- Index-Numbers: definition, i. [53](../vol1/ch04.qmd#v1p53)
+    - classification of, i. [53–120](../vol1/ch04.qmd#v1p53)
+    - Consumption, i. [57–63](../vol1/ch04.qmd#v1p57)
+    - Cost-of-Living, i. [57–8](../vol1/ch04.qmd#v1p57), [64](../vol1/ch04.qmd#v1p64) n.
+    - Earnings, i. [63–4](../vol1/ch04.qmd#v1p63)
+    - International, i. [69](../vol1/ch05.qmd#v1p69)
+    - Wages, i. [64](../vol1/ch04.qmd#v1p64)
+    - Wholesale, i. [57–61](../vol1/ch04.qmd#v1p57), [66–9](../vol1/ch05.qmd#v1p66)
+    - Bowley's, i. [61](../vol1/ch04.qmd#v1p61)
+    - Economist's, i. [59](../vol1/ch04.qmd#v1p59), [67](../vol1/ch05.qmd#v1p67), [75](../vol1/ch05.qmd#v1p75)
+    - Jevons', i. [67](../vol1/ch05.qmd#v1p67)
+    - Mitchell's, i. [62](../vol1/ch04.qmd#v1p62)
+    - Sauerbeck's, i. [67](../vol1/ch05.qmd#v1p67), [75](../vol1/ch05.qmd#v1p75)
+    - Snyder's, i. [58–61](../vol1/ch04.qmd#v1p58)
+- Interest, rate, Bank, bond and market, i. [201](../vol1/ch13.qmd#v1p201)
+- on Consols, ii. [199](ch30.qmd#v2p199)
+- discount rate of, and Bank-rate, ii. [228](ch32.qmd#v2p228), [235–7](ch32.qmd#v2p235), [244–50](ch32.qmd#v2p244)
+    - and output, i. [211](../vol1/ch13.qmd#v1p211)
+    - and wholesale price-level, ii. [231](ch32.qmd#v2p231)
+- rate, future of, ii. [207–8](ch30.qmd#v2p207), [378–81](ch37.qmd#v2p378), [384](ch37.qmd#v2p384), [385](ch37.qmd#v2p385)
+    - long- and short-term, ii. [352](ch37.qmd#v2p352) f., 384, 385
+    - "natural" and market, i. [155](../vol1/ch11.qmd#v1p155); ii. [206–7](ch30.qmd#v2p206)
+    - in post-war period, ii. [378–81](ch37.qmd#v2p378), [384](ch37.qmd#v2p384), [385](ch37.qmd#v2p385)
+    - "real", i. [197](../vol1/ch13.qmd#v1p197) n.
+- rates in 1930, ii. [189–90](ch30.qmd#v2p189), [378–81](ch37.qmd#v2p378)
+- International Bank, *see* Supernational Bank
+- International: equilibrium, *see* Equilibrium, external
+- dominance of one country, i. [164](../vol1/ch11.qmd#v1p164)
+- Lending, *see* Foreign Lending
+    - Soetbeer's, i. [67](../vol1/ch05.qmd#v1p67)
+- money markets, ii. [315–19](ch36.qmd#v2p315), [330](ch36.qmd#v2p330)
+- [417]{#v2p417 .pagenum} International—*continued*
+    - rate of interest, i. [331](../vol1/ch21.qmd#v1p331)
+- Kemmerer, Prof., and Quantity Equation, i. [233](../vol1/ch14.qmd#v1p233) n. Standard, i. [69–75](../vol1/ch05.qmd#v1p69); ii. [302](ch36.qmd#v2p302) f., 332 f., Keynes, J. M., changes in value of 337
+    - *See also* Gold Standard
+- International Labour Office, ii. 408
+- Investment: definition, i. [130](../vol1/ch09.qmd#v1p130)
+    - control of, by Banking System, i. [279](../vol1/ch18.qmd#v1p279); ii. [339](ch37.qmd#v2p339) f.
+    - current, effect of security prices on, i. [249–56](../vol1/ch15.qmd#v1p249)
+    - value of, i. [128](../vol1/ch09.qmd#v1p128)
+    - effect of rate of interest on, i. [201–9](../vol1/ch13.qmd#v1p201)
+    - foreign: definition, i. [132](../vol1/ch09.qmd#v1p132)
+- Investment-goods: definition, i. [130](../vol1/ch09.qmd#v1p130)
+    - and Capital-goods, i. [130](../vol1/ch09.qmd#v1p130), [201](../vol1/ch13.qmd#v1p201)
+    - price-level of, i. [135–7](../vol1/ch10.qmd#v1p135), [139–46](../vol1/ch10.qmd#v1p139), [180](../vol1/ch12.qmd#v1p180), [202–9](../vol1/ch13.qmd#v1p202), [253](../vol1/ch15.qmd#v1p253)
+- Investment, Home: definition, i. [132](../vol1/ch09.qmd#v1p132) "adjusted" cost of, i. [162](../vol1/ch11.qmd#v1p162)
+    - stimulation of, ii. [187](ch30.qmd#v2p187)
+    - rate of: definition, i. [126](../vol1/ch09.qmd#v1p126)
+    - fluctuations in, i. [280](../vol1/ch18.qmd#v1p280); ii. [95–147](ch27.qmd#v2p95)
+    - total: definition, i. [132](../vol1/ch09.qmd#v1p132)
+    - methods of increasing, ii. [376](ch37.qmd#v2p376), [37](ch24.qmd#v2p37)
+    - *See also* Savings
+- Investments of a Central Bank: definition, ii. [226](ch32.qmd#v2p226)
+- Iron, use of, for money, ii. [289](ch35.qmd#v2p289)
+- Isle of Man, legal maximum rate of interest in, i. [186](../vol1/ch13.qmd#v1p186)
+- Issue Houses, policy of, i. [204](../vol1/ch13.qmd#v1p204); ii. [368](ch37.qmd#v2p368)
+- Italy, reserves against Note-Issue, ii. [269–70](ch33.qmd#v2p269) 151 n.
+- Jacob and gold in ancient world, ii.
+- James II., vacation of throne after flight of, Edgeworth on, i. [63](../vol1/ch04.qmd#v1p63) n.
+- Japan, and Exchange Management, i. [19](../vol1/ch01.qmd#v1p19)
+    - regulation of Note-Issue, ii. [266](ch33.qmd#v2p266), [270](ch33.qmd#v2p270)
+- Java, gold holdings, ii. [271](ch33.qmd#v2p271)
+- Jevons, Index-Number of, i. [67](../vol1/ch05.qmd#v1p67)
+    - and Index-Numbers, i. [55](../vol1/ch04.qmd#v1p55) n.
+    - on a general price-level, i. [80–88](../vol1/ch06.qmd#v1p80)
+- Johannsen, N., ii. [100](ch27.qmd#v2p100)
+- Joint-Stock institutions, and corporate saving, ii. [194](ch30.qmd#v2p194)
+    - and period of inertia, ii. [183](ch30.qmd#v2p183)
+- Jones, Ernest, and the love of gold, ii. [290](ch35.qmd#v2p290)
+- Keilhau, Dr., and Purchasing Power Parity, i. [74](../vol1/ch05.qmd#v1p74) n. money, i 93 n.
+    - and Exchange Standards, i. [18](../vol1/ch01.qmd#v1p18)
+    - and " flight from a currency, ii. [47](ch24.qmd#v2p47) n.
+    - and forward exchanges, ii. [323](ch36.qmd#v2p323) n., [333](ch36.qmd#v2p333) n.
+    - and a general price-level, i. [81](../vol1/ch06.qmd#v1p81) n.
+    - and gold points, ii. [325](ch36.qmd#v2p325) n.
+    - and the gold standard, ii. [293](ch35.qmd#v2p293)
+    - and incommensurability of variable attributes, i. [99](../vol1/ch08.qmd#v1p99) n.
+    - and Indian currency, ii. [277](ch33.qmd#v2p277)
+    - and Indian gold points, ii. [323](ch36.qmd#v2p323) n.
+    - and international standard, ii. [301](ch35.qmd#v2p301)
+    - and Purchasing Power Parity, i. [73](../vol1/ch05.qmd#v1p73) n.
+    - and "Real Balances" Equation, i. [222](../vol1/ch14.qmd#v1p222)
+    - and relative price changes, i. [69](../vol1/ch05.qmd#v1p69) n.
+    - and stocks, ii. [133](ch29.qmd#v2p133)
+    - and Terms of Trade Index, i. [72](../vol1/ch05.qmd#v1p72) n.
+    - and Transfer Problem, i. [330](../vol1/ch21.qmd#v1p330)
+- King, W. I., and volume of retail trade in U.S.A., ii. [111](ch28.qmd#v2p111)
+- Kitchin, J., gold statistics of, ii. [294](ch35.qmd#v2p294), [296](ch35.qmd#v2p296)
+- Knapp and chartalism, i. [4](../vol1/ch01.qmd#v1p4), [6](../vol1/ch01.qmd#v1p6) n.
+- Labour Power of Money, i. [63](../vol1/ch04.qmd#v1p63)
+    - "Lacking, automatic", i. [172](../vol1/ch12.qmd#v1p172) n., [175](../vol1/ch12.qmd#v1p175)
+    - "imposed", i. [294](../vol1/ch19.qmd#v1p294)
+    - "induced", i. [172](../vol1/ch12.qmd#v1p172) n., [299–300](../vol1/ch19.qmd#v1p299)
+    - spontaneous", i. [172](../vol1/ch12.qmd#v1p172) n.
+- Laissez-faire and foreign investment, ii. [188](ch30.qmd#v2p188), [307](ch36.qmd#v2p307) f., 312, 335
+- Laplanders and Hottentots, comparisons of satisfactions of, i. [104](../vol1/ch08.qmd#v1p104) 269
+- Latvia, reserve against Note-Issue, ii.
+- Laurium, silver mines of, ii. [150](ch30.qmd#v2p150)
+- Law, John, and paper money, i. [15](../vol1/ch01.qmd#v1p15)
+- Lawrence, Prof. J. S., and coefficient of ultimate expansion, ii. [51](ch25.qmd#v2p51) n.
+    - and Stabilization of Prices, ii. [244](ch32.qmd#v2p244), [247](ch32.qmd#v2p247) n., [248–9](ch32.qmd#v2p248)
+- Leaf, Dr. W., and "creation" of deposits, i. [25](../vol1/ch02.qmd#v1p25)
+    - and current and deposit accounts, i. [39](../vol1/ch03.qmd#v1p39) n.
+    - and published reserves, ii. [57](ch25.qmd#v2p57)
+    - and reserve-ratio, ii. [70](ch25.qmd#v2p70)
+- League of Nations and Research, ii. 408
+    - VOL. II 2E
+- [418]{#v2p418 .pagenum} Lending, foreign: definition, i. [131](../vol1/ch09.qmd#v1p131)
+    - See Foreign Lending
+- Levant Company, ii. [157](ch30.qmd#v2p157)
+- Lexis and "sub-normal dispersion", i. [86](../vol1/ch06.qmd#v1p86)
+- Limits, Method of, in comparisons of purchasing power, i. [109–111](../vol1/ch08.qmd#v1p109)
+- Liquid Capital: definition, i. [128](../vol1/ch09.qmd#v1p128)
+    - fluctuations of investment in, ii. [130–47](ch29.qmd#v2p130)
+    - "Liquid" output: definition, i. [127](../vol1/ch09.qmd#v1p127)
+- Liquidity of bank assets, ii. [67](ch25.qmd#v2p67)
+- Liverpool, Bank of, ii. [68](ch25.qmd#v2p68) n.
+- Lloyds Bank, ii. [8](ch23.qmd#v2p8) n., [9](ch23.qmd#v2p9), [58](ch25.qmd#v2p58), [68](ch25.qmd#v2p68) n., [245](ch32.qmd#v2p245) n.
+- Loan Capital: definition, i. [130](../vol1/ch09.qmd#v1p130), [132](../vol1/ch09.qmd#v1p132) n.
+- Local Standard, advantages of, i. [356–63](../vol1/ch21.qmd#v1p356)
+- Locke, and origin of Quantity Equation, i. [229](../vol1/ch14.qmd#v1p229), [230](../vol1/ch14.qmd#v1p230) n.
+    - and reform of currency, ii. [151](ch30.qmd#v2p151) n.
+    - and value of money, i. [109](../vol1/ch08.qmd#v1p109) n.
+- London and County Bank, ii. [69](ch25.qmd#v2p69) n.
+- London Joint-Stock Bank, ii. [69](ch25.qmd#v2p69) n.
+- London and Western Bank, ii. [69](ch25.qmd#v2p69) n.
+- Long-term rate of interest, ii. [352](ch37.qmd#v2p352) f.
+- Losses, *see* Profits
+- Lydia and coinage, i. [11–12](../vol1/ch01.qmd#v1p11)
+- Managed Money: definition, i. [15](../vol1/ch01.qmd#v1p15)
+- Management, problem of, ii. [211](ch31.qmd#v2p211) f.
+    - "Management" in nineteenth century, ii. [205](ch30.qmd#v2p205)
+- March, Lucien, i. [81](../vol1/ch06.qmd#v1p81) n.
+- Maria Theresa Dollar, i. [14](../vol1/ch01.qmd#v1p14)
+- Market-rate: definition, i. [201](../vol1/ch13.qmd#v1p201)
+- Marshall, Alfred, and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186), [188](../vol1/ch13.qmd#v1p188), [191–3](../vol1/ch13.qmd#v1p191), [192](../vol1/ch13.qmd#v1p192) n., [196](../vol1/ch13.qmd#v1p196)
+    - and "Cambridge" equation, i. [229](../vol1/ch14.qmd#v1p229)
+    - and Chain Method of Index-Numbers, i. [116](../vol1/ch08.qmd#v1p116)
+    - and circulating capital", ii.
+- Mexico, spoils from, ii. [152](ch30.qmd#v2p152)
+- Meyer, E., and reserves of the Persian Empire, ii. [291](ch35.qmd#v2p291) n.
+- Middle Ages, stagnation of, ii. [151](ch30.qmd#v2p151)
+- Midland Bank, ii. [9](ch23.qmd#v2p9), [68](ch25.qmd#v2p68) n.
+    - monthly balance-sheets, ii. [56](ch25.qmd#v2p56) n.
+    - reserve-ratio of, ii. [57](ch25.qmd#v2p57) n., [58–61](ch25.qmd#v2p58), [66](ch25.qmd#v2p66), [73–4](ch25.qmd#v2p73)
+- Mill, J. S., and circulating capital, ii. [128](ch28.qmd#v2p128) n.
+    - and velocity of circulation, ii. [24](ch24.qmd#v2p24)
+    - and Wages Fund doctrine, ii. [129](ch28.qmd#v2p129)
+- Miller, Dr., on Gold Standard, ii. [305](ch36.qmd#v2p305)
+    - on impressionism, ii. [407](ch38.qmd#v2p407)
+- Mills, F. C., relative price fluctuations, ii. [137](ch29.qmd#v2p137) n., [141](ch29.qmd#v2p141) n.
+- Ministry of Labour and research, ii. 408
+- Mises, Ludwig, and savings and investment, i. [171](../vol1/ch12.qmd#v1p171), [171](../vol1/ch12.qmd#v1p171) n.
+    - and Bank-rate, i. [199](../vol1/ch13.qmd#v1p199)
+- Mitchell, Wesley, and Cash Deposits in U.S.A., i. [32](../vol1/ch02.qmd#v1p32) n.; ii. [36](ch24.qmd#v2p36) n., [37](ch24.qmd#v2p37)
+    - and fixed capital, ii. [99](ch27.qmd#v2p99)
+    - and fluctuations, amplitude of, ii. [110](ch28.qmd#v2p110) 128 n.
+    - and "crossing the weights", i. [114](../vol1/ch08.qmd#v1p114)
+    - and economic thought, ii. [406](ch38.qmd#v2p406)
+    - and a general price-level, i. [54](../vol1/ch04.qmd#v1p54) n., [81](../vol1/ch06.qmd#v1p81) n.
+    - and value of money, i. [109](../vol1/ch08.qmd#v1p109) n.
+    - and Wages Fund doctrine, ii. [128](ch28.qmd#v2p128) n., [129](ch28.qmd#v2p129)
+    - and Wholesale Standard, i. [61](../vol1/ch04.qmd#v1p61) n.
+- Maxwell, Floyd, and index of production for U.S.A., ii. [108](ch28.qmd#v2p108)
+- Member Banks, i. [9](../vol1/ch01.qmd#v1p9)
+    - competition between, ii. [284](ch34.qmd#v2p284)
+    - and a a general price-level, i. [81](../vol1/ch06.qmd#v1p81)
+    - and Index-Numbers, i. [56](../vol1/ch04.qmd#v1p56) n., [62](../vol1/ch04.qmd#v1p62)
+    - on Schumpeter, etc., ii. [100](ch27.qmd#v2p100)
+    - and working capital, ii. [113](ch28.qmd#v2p113) n.
+- Money, of Account, i. [3](../vol1/ch01.qmd#v1p3)
+    - analysis of, i. [34–49](../vol1/ch03.qmd#v1p34)
+    - Bank, i. [6](../vol1/ch01.qmd#v1p6) Member, and Central Bank, i. [10](../vol1/ch01.qmd#v1p10)
+    - Chartalist, i. [5–6](../vol1/ch01.qmd#v1p5)
+    - Commodity, i. [7](../vol1/ch01.qmd#v1p7)
+    - Current, i. [9](../vol1/ch01.qmd#v1p9)
+    - Fiat, i. [7](../vol1/ch01.qmd#v1p7)
+    - Managed, i. [8](../vol1/ch01.qmd#v1p8)
+    - Proper, i. [3](../vol1/ch01.qmd#v1p3), [6](../vol1/ch01.qmd#v1p6)
+    - Representative, i. [6](../vol1/ch01.qmd#v1p6)
+    - State, i. [5–6](../vol1/ch01.qmd#v1p5)
+    - effect of changes in supply of, i. [262–75](../vol1/ch17.qmd#v1p262)
+    - in history, i. [11–22](../vol1/ch01.qmd#v1p11)
+- Moors and Spanish mines, ii. [151](ch30.qmd#v2p151) n.
+- Morgan, Messrs. J. P., ii. [311](ch36.qmd#v2p311)
+- Moriscos, expulsion of, ii. [155](ch30.qmd#v2p155) n.
+- Mourne, Baron Charles, and velocity of circulation, ii. [80](ch26.qmd#v2p80) n.
+- Mycenaeans and gold, ii. [289](ch35.qmd#v2p289)
+- National Bank, ii. [58](ch25.qmd#v2p58) n., [68](ch25.qmd#v2p68) n.
+- National Bureau of Economic Research, ii. [407](ch38.qmd#v2p407)
+    - control of, ii. [225–61](ch32.qmd#v2p225)
+- National Provincial Bank, ii. [68](ch25.qmd#v2p68) n.
+    - [419]{#v2p419 .pagenum} "Natural" rate of interest: definition, i. [155](../vol1/ch11.qmd#v1p155), [197](../vol1/ch13.qmd#v1p197)
+    - effect of change in Bank-rate on, i. [212](../vol1/ch13.qmd#v1p212)
+    - effect of losses on, i. [207](../vol1/ch13.qmd#v1p207)
+    - and market-rate, ii. [206–7](ch30.qmd#v2p206)
+- Neisser, Hans, and Bank-rate, i. [199](../vol1/ch13.qmd#v1p199)
+- Newcomb, Simon, and Quantity Equation, i. [232](../vol1/ch14.qmd#v1p232) n.
+- Newton, and reform of currency, ii. [151](ch30.qmd#v2p151) n.
+    - wealth of, ii. [154](ch30.qmd#v2p154) n.
+- Non-available output: definition, i. [127](../vol1/ch09.qmd#v1p127)
+- Non-monetary economy, conditions in, i. [197](../vol1/ch13.qmd#v1p197)
+- Non-monetary influences in Credit Cycle, i. [287](../vol1/ch18.qmd#v1p287), [302](../vol1/ch19.qmd#v1p302); ii. [96](ch27.qmd#v2p96), [351](ch37.qmd#v2p351)
+- Norman, Montagu, ii. [389](ch38.qmd#v2p389)
+- Norway, regulation of Note-Issue, ii. [266](ch33.qmd#v2p266)
+- Note-Issue, and Income Deposits, i. [40](../vol1/ch03.qmd#v1p40)
+    - regulation of, ii. [263–78](ch33.qmd#v2p263)
+    - reserves against, in various countries, ii. [267](ch33.qmd#v2p267)
+    - right principles of regulations of, ii. [272–8](ch33.qmd#v2p272)
+    - as a source of revenue, ii. [71](ch25.qmd#v2p71)
+- Ohlin, Prof., and Transfer Problem, i. [330](../vol1/ch21.qmd#v1p330), [340–41](../vol1/ch21.qmd#v1p340)
+- Olivier, M., and Index-Numbers, i. [56](../vol1/ch04.qmd#v1p56) n., [84](../vol1/ch06.qmd#v1p84) n., [86](../vol1/ch06.qmd#v1p86) n.
+- Open-market policy, ii. [226](ch32.qmd#v2p226), [229–33](ch32.qmd#v2p229), [250–60](ch32.qmd#v2p250), [369–73](ch37.qmd#v2p369)
+- Ordinary shares, price of, in Great Britain, ii. [84](ch26.qmd#v2p84)
+- Output: definition, i. [127](../vol1/ch09.qmd#v1p127) n., [131](../vol1/ch09.qmd#v1p131)
+    - restrictions of, ii. [142](ch29.qmd#v2p142)
+- Overdrafts, a substitute for cash, i. [41–3](../vol1/ch03.qmd#v1p41)
+    - facilities, ii. [35](ch24.qmd#v2p35)
+    - and banking statistics, i. [236](../vol1/ch14.qmd#v1p236)
+- Over-investment, ii. [100](ch27.qmd#v2p100)
+- Over-saving", theory of, i. [178–9](../vol1/ch12.qmd#v1p178)
+- Overstone, Lord, and Bank-rate, i. [187](../vol1/ch13.qmd#v1p187)
+- Paper Standard, i. [357–63](../vol1/ch21.qmd#v1p357)
+- Peake, E. G., on long and short interest rates, ii. [201](ch30.qmd#v2p201), [356](ch37.qmd#v2p356) n.
+- Pearson, F. A., i. [69](../vol1/ch05.qmd#v1p69) n.
+- Pease, Beaumont, and earnings of Lloyds Bank, ii. [245](ch32.qmd#v2p245) n.
+    - "Pegging" of British exchange during war, i. [19](../vol1/ch01.qmd#v1p19)
+- Persia, bank reserves of, ii. [150](ch30.qmd#v2p150)
+    - and bimetallism, ii. [289](ch35.qmd#v2p289)
+- Persons, Prof., and Index-Numbers, i. [119](../vol1/ch08.qmd#v1p119) n.
+- Peru, booty from, ii. [152](ch30.qmd#v2p152), [291](ch35.qmd#v2p291)
+    - reserves against Note-Issue in, ii. [269](ch33.qmd#v2p269)
+- Petty, Sir William, and origin of the Quantity Equation, i. [229](../vol1/ch14.qmd#v1p229), [230](../vol1/ch14.qmd#v1p230) n.
+    - and velocity of circulation, ii. [25](ch24.qmd#v2p25) n.
+- Phillips, Prof. C. A., and bank deposits, i. [25](../vol1/ch02.qmd#v1p25) n.; ii. [248](ch32.qmd#v2p248), [248](ch32.qmd#v2p248) n., [249](ch32.qmd#v2p249)
+    - and "primary" and "derivative deposits ", i. [24](../vol1/ch02.qmd#v1p24) n.
+- Phipps, Sir W., ii. [151](ch30.qmd#v2p151), [151](ch30.qmd#v2p151) n.
+- Pigou, Prof. A. C., and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186), [188](../vol1/ch13.qmd#v1p188), [199](../vol1/ch13.qmd#v1p199)
+    - and Cambridge equation, i. [229–32](../vol1/ch14.qmd#v1p229)
+    - and Index-Numbers, i. [56](../vol1/ch04.qmd#v1p56) n., [111](../vol1/ch08.qmd#v1p111)
+    - and the National Dividend, i. [130](../vol1/ch09.qmd#v1p130)
+    - and reserve-ratios, ii. [53](ch25.qmd#v2p53)
+    - and velocity of circulation, ii. [21](ch24.qmd#v2p21) n., [24–5](ch24.qmd#v2p24)
+- Pizarro, ii. [152](ch30.qmd#v2p152), [291](ch35.qmd#v2p291)
+- Poland, reserves against Note-Issue in, ii. [267](ch33.qmd#v2p267), [269](ch33.qmd#v2p269)
+- Polybius and gold mines, ii. [151](ch30.qmd#v2p151) n.
+- Polynesia, stone money of, i. [14](../vol1/ch01.qmd#v1p14)
+- Pope, Alexander, on Shakespeare, ii. [154](ch30.qmd#v2p154) n.
+- Potosi, mines of, ii. [152](ch30.qmd#v2p152)
+- Price fluctuations and "carrying " cost, ii. [140–42](ch29.qmd#v2p140)
+- Price-level: definition, i. [53](../vol1/ch04.qmd#v1p53)
+    - general, existence of, i. [79–88](../vol1/ch06.qmd#v1p79)
+    - permanent alteration of, i. [210](../vol1/ch13.qmd#v1p210)
+    - and quantity of money, i. [146–150](../vol1/ch10.qmd#v1p146)
+    - stable, desirability of, i. [169–70](../vol1/ch11.qmd#v1p169), [293–8](../vol1/ch19.qmd#v1p293); ii. [163](ch30.qmd#v2p163) "unsheltered", i. [70](../vol1/ch05.qmd#v1p70)
+    - -levels, diffusion of, i. [89–94](../vol1/ch07.qmd#v1p89)
+    - secondary, plurality of, i. [65–75](../vol1/ch05.qmd#v1p65)
+    - *See also* Index-Numbers
+- Privateering, ii. [156](ch30.qmd#v2p156) n.
+- Production, Indexes of, ii. [86–8](ch26.qmd#v2p86)
+    - fluctuations in, ii. [108–11](ch28.qmd#v2p108)
+    - volume of: definition, ii. [119](ch28.qmd#v2p119)
+- Profiteering, i. [172](../vol1/ch12.qmd#v1p172) n.
+- Profit Inflation, *see* Inflation, Profit
+- Profits: definition, i. [123–5](../vol1/ch09.qmd#v1p123)
+    - characteristics of, i. [137–40](../vol1/ch10.qmd#v1p137), [156](../vol1/ch11.qmd#v1p156)
+    - earned at expense of consumer, i. [301](../vol1/ch19.qmd#v1p301), [313](../vol1/ch20.qmd#v1p313), [316](../vol1/ch20.qmd#v1p316)
+    - effect on Industrial Circulation, i. [246–7](../vol1/ch15.qmd#v1p246) i. [172–5](../vol1/ch12.qmd#v1p172), [229](../vol1/ch14.qmd#v1p229)
+    - exclusion from income and saving,
+    - VOL. II 2E2
+- [420]{#v2p420 .pagenum} Profits—*continued*
+    - expenditure of, on consumption, i. [318–19](../vol1/ch20.qmd#v1p318)
+    - relation to quantity of money, i. [147–8](../vol1/ch10.qmd#v1p147)
+    - Psychological" poverty, ii. [197](ch30.qmd#v2p197)
+- Purchasing Power of Money: definition, i. [53–4](../vol1/ch04.qmd#v1p53)
+    - comparisons of, i. [95–120](../vol1/ch08.qmd#v1p95)
+    - meaning of, i. [95–9](../vol1/ch08.qmd#v1p95)
+    - Methods of, Chain, i. [116–19](../vol1/ch08.qmd#v1p116) Crossing the Formulae, i. [111–115](../vol1/ch08.qmd#v1p111)
+- Real efficiency earnings and terms of trade, i. [334](../vol1/ch21.qmd#v1p334)
+    - "Real" rate of interest, i. [197](../vol1/ch13.qmd#v1p197) n.
+- Reichsbank, *see* under Germany
+- Reichsbank, Report of Commissioner of, ii. [66](ch25.qmd#v2p66) n.
+- Relative earnings, disturbance of, i. [271](../vol1/ch17.qmd#v1p271)
+- Reparations, *see* Transfer Problem
+- Representative Money, ii. [292](ch35.qmd#v2p292)
+- Reserves, Bank, Central, regulation of, ii. [263–78](ch33.qmd#v2p263)
+    - right principles of, ii. [272–8](ch33.qmd#v2p272)
+    - constitution of, ii. [75–6](ch25.qmd#v2p75)
+    - gold, of Bank of England, ii. [277](ch33.qmd#v2p277)
+    - of various countries, ii. [271](ch33.qmd#v2p271)
+    - of Member Banks, control of, by Central Bank, ii. [225–62](ch32.qmd#v2p225)
+    - against Note-Issue, ii. [265–71](ch33.qmd#v2p265)
+    - ratio to deposits, i. [28](../vol1/ch02.qmd#v1p28); ii. [13](ch23.qmd#v2p13), [16–17](ch23.qmd#v2p16), [49–66](ch25.qmd#v2p49)
+    - in Continental countries, ii. [64–5](ch25.qmd#v2p64), [233](ch32.qmd#v2p233)
+    - in Great Britain, ii. [55–60](ch25.qmd#v2p55)
+    - in United States, ii. [61–4](ch25.qmd#v2p61)
+    - variation of, as a method of price control, ii. [260–61](ch32.qmd#v2p260)
+- Reserves of companies and corporate saving, ii. [194](ch30.qmd#v2p194)
+- Restriction of output, ii. [141–2](ch29.qmd#v2p141)
+- Rhodesia, copper in, ii. [150](ch30.qmd#v2p150)
+- Ricardo, and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186)
+    - and "circulating capital", ii. [128](ch28.qmd#v2p128) n.
+    - and gold movements, i. [329–31](../vol1/ch21.qmd#v1p329)
+    - ingot proposals of, i. [16](../vol1/ch01.qmd#v1p16), [20](../vol1/ch01.qmd#v1p20)
+    - and value of money, i. [109](../vol1/ch08.qmd#v1p109) n.
+- Richards, R. D., and origins of English banking, i. [23](../vol1/ch02.qmd#v1p23) n.
+- Riefler, W. W., ii. [243](ch32.qmd#v2p243), [353–6](ch37.qmd#v2p353), [357](ch37.qmd#v2p357) n., [368](ch37.qmd#v2p368) n.
+- Robertson, D. H., and "abortive" saving, i. [174](../vol1/ch12.qmd#v1p174)
+    - and "automatic lacking", i. [172](../vol1/ch12.qmd#v1p172) n., [175](../vol1/ch12.qmd#v1p175) Crossing the Weights, i. [114](../vol1/ch08.qmd#v1p114) Direct, i. [100–102](../vol1/ch08.qmd#v1p100) Equivalent Substitution, i. [102–5](../vol1/ch08.qmd#v1p102) Highest Common Factor, i. [105–9](../vol1/ch08.qmd#v1p105) Limits, i. [109–11](../vol1/ch08.qmd#v1p109)
+    - as Consumption Standard, i. [56–63](../vol1/ch04.qmd#v1p56), [66](../vol1/ch05.qmd#v1p66); ii. [337](ch36.qmd#v2p337), [391](ch38.qmd#v2p391)
+    - and distinction from price-level of whole output, i. [264](../vol1/ch17.qmd#v1p264) n., [268](../vol1/ch17.qmd#v1p268)
+    - for Great Britain (1913–29), i. [62](../vol1/ch04.qmd#v1p62)
+    - and standard of value, ii. [337](ch36.qmd#v2p337)
+    - for U.S.A. (1875–1926), i. [60](../vol1/ch04.qmd#v1p60)
+    - *See also* Index-Numbers and Price-Level
+- Purchasing Power Parity theory, i. [72](../vol1/ch05.qmd#v1p72), [89](../vol1/ch07.qmd#v1p89), [336](../vol1/ch21.qmd#v1p336)
+- Quantity of money, causes governing the, ii. [49–52](ch25.qmd#v2p49)
+    - and the price-level, i. [146–50](../vol1/ch10.qmd#v1p146), [220](../vol1/ch13.qmd#v1p220); ii. [4–5](ch22.qmd#v2p4)
+    - relation to Bank-rate, i. [216–20](../vol1/ch13.qmd#v1p216)
+- Quantity Theory of Money, i. [133](../vol1/ch10.qmd#v1p133), [138](../vol1/ch10.qmd#v1p138), [146–55](../vol1/ch10.qmd#v1p146); ii. [5](ch22.qmd#v2p5), [49](ch25.qmd#v2p49), [164](ch30.qmd#v2p164), [171](ch30.qmd#v2p171), [175–6](ch30.qmd#v2p175), [345](ch37.qmd#v2p345)
+    - effect of crude versions on Central Banks, ii. [370](ch37.qmd#v2p370)
+- Quantity Equations, various forms of, i. [76](../vol1/ch06.qmd#v1p76), [222–40](../vol1/ch14.qmd#v1p222)
+- Rate of Interest, *see* Interest
+- Rates of Exchange, *see* Exchange
+- rates
+- Ratio of reserves, *see* Reserves,
+- ratio
+- Rationalisation, ii. [186](ch30.qmd#v2p186)
+- Rationing of bank loans, i. [212](../vol1/ch13.qmd#v1p212), [263](../vol1/ch17.qmd#v1p263); ii. [364](ch37.qmd#v2p364) f.
+    - "Real Balances" Quantity Equation, i. [222–9](../vol1/ch14.qmd#v1p222)
+- Real earnings and money earnings and terms of trade, i. [334](../vol1/ch21.qmd#v1p334),
+    - and Credit Cycle, advantages of, i. [293–300](../vol1/ch19.qmd#v1p293)
+    - and "induced lacking", i. [172](../vol1/ch12.qmd#v1p172) n., [299–300](../vol1/ch19.qmd#v1p299)
+    - and inflation, i. [274](../vol1/ch17.qmd#v1p274)
+    - pioneer work of, ii. [101](ch27.qmd#v2p101)
+    - and savings and investment, i. [171](../vol1/ch12.qmd#v1p171) n.
+    - and "spontaneous lacking", i. [172](../vol1/ch12.qmd#v1p172) n.
+    - and terms of trade, i. [72](../vol1/ch05.qmd#v1p72) n.
+- Roelse, H. V., and Brokers' Loans 343, 346 on Wall Street, ii. [196](ch30.qmd#v2p196)
+- [421]{#v2p421 .pagenum} Shakespeare, flourished during inflation, ii. [154](ch30.qmd#v2p154)
+    - wealth of, ii. [154](ch30.qmd#v2p154) n.
+- Short period, economics of the, i. [161](../vol1/ch11.qmd#v1p161)
+    - importance of the, ii. [406](ch38.qmd#v2p406), [407](ch38.qmd#v2p407)
+    - length of, ii. [159](ch30.qmd#v2p159)
+- Short-term rate of interest, ii. [352](ch37.qmd#v2p352) f.
+- Sierra Morena, ii. [151](ch30.qmd#v2p151) n.
+- Silver, use of, ii. [289–93](ch35.qmd#v2p289)
+- Sinking Fund, a factor in disequilibrium, i. [348](../vol1/ch21.qmd#v1p348)
+- Slump of 1930, ii. [377–87](ch37.qmd#v2p377)
+- Slumps and booms, essence of, i. [183](../vol1/ch12.qmd#v1p183)
+    - development of, i. [289–92](../vol1/ch18.qmd#v1p289), [303–4](../vol1/ch19.qmd#v1p303)
+    - violence of, ii. [146](ch29.qmd#v2p146)
+- Smith, Adam, and circulating capital", ii. [128](ch28.qmd#v2p128) n.
+    - and circulation of money divided into two branches, i. [35](../vol1/ch03.qmd#v1p35) n.
+    - and length of the short-period, ii. [159](ch30.qmd#v2p159) n.
+    - and origin of the Quantity Equation, i. [229](../vol1/ch14.qmd#v1p229) n.
+    - and prices in sixteenth and seventeenth centuries, ii. [158](ch30.qmd#v2p158) n.
+    - and value of money, i. [109](../vol1/ch08.qmd#v1p109) n.
+    - and velocity of circulation, ii. [34](ch24.qmd#v2p34) n.
+- Snyder, Carl, and Indexes of Production, ii. [87](ch26.qmd#v2p87), [108](ch28.qmd#v2p108)
+    - Index-Number of, i. [58–63](../vol1/ch04.qmd#v1p58), [66](../vol1/ch05.qmd#v1p66); ii. [236](ch32.qmd#v2p236)
+    - and velocity of deposits, ii. [36](ch24.qmd#v2p36), [37](ch24.qmd#v2p37) n., [80–82](ch26.qmd#v2p80)
+- Socialism and the "Gibson paradox ", ii. [386](ch37.qmd#v2p386)
+- Soetbeer, Index-Number of, i. [67](../vol1/ch05.qmd#v1p67)
+- Solon and currency, i. [13](../vol1/ch01.qmd#v1p13)
+- South Africa, gold holdings of, ii. [271](ch33.qmd#v2p271)
+    - reserve requirements in, ii. [13](ch23.qmd#v2p13) n.
+    - reserves against Note-Issue, ii. [267](ch33.qmd#v2p267)
+    - and valorisation scheme, ii. [141](ch29.qmd#v2p141)
+- Spain, Bank of, and gold, ii. [336](ch36.qmd#v2p336)
+    - gold holdings of, ii. [271](ch33.qmd#v2p271)
+    - mines of, and the ancient world, ii. [151](ch30.qmd#v2p151) n.
+    - treasure and prices in the sixteenth and seventeenth centuries, ii. [152–61](ch30.qmd#v2p152) 348
+- "Speculation" and bankers, ii. [347](ch37.qmd#v2p347),
+- Speculation, Commodity, i. [247–8](../vol1/ch15.qmd#v1p247)
+    - effect of Bank-rate on, Marshall on, i. [192–3](../vol1/ch13.qmd#v1p192)
+- Speculative markets, types of, i. [252–253](../vol1/ch15.qmd#v1p252)
+- Rogers, Thorold, ii. [155](ch30.qmd#v2p155)
+- Rokeling, G. D., and Index of Pro. duction, ii. [86–7](ch26.qmd#v2p86), [89](ch26.qmd#v2p89)
+- Rome, change of standard in, i. [13](../vol1/ch01.qmd#v1p13)
+    - decline of, coincident with deflation, ii. [151](ch30.qmd#v2p151)
+    - gold supplies of, ii. [151](ch30.qmd#v2p151) n.
+- Rorty, Col., and "over-commitments", ii. [100](ch27.qmd#v2p100) n.
+- Rostovtzeff and fall of Rome, ii. [151](ch30.qmd#v2p151) n.
+- Rowe, J. W. F., and Index of Production, ii. [86](ch26.qmd#v2p86), [89](ch26.qmd#v2p89), [108](ch28.qmd#v2p108)
+- Royal African Company, ii. [157](ch30.qmd#v2p157)
+- Rubber restriction, ii. [141–2](ch29.qmd#v2p141)
+- Runciman, W., and prices during the war, ii. [171](ch30.qmd#v2p171)
+- Russia, reserves against Note-Issue, ii. [269](ch33.qmd#v2p269)
+- Sauerbeck, Index-Number of, i. [67](../vol1/ch05.qmd#v1p67)
+- Saving, "abortive", i. [174](../vol1/ch12.qmd#v1p174)
+    - Home: definition, i. [162](../vol1/ch11.qmd#v1p162)
+    - "forced", in German writings, i. [171](../vol1/ch12.qmd#v1p171) n.
+    - and "psychological" poverty, ii. [197](ch30.qmd#v2p197)
+- Savings: definition, i. [126](../vol1/ch09.qmd#v1p126)
+    - deposits: definition, i. [36](../vol1/ch03.qmd#v1p36)
+    - A and B, i. [250](../vol1/ch15.qmd#v1p250)
+    - and the "bear" position, i. [250–257](../vol1/ch15.qmd#v1p250)
+    - and cash deposits, ii. [7–19](ch23.qmd#v2p7)
+    - and investment, i. [141–6](../vol1/ch10.qmd#v1p141)
+    - volume of, in Great Britain, ii. [28–9](ch24.qmd#v2p28)
+    - and Investment, i. [136](../vol1/ch10.qmd#v1p136), [171–84](../vol1/ch12.qmd#v1p171)
+    - divergence between, in the Credit Cycle, i. [279–92](../vol1/ch18.qmd#v1p279), [316](../vol1/ch20.qmd#v1p316); ii. [384](ch37.qmd#v2p384)
+    - in post-war period, ii. [207–8](ch30.qmd#v2p207)
+- Saxony, mines of, ii. [151](ch30.qmd#v2p151) n.
+- S.B.M., ii. [399](ch38.qmd#v2p399)
+- Schumpeter, Prof., and innovations, ii. [95–6](ch27.qmd#v2p95)
+    - and savings and investment, i. [171](../vol1/ch12.qmd#v1p171) n.; ii. [100–101](ch27.qmd#v2p100)
+    - and velocity of circulation, ii. [24–5](ch24.qmd#v2p24)
+- Scotland, Bank Notes in, i. [16](../vol1/ch01.qmd#v1p16) n.
+    - overdrafts in, i. [42](../vol1/ch03.qmd#v1p42) n.
+- Scott, Prof. W. R., and investment booms, ii. [151](ch30.qmd#v2p151) n., [154](ch30.qmd#v2p154) n.
+    - and Spanish treasure, ii. [156](ch30.qmd#v2p156)
+- Securities, and bank deposits, choice between, i. [141–5](../vol1/ch10.qmd#v1p141)
+    - price-level of, i. [249](../vol1/ch15.qmd#v1p249), [255–7](../vol1/ch15.qmd#v1p255); ii. [360–62](ch37.qmd#v2p360)
+    - effect of, on new investment, i. [253–6](../vol1/ch15.qmd#v1p253), [263](../vol1/ch17.qmd#v1p263)
+    - sentiment, influence of, i. [142–4](../vol1/ch10.qmd#v1p142), [248–57](../vol1/ch15.qmd#v1p248), [267](../vol1/ch17.qmd#v1p267), [290](../vol1/ch18.qmd#v1p290); ii. [345–7](ch37.qmd#v2p345),
+- Semitic races and coinage, i. [12](../vol1/ch01.qmd#v1p12) 360–62
+- [422]{#v2p422 .pagenum} Speculative markets—*continued*
+    - *See also* United States, Wall Street
+- Spiethoff, Prof. A., and investment, ii. [99](ch27.qmd#v2p99) n., [100](ch27.qmd#v2p100)
+    - "Spontaneous": changes in earnings, i. [166–70](../vol1/ch11.qmd#v1p166)
+    - lacking", i. [172](../vol1/ch12.qmd#v1p172) n.
+- Spot price and forward price, i. [314](../vol1/ch20.qmd#v1p314); ii. [142–4](ch29.qmd#v2p142)
+- Stabilisation, Committee on, ii. [340](ch37.qmd#v2p340)
+    - possibility of, ii. [339](ch37.qmd#v2p339) f.
+- Stability of price-levels, conditions for, i. [151–70](../vol1/ch11.qmd#v1p151), [220](../vol1/ch13.qmd#v1p220)
+    - desirability of, i. [169–70](../vol1/ch11.qmd#v1p169), [293–8](../vol1/ch19.qmd#v1p293); ii. [163](ch30.qmd#v2p163), [393–4](ch38.qmd#v2p393)
+- Stamp, Sir Josiah, and Bank for International Settlements, ii. [402](ch38.qmd#v2p402)
+- Standard of value, i. [53–88](../vol1/ch04.qmd#v1p53)
+    - choice of, for theory of money, i. [63](../vol1/ch04.qmd#v1p63)
+    - for management of money, i. [168–70](../vol1/ch11.qmd#v1p168), [362](../vol1/ch21.qmd#v1p362); ii. [332](ch36.qmd#v2p332) f., 337, 338, 390–94
+    - classification of: Cash Balances, i. [78](../vol1/ch06.qmd#v1p78)
+    - Cash Transactions, i. [78](../vol1/ch06.qmd#v1p78)
+    - Consumption, i. [66](../vol1/ch05.qmd#v1p66)
+    - Currency and Consumption distinguished, i. [66–7](../vol1/ch05.qmd#v1p66)
+    - Earnings, i. [63–4](../vol1/ch04.qmd#v1p63)
+    - International, i. [69–74](../vol1/ch05.qmd#v1p69)
+    - Wholesale, i. [66–9](../vol1/ch05.qmd#v1p66)
+    - *See also* Index-Numbers
+- Stanford Food Research Institute, ii. [123](ch28.qmd#v2p123)
+- Stewart, Dr., on Stabilisation, ii. [344–6](ch37.qmd#v2p344), [349](ch37.qmd#v2p349)
+    - and statistical research, ii. [407](ch38.qmd#v2p407)
+- Stock Exchange, and Bank clearings, ii. [82](ch26.qmd#v2p82) n.
+    - effect on, of Bank loans, i. [267](../vol1/ch17.qmd#v1p267); ii. [192–8](ch30.qmd#v2p192)
+    - and financial circulation, i. [248–57](../vol1/ch15.qmd#v1p248), [267–8](../vol1/ch17.qmd#v1p267), [290](../vol1/ch18.qmd#v1p290)
+    - *See also* Speculative markets and "Two Views "
+- Stocks: definition, i. [129](../vol1/ch09.qmd#v1p129)
+- ،،
+    - carrying" costs of, ii. [135–42](ch29.qmd#v2p135)
+    - effect on, of changing prices, i. [321–2](../vol1/ch20.qmd#v1p321)
+    - fluctuations of, ii. [130–47](ch29.qmd#v2p130)
+    - in the Credit Cycle, i. [288](../vol1/ch18.qmd#v1p288); ii. [350](ch37.qmd#v2p350), [382](ch37.qmd#v2p382)
+    - normal volume of, ii. [134](ch29.qmd#v2p134) n.
+    - surplus, effect of, i. [145](../vol1/ch10.qmd#v1p145); ii. [349](ch37.qmd#v2p349), [350](ch37.qmd#v2p350)
+- Straits Settlements, rubber restric-
+- Strong, Governor, evidence before Stabilisation Committee, ii. [51](ch25.qmd#v2p51), [236](ch32.qmd#v2p236) n., [255](ch32.qmd#v2p255), [280](ch34.qmd#v2p280), [305](ch36.qmd#v2p305), [340–44](ch37.qmd#v2p340), [346](ch37.qmd#v2p346), [350](ch37.qmd#v2p350)
+    - and open-market policy, ii. [258](ch32.qmd#v2p258)
+- Subsidies for home investment, ii. [187](ch30.qmd#v2p187)
+- Sumeria, civilisation of, ii. [150](ch30.qmd#v2p150)
+- Summary of main argument, i. [179–184](../vol1/ch12.qmd#v1p179)
+- Supernational Bank, ii. [311](ch36.qmd#v2p311), [331](ch36.qmd#v2p331), [338](ch36.qmd#v2p338), [352](ch37.qmd#v2p352), [388–408](ch38.qmd#v2p388)
+    - and Exchange Management, i. [353](../vol1/ch21.qmd#v1p353), [354](../vol1/ch21.qmd#v1p354)
+- Survival of the fittest and stability of prices, i. [296](../vol1/ch19.qmd#v1p296)
+- Sweden, gold holdings of, ii. [271](ch33.qmd#v2p271)
+    - regulation of Note-Issue in, ii. [266–267](ch33.qmd#v2p266)
+- Switzerland, reserve-ratio in, ii. [65](ch25.qmd#v2p65)
+    - reserves held at foreign centres, ii. [76](ch25.qmd#v2p76)
+    - against Note-Issue, ii. [267](ch33.qmd#v2p267)
+- Tabular Standard, ii. [392–4](ch38.qmd#v2p392)
+- Tariffs, against British exports, ii. [186](ch30.qmd#v2p186), [189](ch30.qmd#v2p189)
+    - as a cause of international disequilibrium, i. [347–8](../vol1/ch21.qmd#v1p347); ii. [309](ch36.qmd#v2p309)
+    - as a method of increasing foreign balance, ii. [189](ch30.qmd#v2p189)
+    - of the world, and the choice of a standard, i. [363](../vol1/ch21.qmd#v1p363)
+- Taussig, Prof., and Bank-rate, i. [186](../vol1/ch13.qmd#v1p186)
+    - and international trade, i. [330–31](../vol1/ch21.qmd#v1p330)
+    - and terms of trade, i. [72](../vol1/ch05.qmd#v1p72) n., [334](../vol1/ch21.qmd#v1p334) n.
+- Terms of Trade, i. [72](../vol1/ch05.qmd#v1p72), [333–5](../vol1/ch21.qmd#v1p333), [341–5](../vol1/ch21.qmd#v1p341), [359–60](../vol1/ch21.qmd#v1p359)
+- Thebes, origin of greatness of, ii. [150](ch30.qmd#v2p150) n.
+- Thrift, and accumulation of capital, ii. [163](ch30.qmd#v2p163)
+    - Campaign, ii. [207](ch30.qmd#v2p207)
+    - dislocation due to, i. [176](../vol1/ch12.qmd#v1p176), [348](../vol1/ch21.qmd#v1p348)
+    - and enterprise, ii. [148–50](ch30.qmd#v2p148)
+    - in Great Britain, 1890–96, ii. [167](ch30.qmd#v2p167)
+- Time deposits, *see* under United States
+- Tin valorisation scheme, ii. [141](ch29.qmd#v2p141)
+- Tooke and Bank-rate, i. [195](../vol1/ch13.qmd#v1p195)
+- Trade Unions and reduction of money wages, i. [169](../vol1/ch11.qmd#v1p169), [347](../vol1/ch21.qmd#v1p347); ii. [184](ch30.qmd#v2p184)
+- Transfer problem, i. [330](../vol1/ch21.qmd#v1p330), [340–42](../vol1/ch21.qmd#v1p340)
+- Transition to a new price-level, i. tion, ii. [141–2](ch29.qmd#v2p141) 269–75
+- [423]{#v2p423 .pagenum} Treasury, British, during the war, ii. [174](ch30.qmd#v2p174)
+    - and return to Gold Standard, ii. [182](ch30.qmd#v2p182)
+- U.S.A., velocity of balances of, ii. [37](ch24.qmd#v2p37)
+- Tugan-Baranovski, Prof., and savings, ii. [100–101](ch27.qmd#v2p100)
+- "Two Views" on the Stock Exchange, i. [143](../vol1/ch10.qmd#v1p143), [251–2](../vol1/ch15.qmd#v1p251), [256–7](../vol1/ch15.qmd#v1p256), [267](../vol1/ch17.qmd#v1p267), [290](../vol1/ch18.qmd#v1p290); ii. [195](ch30.qmd#v2p195), [196](ch30.qmd#v2p196)
+- Uganda, goats as monetary standard in, i. [13](../vol1/ch01.qmd#v1p13)
+- Under-consumption" 177–8 theory, i.
+- Under-saving, ii. [100](ch27.qmd#v2p100)
+- Unemployed benefit and the Credit Cycle, i. [272](../vol1/ch17.qmd#v1p272), [315](../vol1/ch20.qmd#v1p315)
+- Unemployment, caused by high Bank-rate, i. [206](../vol1/ch13.qmd#v1p206)
+- and increased investment, ii. [376](ch37.qmd#v2p376), [377](ch37.qmd#v2p377)
+- in an old country, i. [347](../vol1/ch21.qmd#v1p347)
+- in post-war period in Great Britain, ii. [181–5](ch30.qmd#v2p181)
+- and Profit Inflation, ii. [126–7](ch28.qmd#v2p126)
+    - Deflation, i. [297](../vol1/ch19.qmd#v1p297)
+- Unfinished goods: definition, i. [129](../vol1/ch09.qmd#v1p129)
+- Union Bank, ii. [69](ch25.qmd#v2p69) n.
+- Union of London and Smith's Bank, ii. [60](ch25.qmd#v2p60)
+- United States, 1925–30, ii. [190–98](ch30.qmd#v2p190)
+- Bank clearings, i. [235](../vol1/ch14.qmd#v1p235) n.
+- Bank deposits, constitution of, i. [32](../vol1/ch02.qmd#v1p32)
+    - velocity of, ii. [35–9](ch24.qmd#v2p35)
+    - volume of, ii. [36](ch24.qmd#v2p36)
+- banking profits, ii. [358](ch37.qmd#v2p358), [359](ch37.qmd#v2p359)
+- Banks, *see* Federal Reserve System
+- building permits, ii. [98](ch27.qmd#v2p98)
+- Bureau of Labour Index-Number, i. [67](../vol1/ch05.qmd#v1p67), [85](../vol1/ch06.qmd#v1p85)
+- call-money in New York, ii. [238](ch32.qmd#v2p238)
+- cash circulation, i. [32](../vol1/ch02.qmd#v1p32); ii. [52](ch25.qmd#v2p52), [395](ch38.qmd#v2p395) n.
+- cheque payments, volume of, ii. [36](ch24.qmd#v2p36)
+- Clearings Index of Production, ii. [88](ch26.qmd#v2p88)
+- copper production of, ii. [139](ch29.qmd#v2p139)
+    - restriction, ii. [141](ch29.qmd#v2p141)
+- corporate saving, ii. [194](ch30.qmd#v2p194)
+- currency, position of, in 1890, ii. [168](ch30.qmd#v2p168)
+- United States—*continued*
+- Federal Reserve System, behaviour of, in 1929, ii. [287](ch34.qmd#v2p287)
+    - control of market, ii. [367](ch37.qmd#v2p367)
+    - discounting by, ii. [54](ch25.qmd#v2p54), [64](ch25.qmd#v2p64)
+    - gold holdings, ii. [271](ch33.qmd#v2p271), [310](ch36.qmd#v2p310)
+    - inception of, i. [20](../vol1/ch01.qmd#v1p20)
+    - and management of money, ii. [234–43](ch32.qmd#v2p234)
+    - Member and National Banks, relative importance of, ii. [62](ch25.qmd#v2p62) n., [63](ch25.qmd#v2p63)
+    - and Note-Issue, i. [6](../vol1/ch01.qmd#v1p6) n.; ii. [267–8](ch33.qmd#v2p267)
+    - open-market policy of, ii. [255](ch32.qmd#v2p255)
+    - reserve-ratio, ii. [13–16](ch23.qmd#v2p13), [51](ch25.qmd#v2p51), [62–4](ch25.qmd#v2p62), [70](ch25.qmd#v2p70), [191](ch30.qmd#v2p191)
+- foreign investment, relative importance of, ii. [375](ch37.qmd#v2p375) n.
+- foreign lending, ii. [312](ch36.qmd#v2p312), [314](ch36.qmd#v2p314), [376](ch37.qmd#v2p376)
+    - change in (1928–29), i. [339](../vol1/ch21.qmd#v1p339)
+- Gold Certificates, i. [7](../vol1/ch01.qmd#v1p7) n.; ii. [395](ch38.qmd#v2p395) n.
+- gold points, ii. [321](ch36.qmd#v2p321)
+- gold standard, ii. [306](ch36.qmd#v2p306)
+- index of production, ii. [108–9](ch28.qmd#v2p108)
+- interest, rates of post-war, ii. [353–5](ch37.qmd#v2p353)
+- international co-operation, ii. [336](ch36.qmd#v2p336)
+- international influence, i. [164](../vol1/ch11.qmd#v1p164); ii. [307](ch36.qmd#v2p307)
+- investment, volume of (1919–30), ii. [191–4](ch30.qmd#v2p191)
+- monetary position (1925–30), ii. [190–98](ch30.qmd#v2p190)
+- Mutual Savings Banks, ii. [17–18](ch23.qmd#v2p17)
+- New York banks, deposits of, ii. [36](ch24.qmd#v2p36)
+- Note-Issue, regulation of, ii. [267–8](ch33.qmd#v2p267)
+    - volume of, ii. [37](ch24.qmd#v2p37)
+- overdraft facilities, i. [236](../vol1/ch14.qmd#v1p236)
+- prices of new fixed capital (1929), i. [249](../vol1/ch15.qmd#v1p249)
+    - Snyder's Index of (1875–96), i. [60](../vol1/ch04.qmd#v1p60)
+- short funds held by, ii. [316](ch36.qmd#v2p316), [380](ch37.qmd#v2p380)
+- speculative position (1928–29), i. [251](../vol1/ch15.qmd#v1p251); ii. [190–98](ch30.qmd#v2p190)
+- Time deposits, *see* Demand and
+- Time deposits (U.S.)
+- Treasury Department, velocity of balances of, ii. [37](ch24.qmd#v2p37)
+- velocity of circulation, ii. [35–8](ch24.qmd#v2p35), [81–82](ch26.qmd#v2p81)
+- Demand and Time deposits, i. [39–40](../vol1/ch03.qmd#v1p39); ii. [13–18](ch23.qmd#v2p13) volume of trade (1910–25), ii. [81](ch26.qmd#v2p81)
+- Wall Street boom (1928–29), i. [249](../vol1/ch15.qmd#v1p249), [251](../vol1/ch15.qmd#v1p251), [254](../vol1/ch15.qmd#v1p254); ii. [195–7](ch30.qmd#v2p195), [326](ch36.qmd#v2p326)
+    - slump (1929), ii. [195–7](ch30.qmd#v2p195)
+- Federal Funds, ii. [243](ch32.qmd#v2p243) n.
+- wheat harvests, ii. [123](ch28.qmd#v2p123)
+- [424]{#v2p424 .pagenum} United States—*continued*
+    - working capital, volume of, ii. [107](ch28.qmd#v2p107), [114](ch28.qmd#v2p114)
+- Unsatisfied fringe of borrowers, i. [212](../vol1/ch13.qmd#v1p212), [263](../vol1/ch17.qmd#v1p263); ii. [364](ch37.qmd#v2p364) f.
+- Unsheltered price-level, i. [70](../vol1/ch05.qmd#v1p70)
+- Uruguay, reserves against Note-Issue, ii. [267](ch33.qmd#v2p267), [269](ch33.qmd#v2p269)
+- Usury Laws, i. [186](../vol1/ch13.qmd#v1p186); ii. [203](ch30.qmd#v2p203)
+- Valorisation schemes, ii. [141](ch29.qmd#v2p141)
+- Velocity of circulation, i. [43–9](../vol1/ch03.qmd#v1p43); ii. [20–48](ch24.qmd#v2p20)
+    - and business activity, ii. [46](ch24.qmd#v2p46), [79–82](ch26.qmd#v2p79)
+    - of Business deposits, i. [48–9](../vol1/ch03.qmd#v1p48), [246](../vol1/ch15.qmd#v1p246); ii. [22–5](ch24.qmd#v2p22), [30–39](ch24.qmd#v2p30)
+    - in Great Britain, ii. [31–5](ch24.qmd#v2p31)
+    - in U.S., ii. [35–9](ch24.qmd#v2p35)
+    - of Income deposits, i. [43–8](../vol1/ch03.qmd#v1p43); ii. [22–30](ch24.qmd#v2p22)
+- Wholesale Prices (1791–1928), ii. [199](ch30.qmd#v2p199)
+    - in the Credit Cycle, i. [286](../vol1/ch18.qmd#v1p286), [303](../vol1/ch19.qmd#v1p303), [314](../vol1/ch20.qmd#v1p314)
+    - and the supply of bills, ii. [231](ch32.qmd#v2p231)
+    - *See also* Index-Numbers
+- Wicksell, Knut, and Bank-rate, i. [154](../vol1/ch11.qmd#v1p154), [186](../vol1/ch13.qmd#v1p186), [190](../vol1/ch13.qmd#v1p190), [196–8](../vol1/ch13.qmd#v1p196)
+    - and natural-rate of interest, i. [154](../vol1/ch11.qmd#v1p154)
+- Wicksell, neo-, school, i. [199](../vol1/ch13.qmd#v1p199)
+- Wiebe, Dr., prices in sixteenth and seventeenth centuries, ii. [154](ch30.qmd#v2p154), [158–9](ch30.qmd#v2p158)
+- Wieser and velocity of circulation, ii. [80](ch26.qmd#v2p80)
+- Williams Deacon's Bank, ii. [59](ch25.qmd#v2p59), [68](ch25.qmd#v2p68) n.
+- Williamson, Mr., ii. [343](ch37.qmd#v2p343)
+- William III., and French war, ii. [151](ch30.qmd#v2p151) n.
+    - and investment boom, ii. [161](ch30.qmd#v2p161) n.
+- Willis, Prof. Parker, and time deposits, ii. [17](ch23.qmd#v2p17) n.
+- Windfalls: definition, i. [125](../vol1/ch09.qmd#v1p125)
+- Window-dressing in bank balance-sheets, ii. [56](ch25.qmd#v2p56), [58](ch25.qmd#v2p58), [59](ch25.qmd#v2p59), [60](ch25.qmd#v2p60), [69](ch25.qmd#v2p69), [73](ch25.qmd#v2p73) in Great Britain, ii. [27–8](ch24.qmd#v2p27) in the Quantity Equation, i. [233–9](../vol1/ch14.qmd#v1p233); ii. [5](ch22.qmd#v2p5)
+    - "true" and average, ii. [43](ch24.qmd#v2p43)
+    - variability of, ii. [90–91](ch26.qmd#v2p90)
+- Wages fund, ii. [127–9](ch28.qmd#v2p127)
+- Wall Street, *see* under United States and Speculative markets
+- Walsh, C. M., and Index-Numbers, i. [56](../vol1/ch04.qmd#v1p56) n.
+    - and a general price-level, i. [81](../vol1/ch06.qmd#v1p81)
+- War boom, ii. [170–75](ch30.qmd#v2p170)
+- War debts, ii. [307](ch36.qmd#v2p307)
+- War expenditure, i. [283](../vol1/ch18.qmd#v1p283) n.
+    - finance, ii. [170–75](ch30.qmd#v2p170)
+    - Loans, and deposit accounts, ii. [11–12](ch23.qmd#v2p11)
+    - profit inflation in, i. [294](../vol1/ch19.qmd#v1p294)
+- Warren, G. F., i. [69](../vol1/ch05.qmd#v1p69) n.
+- Ways and Means advances, ii. [228](ch32.qmd#v2p228)
+- West Indies, gold from, ii. [152](ch30.qmd#v2p152)
+- Westminster Bank, ii. [68](ch25.qmd#v2p68) n.
+- Wheat harvests, fluctuations of, in U.S.A., ii. [123](ch28.qmd#v2p123)
+- Whetham, W. C. D., and agricultural working capital, ii. [105](ch28.qmd#v2p105) n.
+- Wingo, Mr., ii. [344](ch37.qmd#v2p344)
+- Withers, Hartley, and Bank-rate, i. [190](../vol1/ch13.qmd#v1p190) n.
+- Wool valorisation scheme, ii. [141](ch29.qmd#v2p141)
+    - "Work or maintenance " and the Credit Cycle, i. [315](../vol1/ch20.qmd#v1p315)
+- Working Capital: definition, i. [128](../vol1/ch09.qmd#v1p128); ii. [116](ch28.qmd#v2p116)
+    - growth of, in a Credit Cycle, i. [280–81](../vol1/ch18.qmd#v1p280)
+    - investment in, fluctuation of, i. [160](../vol1/ch11.qmd#v1p160); ii. [102–16](ch28.qmd#v2p102), [382](ch37.qmd#v2p382), [383](ch37.qmd#v2p383)
+    - price of, i. [247](../vol1/ch15.qmd#v1p247)
+    - in a Credit Cycle, i. [286](../vol1/ch18.qmd#v1p286); ii. [303](ch36.qmd#v2p303), [314](ch36.qmd#v2p314)
+    - theory of, ii. [116–27](ch28.qmd#v2p116)
+    - and "wages fund", ii. [127–9](ch28.qmd#v2p127)
+- Worthing, Prof., and velocity of circulation, ii. [80](ch26.qmd#v2p80) n.
+- Young, Prof. Allyn, and a general price-level, i. [81](../vol1/ch06.qmd#v1p81) n.
+- Young Committee, ii. [402](ch38.qmd#v2p402) Printed in Great Britain by R. & R. CLARK, LIMITED, Edinburgh.
+
+:::

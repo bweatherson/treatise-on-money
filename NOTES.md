@@ -65,30 +65,59 @@ done). `build.py` only overwrites files whose status is still `ocr`.
     footnotes), 239 (equations) and 323 (figures).
 - The first-pass OCR output is kept in `source/firstpass/text/` for
   comparison, e.g. `diff source/firstpass/text/vol1/ch10.qmd text/vol1/ch10.qmd`.
-- Volume II: the text, PDF and word boxes are downloaded, but it isn't built
-  yet.
-  - It still needs `scripts/structure_v2.py`. The Contents is on v.1
-    pp. xiv–xvii, already OCR'd in `source/v1/00000020-23.txt`.
-  - It also needs its own SEQ_OFFSET. The v.2 scan has 730 page images for
-    about 430 printed pages, so check for duplicated or inserted scans before
-    assuming a fixed offset.
-  - The Index (v.2 p. 409 on) refers to page numbers. Link it to the
-    `#v1pNN` / `#v2pNN` page anchors.
+- **Volume II is proofread** (Chs. 22–38 and Keynes's Index), with every
+  page checked against the scans and every file marked `status: proofread`.
+  - **Rebuilt material:** 64 tables (including the sideways gold table on
+    p. 295) and the equations throughout, with no MathJax errors.
+  - **Chart:** the p. 354 chart is redrawn as SVG, with an editorial note that
+    its curves are hand-traced and approximate.
+  - **Restored:** italics, dashes, quotation marks and footnote positions.
+  - **Checker:** `scripts/check.py 2` reports no problems, and pp. 3–408 each
+    have one marker.
+  - **Spot-checked by hand:** pp. 295 (gold table), 354 (chart), 397 (table)
+    and 407–408. I also checked Index p. 414, left column.
+  - **The last page, p. 408,** was at first missing from the build, because the
+    structure file ended Ch. 38 at p. 407. It has now been added and proofread.
+  - **Chapter 30** was split into halves for parallel work and merged back
+    (`scripts/merge_split.py`). The halves are kept in
+    `source/firstpass/split-halves/`.
+  - **Index:** 1,245 entries, back in printed order and checked against the
+    scans, with 1,631 page links. Every link resolves.
+    - Corrected page numbers need re-linking: run
+      `python3 -I scripts/relink_index.py`.
+    - The printed Index sometimes has a third level of indentation; it is
+      flattened to two levels here.
+- The first-pass OCR output of both volumes is kept in `source/firstpass/text/`.
 
 ### Open questions for the editor (CHECK comments still in the text)
 
-- p. 19 (Ch. 1): the mark after "partly due" is damaged. It is read as a comma
-  but could be a full stop.
-- p. 268 (Ch. 17): the subscript in "$M_3$ to provide for (4)" is clogged with
-  ink. Context suggests 3, but the glyph could be 2.
-- p. 359 (Ch. 21): "willhave" is run together in the 1930 printing and kept
-  as printed. Restore the space or leave it?
+- **p. i.19 (Ch. 1):** the mark after "partly due" is damaged. It is read as a
+  comma, but it could be a full stop.
+- **p. i.268 (Ch. 17):** the subscript in "$M_3$ to provide for (4)" is clogged
+  with ink. Context suggests 3, but the glyph could be 2.
+- **p. i.359 (Ch. 21):** the 1930 printing runs "willhave" together, and it is
+  kept as printed. Restore the space?
+- **p. ii.383 (Ch. 37):** "kick-back" is broken at a line end and appears
+  nowhere else, so the hyphen is a guess.
+- **p. ii.402 (Ch. 38):** the same applies to "inter-allied", which keeps its
+  hyphen by analogy with "Inter-governmental".
 
-Judgement calls made without a CHECK:
-- "middle-men" (p. 193) and "Under-consumption" (p. 178) are each hyphenated
-  only at a line break, so whether the hyphen belongs is uncertain.
-- Misprints kept as printed: "entrepeneurs" (p. 124) and "from a a reduction"
-  (p. 201).
+### Judgement calls made without a CHECK
+
+- **Misprints kept as printed:**
+  - "entrepeneurs" (i.124), "from a a reduction" (i.201), "Federal Reserve
+    Roard" (ii.15 n.), "given on page above" (ii.39).
+  - Two Index references with no volume marker (Beveridge "72 n.", Gini
+    "181 n."). These are left unlinked.
+- **Arithmetic slips in Keynes's tables kept as printed:**
+  - ii.297: the 1929 column adds to 2068 but is printed as 2078.
+  - ii.18: one figure is printed as 51 where the calculation gives 51.6.
+- **Footnote marks (ii.271):** the table swaps two marks, so Spain's mark
+  points to the note about Holland and vice versa. They are kept as printed.
+  Consider an editorial note.
+- **Hyphens at line ends:** "middle-men" (i.193), "Under-consumption" (i.178)
+  and "extra-ordinary" (ii.369) are each hyphenated at a line break, so the
+  hyphen is a judgement call.
 
 ### Build-script fixes made for Volume II (learned from Volume I)
 

@@ -1,0 +1,811 @@
+---
+status: ocr  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Fluctuations in the Rate of Investment—II. Working Capital {#ch-28}
+
+[102]{#v2p102 .pagenum}
+
+[Subject]{.smallcaps} to the necessary conditions (which will be elucidated in the later sections of this chapter) an increase in the volume of employment will usually require a more or less proportionate increase in the volume of working capital. Thus fluctuations of investment in working capital will be closely correlated with fluctuations in the volume of employment. An increased volume of employment may result either from abnormal activity due, for example, to an investment boom, or to a recovery from a preceding slump. In any case a Credit Cycle will, as we have seen, tend to be associated with an increased investment in working capital—if not in its primary phase, then in its secondary phase. Furthermore, it is generally impossible to increase the volume of employment (even when it is at a level far below the optimum) unless it is practicable to increase pari passu the volume of investment in working capital.
+
+Now the practical importance of the fluctuations in the amount of the revolving fund of working capital, which result from these conditions, depends on their order of magnitude. If these fluctuations are substantial relatively to the time-rate at which new investment can be made available to replenish working capital either from new savings or by diminishing the volume of investment in liquid capital, then the question[103]{#v2p103 .pagenum} before us is of great practical significance; and our analysis may furnish us with an important clue to the explanation of the time-element in booms and depressions. The phenomena of the boom may represent a struggle, concealed under the veil of the credit system, to replenish working capital faster than would be feasible under a régime of stable prices.
+
+If, on the other hand, the possible variations in the demand for working capital are quite small compared with the other elements, so that any deficiency can be rapidly made good out of stocks of liquid capital [^v2p103n1] and out of current savings, then the practical bearing of the above analysis is not important.
+
+Let us proceed, therefore, to an attempt to estimate the various factors quantitatively. How much working capital, for example, is required to run the industrial system of Great Britain at full steam? How much does it fluctuate between good times and bad? What relations does this fluctuation bear to stocks of liquid goods, to the flow of current savings and of total investment, and to the variability of investment in fixed capital?
+
+## (i.) The Statistical Indications {.unnumbered}
+
+In order to reach an approximation to the order of magnitude of the working capital of Great Britain (i.e. the value of goods in process) under normal conditions, we have to consider mainly the value of the output and the average length of time occupied by the productive process. For example, if the productive process lasts six months on the average, and if the product grows in value at a steady rate so that its average value during the six months is half its final value; then it follows that the working capital required is equal to three months' output.
+
+It is evident that the amount of working capital [104]{#v2p104 .pagenum}required per unit value of output varies enormously between different products, corresponding to variations in the length of process from next-to-nothing in the case of personal services up to the equivalent of a year's output or more in certain cases.
+
+When we are calculating the working capital required by an individual country, we have also to consider at what stage of the trading and manufacturing process that country has to pay for its imports and at what stage it gets paid for its exports; for the former is the date at which, for that country, the demand for working capital begins where imports are concerned, and the latter is the date at which the demand comes to an end where exports are concerned. For Great Britain the date of commencement is generally prior to the date of actual import, and the date of termination is generally after the date of export. The "process" of a Chinaman's shirt begins with the preparation of the cotton fields for sowing and ends when the Chinaman goes shopping. The working capital for the first stage is furnished by America; from the time when the raw cotton is bought, or soon after, it is furnished by Lancashire; when the auction has been held at Shanghai, or at some near date to that, it is furnished by China. The complete process may average from a year and a half to two years, out of which Lancashire may be responsible for six to nine months, whilst the product will already have acquired a considerable value before Lancashire takes it over. But the distribution between the three parties of the burden of finding the working capital may vary greatly, according as the China merchant pays promptly or slowly, and according to the length of time, mainly governed by the relative rates of interest, during which the cotton-bill is carried in the money-market of New York or in that of London. This example illustrates the difficulty of an exact computation in the case of a trading country. The [105]{#v2p105 .pagenum}case of agricultural produce grown at home, and consumed at home at an even rate through the year, offers, on the other hand, a simpler example; it has been calculated that the working capital required is equal to about a year's output in the case of a mixed farm growing cereals, and half a year's output in the case of a grass and dairy farm.[^v2p105n1]
+
+Another example for which fairly definite figures can be given is that of copper, statistics being available of the amounts on hand at five successive stages of its trip towards consumers—the total of blister at smelteries, blister in transit, blister at refineries, metal in process of being refined, and refined copper on hand at refineries being one-third to one-half of the annual output of virgin copper. This refers only to the metallurgical system. Including copper in transit, in use by manufacturers and in scrap, Dr. W. R. Ingalls, director of the American Bureau of Metal Statistics, believes that "the normal stock of copper in the U.S. is equivalent to something between 6 months and 12 months' production, and more nearly the latter than the former ".[^v2p105n2]
+
+It would be an interesting and useful task to make an accurate statistical estimate of working capital in each main industry. I am not in a position to do this. But it will be enough for the present argument if we can reach a rough approximation to its order of magnitude.
+
+[106]{#v2p106 .pagenum}I propose to set out from the statistics for Great Britain at the level of productive activity and of prices and wages existing in 1924. We must chiefly depend on the figures of foreign trade, the aggregate wages bill, and the results of the Census of Production.
+
+Consider the following statistics for Great Britain, stated in round numbers, relating to the price level and the trade activity of 1924: 1
+
+> Census of Production 1924—Net Output of all Industries covered by Census
+
+> Including
+
+£ Million
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+1719
+```
+:::
+
+> Mining
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+236
+```
+:::
+
+> Metal and Machine Trades
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+380
+```
+:::
+
+> Textile, Leather and Clothing Trades
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+305
+```
+:::
+
+> Gross Output of Building and Contracting
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+189
+```
+:::
+
+> Net Output of Agriculture
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+300
+```
+:::
+
+> Personal Services and use of Consumption Capital (Houses)
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+650
+```
+:::
+
+> Costs of Transport and Distribution
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+1000
+```
+:::
+
+> Imports
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+1280
+```
+:::
+
+> Exports
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+795
+```
+:::
+
+> Wages Bill (say) 2000 Bank Advances and Discounts (9 banks)
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+1030
+```
+:::
+
+> National Income
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 106: reconstruct from the page image -->
+```
+4000
+```
+:::
+
+These figures suggest, I think, that the working capital of Great Britain in 1924 was probably between £1,500,000,000 and £2,000,000,000. The net output of industry and agriculture plus imports came to £3,300,000,000. To finance this for six months would take £1,650,000,000, without allowing for costs of transport and distribution. The above limits are also in reasonable conformity with the other indications quoted above. In particular, they are in the neighbourhood of 40–50 per cent of a year's income. Provisionally, and pending a better estimate, I propose to adopt them as giving the order of magnitude of Great Britain's Working Capital.
+
+Corresponding calculations for the United States suggest that this is not likely to be an over-estimate.[^v2p106n1] [107]{#v2p107 .pagenum}Both in the Census estimate and in the Federal Trade Commission estimate of the wealth of the United States in 1922 the value of goods in process and moving to consumption was estimated at 36 thousand million dollars, which was equal to about half the national income in the year in question. The Standard Statistics Service of New York has compiled some interesting figures as the amount of the "inventories "—which closely correspond to Working Capital as defined above-of industrial corporations in the United States. The inventories of more than 500 of the largest concerns, representing about a third of the industrial capital of the country, were found to amount to about 17 per cent of the total capital of these concerns and about 125 per cent of a year's net income. On this basis the total industrial working capital of the United States in 1927 would be about 9 thousand million dollars. Agricultural working capital and the greater part of trading and retailing working capital (some trading and retailing companies are included in the Standard Statistics list) would have to be added to this. Nevertheless, the Standard Statistics figures suggest to my mind that in 1927 total Working Capital was probably somewhat less than half the national income, whatever it may have been in 1922.
+
+Owing to the greater relative importance of mining and agriculture as compared with manufacture in the United States than in Great Britain, both of which are long-process industries, one might expect working capital to be a somewhat larger proportion of a year's income there than here. On the other hand, the fact that Great Britain buys from and sells to distant markets on a relatively large scale cuts the other way.
+
+We are left, therefore, with the conclusion that the value of working capital probably amounts to between 40 and 50 per cent of a country's annual income.
+
+[108]{#v2p108 .pagenum}We must consider, next, the amount by which working capital is impaired at the bottom of a slump as compared with what it is at the top of a boom. Mr. Rowe's [^v2p108n1] index-numbers for the volume of production in Great Britain and Mr. Snyder's for the volume of production in the United States are as follows:
+
+> Great Britain
+
+> (Rowe). 1907–1913–100.
+
+U.S.A. (Snyder).
+
+> 1910–1914–100.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 108: reconstruct from the page image -->
+```
+1907
+100-1
+91-48
+1908
+93-2
+81-75
+1909
+96-8
+90-94
+1910
+97-1
+96-28
+1911
+101-4
+94-66
+1912
+103-5
+101-93
+1913
+107-5
+105-28
+1914
+102-20
+1915
+109-84
+1916
+124-53
+1917
+131-39
+1918
+125-49
+1919
+121-67
+1920
+97-2
+128-97
+1921
+73-7
+110-91
+1922
+88-7
+128-66
+1923
+92-3
+144-10
+1924
+97-5
+141-22
+1925
+96-4
+149-69
+1926
+79-8
+1927
+```
+:::
+
+Another index of the physical volume of production for the United States is that brought up to date by Mr. Floyd Maxwell and sponsored by the Harvard[^v2p108n2] [109]{#v2p109 .pagenum}Economic Service (Review of Economic Statistics, July
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 109: reconstruct from the page image -->
+```
+1927, p. 142) :
+```
+:::
+
+> Agriculture.
+
+> Mining.
+
+> Manufacture. Adjusted Unadjusted. Adjusted Unadjusted. Adjusted Unadjusted. for trend. 1899–100. for trend. 1899–100. for trend. 1899–100.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 109: reconstruct from the page image -->
+```
+1899
+102
+100
+101
+100
+98
+100
+1900
+100
+101
+97
+106
+93
+101
+1901
+88
+89
+97
+115
+112
+1902
+108
+114
+98
+123
+105
+122
+1903
+98
+105
+100
+135
+101
+124
+1904
+106
+116
+94
+136
+95
+122
+1905
+105
+118
+105
+162
+106
+143
+1906
+109
+125
+105
+170
+110
+152
+1907
+112
+109
+186
+106
+151
+1908
+100
+119
+87
+154
+87
+126
+1909
+98
+118
+101
+189
+103
+155
+1910
+100
+122
+102
+208
+101
+159
+1911
+94
+115
+95
+207
+93
+153
+1912
+108
+137
+102
+221
+102
+177
+1913
+94
+121
+102
+237
+102
+184
+1914 106
+137
+95
+225
+91
+169
+1915
+110
+144
+239
+98
+189
+1916
+126
+108
+269
+112
+225
+1917
+101
+134
+112
+288
+109
+227
+1918
+100
+135
+110
+289
+104
+223
+1919
+101
+137
+95
+257
+98
+218
+1920
+110
+150
+105
+293
+101
+231
+1921
+90
+124
+82
+233
+76
+179
+1922
+138
+87
+254
+97
+237
+1923
+98
+138
+116
+349
+112
+281
+1924
+136
+106
+324
+101
+259
+1925
+97
+140
+106
+333
+110
+290
+1926
+144
+113
+361
+111
+301
+```
+:::
+
+Indexes of the physical volume of production are still in their infancy, and a high degree of accuracy cannot be claimed for any of the above. They are probably good enough, however, for our present purpose-especially as they show a fair measure of agreement. They suggest that the fluctuation between a [110]{#v2p110 .pagenum}boom year and the succeeding slump year has been, in severe cases, between 15 and 25 per cent.
+
+Since these figures are averaged over a year, the variation between the top of the boom and the bottom of the slump is appreciably greater. In Business Cycles (pp. 343–354) Prof. Wesley Mitchell has discussed somewhat fully the amplitude of Business Cycles from 1878 to 1923, including thirteen major movements. The general effect of five different indexes of business activity is to indicate, with some considerable show of consistency, that on the average business is about 13 per cent below normal at the trough of a depression and about 13 per cent above normal at the peak of a boom; the maximum figures in each case being about 25 per cent below and above respectively.
+
+The figures for the fluctuation of employment in Great Britain, based on the Trade Union percentages (1921 and 1922 are 134 per cent below 1920), are considerably less than the above—as one would expect, because these percentages do not adequately reflect partial employment and reduced intensity of employment. In the United States the decline in the volume of employment from the peak in 1920 to the trough of the depression in 1921–22 was about 30 per cent in Factories, Railways and Mines, and 16½ per cent for employments as a whole-agriculture, retail trade, and domestic and personal service, with a drop of 3 to 4 per cent, bringing down the average.
+
+The fluctuations in business activity do not measure, of course, the fluctuation in the national income, but much exceed it. For the national income also includes personal services and the use of fixed consumption capital, both of which are much steadier than the above, and in the case of Great Britain-income from foreign investments. Even less does it measure the fluctuation of national consumption; for in good times investment is increased and in bad times it [111]{#v2p111 .pagenum}is diminished. For example, Mr. King's figures for the physical volume of Retail Trade in the United States do not show a difference of more than 7 per cent between boom and slump. This is in accordance with other indications. We should not estimate the order of magnitude of the variation of consumption between boom and slump at above 10 per cent.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 111: reconstruct from the page image -->
+```
+Assuming, then, that the peak of "business
+```
+:::
+
+activity" is 25 per cent above normal in the most severe cases and 13 per cent above in a credit cycle of average severity, with the trough correspondingly below, the amplitude of the fluctuation in the demand for working capital will be by no means so wide, since it is governed by the average rate of employment of the factors of production over a period equal to the length of process and also covers the financing of normal and seasonal stocks which do not fall away so severely as employment. On a balance of considerations we may perhaps assume, at least for purposes of illustration, that the amplitude of the fluctuation in the demand for working capital will be about a third that of the fluctuation in "business activity", that is to say, 15 per cent from peak to trough in severe cases and 10 per cent in the more usual type of case. It should be noted, in passing, that the dates of maximum and minimum demands for working capital will not coincide with the dates of maximum and minimum "business activity", but will, generally speaking, be subsequent.
+
+If these rough indications can be accepted, the impairment in the fund of Great Britain's working capital between boom and slump in 1920–22 was of the order of £250,000,000, measured in the prices of 1924, namely, 15 per cent of £1,650,000,000, with a figure of (say) £1,750,000,000 for the boom and £1,500,000,000[^v2p111n1] [112]{#v2p112 .pagenum}for the slump. As before, I do not claim statistical accuracy for these figures. But they will serve to illustrate my argument, as indications of the order of quantity which we are dealing with in extreme cases.
+
+What is the relation between £250,000,000 and a year's normal savings at the same date? The most reliable estimates of the present level of savings in Great Britain put them at about £500,000,000 per annum. The figure in 1922–23 was probably somewhat lower-say £400,000,000 to £450,000,000. Thus the depletion of working capital between boom and slump may on this occasion have represented fully half of a year's savings.
+
+Generally speaking, the normal percentage of the national income saved is put at 12 to 15 per cent. If, therefore, Working Capital is normally 40 to 50 per cent of the national income and fluctuates 10 to 15 per cent, the fluctuations in Working Capital are from a third to a half of a year's savings.
+
+We must not suppose, however, that the whole or even the greater part of current savings is available for the replenishment of working capital. For in equilibrium the whole of current savings, apart from the normal growth of working capital, is available for additions to fixed capital, and the investment market is mainly organised with this situation in view. Moreover, some additional foreign investment is going on all the time; new building never stops; and in these and other ways a substantial part of new savings is being drawn away at all times into fixed capital. Moreover, some of the goods already in process will be destined to emerge in the shape of fixed capital.
+
+When, therefore, the time comes for the replenishment of working capital, it may be impossible to effect this rapidly without rupturing the equilibrium of prices and incomes. Even if appropriate steps are taken in good time, two years or more may elapse before working[113]{#v2p113 .pagenum} capital can be restored; and if such steps are not taken, a longer interval will be required.[^v2p113n1]
+
+It may be equally impossible when employment is diminishing to compensate the impairment of working capital by increased investment in other directions. Thus the mere fact of a falling rate of employment will almost necessarily diminish the rate of investment; although the full extent by which net investment falls off at such a time may be concealed from us by our being so accustomed to measure investment mainly by reference to the volume of new capital issues and the addition to the stock of fixed capital in the shape of houses and the like, which do not fall off so markedly. For example, the Economist's total of new issues on the London Market (excluding British Government issues which were for the purpose of funding short-dated debt) were as follows:
+
+> Nominal Total.
+
+> Price Level.\*
+
+Total corrected for Price Level.
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+1919
+```
+:::
+
+> £211,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+162
+```
+:::
+
+> £130,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+1920
+```
+:::
+
+> 330,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+194
+```
+:::
+
+> 170,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+1921
+```
+:::
+
+> 186,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+125
+```
+:::
+
+> 149,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+1922
+```
+:::
+
+> 204,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+100
+```
+:::
+
+> 204,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+1923
+```
+:::
+
+> 194,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 113: reconstruct from the page image -->
+```
+100
+```
+:::
+
+> 194,000,000
+
+> \* Wholesale Index.
+
+Thus if new issues were an accurate indication of the rate of investment, the latter would have been actually greater in the slump year 1921 than in 1919. But when we remember that the fund of working capital was being rapidly built up after the war, during 1919 and part of 1920, and was being not less rapidly depleted in 1921, the figures bear a different complexion. The following calculation is not based on statistical data, but is a not unplausible guess as [114]{#v2p114 .pagenum}to what may have happened-intended to illustrate my argument rather than to state an historical fact:
+
+> (Price Level of 1923) Net Addition to Fixed Capital, including Foreign Working Capital.
+
+Total Net
+
+> Investment.
+
+Investment. £ £ £
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1919
+```
+:::
+
+> 280,000,000 + 120,000,000 400,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1920
+```
+:::
+
+> 370,000,000 + 120,000,000 490,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1921
+```
+:::
+
+> 275,000,000 250,000,000 25,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1922
+```
+:::
+
+> 330,000,000 + 75,000,000 405,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1923
+```
+:::
+
+> 370,000,000 + 50,000,000 420,000,000
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1924
+```
+:::
+
+> 390,000,000 + 100,000,000 490,000,000
+
+Since the top of the boom came in the middle of 1920 and the bottom of the slump in the middle of 1921, our net investment during the first half of 1921 may well have been negligible. At the end of 1924 an additional working capital of at least £50,000,000 may still have been required to permit full employment of the factors of production available at that date. The replenishment of the stock of working capital in the United States after 1921 was for various reasons much faster.
+
+Let us check this against the Economist's rough estimate of the net National Income (Oct. 4, 1924)—again only for purposes of illustration:
+
+> (£1,000,000's-prices of 1923)
+
+> Economist Net Net Investment
+
+Consumption.
+
+> Income. (as above).
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 114: reconstruct from the page image -->
+```
+1920
+3,480
+490
+2,990
+1921
+2,816
+25
+2,791
+1922
+3,140
+405
+2,735
+1923
+3,470
+420
+3,050
+```
+:::
+
+These figures are open to many criticisms-I believe [115]{#v2p115 .pagenum}all the Economist's figures to be too low absolutely but the figure of income in 1921 to be relatively too high—but for showing the possible order of magnitude of the fluctuations between one year and another they have their value.
+
+Now the point of these illustrative figures is as follows. It was impossible for the volume of production and employment early in 1922 to recover to the level of the spring of 1920, unless the revolving fund of working capital could be restored pari passu, or unless there was a very substantial fall in real wages.[^v2p115n1] But once this fund had become impaired by the events of 1920–21, a very rapid restoration of working capital could not occur except by a great increase of total investment or by a substantial reduction in the proportion of income emerging in a fixed form. Now the first was not practicable without severe inflation, except over a period of time. Nor, for several reasons, was the second—for example, it was not practicable to abandon new building; moreover, the usual proportion of goods in process at the time would be already destined to emerge in fixed form, and time—probably the best part of a year—would be required to modify this; and finally, a certain proportion of the Factors of Production being specialised for the production of fixed capital, an attempt at curtailing fixed investment too drastically would do as much harm to the volume of employment in one direction as it did good in another. Furthermore, owing to the world-wide character of the slump, it was not easy to attract fresh working capital from abroad in the shape of raw materials and half-finished goods, as Germany did in 1925. Thus a monetary policy designed to facilitate a rapid increase in the rate of production and employment would have involved, almost certainly, an excess of investment over saving. [116]{#v2p116 .pagenum}It is evident, therefore, that fluctuations in the amount of Working Capital are so large that they can, on occasion, be an important factor in bringing about a disequilibrium between the rates of Saving and of Investment.
+
+The above discussion deals mainly with the statistical and quantitative side of Working Capital. The Theory of Working Capital has, however, suffered much neglect in its general aspects. In working out the argument of this Treatise, I found that I had to give considerable thought to this subject, if only to clear up my own mind. In the subsequent sections of this chapter I have ventured to introduce a summary of the results.
+
+## (ii.) The Theory of Working Capital {.unnumbered}
+
+The definition of "Working Capital" given in Chapter 9 (Vol. i.) needs to be expanded. I define Working Capital as being the aggregate of goods (and the cost of Working Capital as the cost of the aggregate of goods) in course of production, manufacture, transport and retailing, including such minimum stocks, whether of raw materials or of finished products, as are required to avoid risks of interruption of process or to tide over seasonal irregularities (e.g. intervals between harvests or fluctuations of individual harvests about the mean). It does not include surplus stocks, which constitute liquid capital. But it includes without distinction goods in process, such as food and textiles, which will emerge as liquid income, the consumption of which will be spread over a short time, and goods in process, such as houses and railways, which will emerge as fixed capital, the consumption of which must be spread over a period, and are not immediately available. The amount of Working Capital, thus defined, depends upon:
+
+[117]{#v2p117 .pagenum}(1) The rate of in-put (i.e. the rate at which the product has been started into the machine of process) over a period of past time equal in length to the duration of the process.
+
+\(2) The intensity with which the Factors of Production are being and have been employed on a unit of the product at each stage of the process.
+
+\(3) The duration of the process upon which the Factors of Production are employed.
+
+\(4) The rate per unit of time of the cost of production, i.e. the rate of earnings of the Factors of Production per unit of efficient work applied to the product; which we may call, for short, the rate of wages.[^v2p117n1]
+
+\(5) The value of the stocks which must be carried to tide over the irregularities of the Seasons.
+
+It is not difficult to reach from this a formula for the total volume of Working Capital, in the most general case. If we define the "rate of employment" at any time as the sum of the number of units of product at each stage of process each multiplied by the intensity of employment at that stage, then it is obtained by integrating (in respect of time) the rate of employment multiplied by the rate of wages, back to the beginning of all the processes not yet finished. It may, however, be more illuminating to use for illustration the simplest case—namely, where the rate of in-put of the product and the rate of the intensity of employment of the Factors of Production have both been constant. In this case the volume of working capital required is equal to the rate of employment multiplied by half the duration of process multiplied by the rate of the cost of production (working capital = employment × length of process × rate of wages). Thus, since the wages bill per unit of time is equal to the volume of employment[^v2p117n2] [118]{#v2p118 .pagenum}at that time multiplied by the rate of wages, we may also express this by saying that the volume of working capital is the wages bill at any time multiplied by half the duration of process (working capital = wages bill x
+
+length of process). Further, in the simplest case, where the rate of in-put and the intensity of employment at each stage of process are both steady, it follows, since the wages bill is equal to the rate of in-put, multiplied by the rate of wages, multiplied by the length of process, that working capital = rate of in-put x rate of wages × half the square of the length of process. The factor one-half comes into the above expressions, because, if the rate of process is constant at all stages of the process, the aggregate of product in process at any time is on the average half-finished. But this particular figure is for purposes of illustration only. If employment is applied more intensively at some stages of the process than at others (which is likely to be the case), or if the rate of in-put has been unsteady, some other figure would be appropriate.
+
+Let us take these factors in turn.
+
+\(1) When products have been started into process at a steady rate, and there has been no change in the intensity of employment or in the duration of process, so that the rates of in-put and out-put are both steady, it follows that the rate of employment corresponds to the rate of out-put, and the amount of employment multiplied by the rate of wages is equal to the cost of production of current out-put, so that earnings are equal to cost of out-put. If, however, the rate of in-put is not steady and employment fluctuates, the position is not so simple, and the expression "volume of production" becomes ambiguous. It is sometimes not clear whether we mean by it the volume of employment or the volume of out-put. In the "long-run" the average volume of out-put must obviously be governed by the average volume of employment. But during fluctuations they will temporarily separate. [119]{#v2p119 .pagenum}For during a slump the volume of employment will fall off much faster and sooner than the volume of out-put; and during a boom it will recover much quicker. Similarly, the aggregate demand for working capital will fall off during a slump, and will recover during a boom, more rapidly than out-put but less rapidly than employment. Statistics of out-put indicate what employment has been; statistics of employment indicate what out-put will be; whilst the demand for working capital depends upon those past figures of employment which are not yet so distant as to have been reflected in out-put. It will be best, therefore, to use "volume of production" to mean, not the current volume of out-put, but the volume of employment of the Factors of Production. Thus-taking the duration of process, for purposes of illustration, at six months—the level of employment at the beginning of a period of six months could be deduced from the statistics of average daily out-put during the six months; whilst to obtain the volume of working capital at the beginning of the six months we must take the daily average out-put during the six months, each daily item being weighted according to the length of time between that day and the end of the six months.[^v2p119n1]
+
+Mistakes are often made, both by those who seek to explain past events and by those who seek to forecast future ones, through their paying insufficient attention to the time-lag between the three manifestations-out-put, demand for working capital, and employment. The following is an example. The imports of raw material into Great Britain may be regarded as a rough indication of the rate of in-put, and manufactured exports as a rough indication of the rate of out-put. Thus in the early stages of the slump when in-put is [120]{#v2p120 .pagenum}falling, but out-put has not yet fallen, we should expect exports to gain on imports. In the early stages of the boom, on the other hand, when in-put is rising, but out-put has not yet risen, we should expect imports to gain on exports.
+
+\(2) When trade is brisk, particularly when it first begins to recover after a slack period, it may be possible to increase the intensity of employment, i.e. the amount of the factors of production applied per unit of time to a unit of product in process, with the result of accelerating the rate of process and shortening the duration of process. If the reviving demand is for "early delivery", so that a premium can be obtained for extra speed, the business world has, indeed, a strong inducement to accelerate the rate of process by increasing the intensity of employment. It follows that an extra demand for working capital corresponding to an increased volume of employment may be partly offset by a faster rate of process. If the duration of process is halved by doubling the intensity of employment, the demand for working capital is (eventually), other things being equal, halved.
+
+On the other hand, when the volume of goods in process is approaching the maximum of which the available instruments of process are capable, there is apt to be a retardation of rate, owing to the fact that, the relative supply of the different instruments of process being not perfectly balanced, the rate is limited by the capacity of that one of which the supply is least adequate. In other words, "congestion" takes place at some stage of the process.
+
+\(3) The average duration of process may increase as a result, either of diminished intensity of employment (which we have just dealt with), or of a change in technical processes (which is likely to take place slowly rather than suddenly), or of an increase in the scale of production of goods having, for technical reasons, a long duration of process, relatively to the production of goods [121]{#v2p121 .pagenum}having a short duration of process. This last may sometimes, but not always, be important over short periods. A boom in textiles requires more working capital per unit of value of ultimate product than a boom in steel rails. A boom in China tea requires more working capital than a boom in local blackberries.
+
+\(4) The effect on the cost of working capital, measured in money, of an increased rate of wages of the Factors of Production, may be of great importance. If, for instance, as the demand for labour increases, wages rise, then each unit of production will require, for its wages bill, more expenditure than before.
+
+A relative rise of wages in certain industries may have effects on the cost of working capital of considerable importance, if it takes place in industries which require much working capital relatively to those which require less. Probably the greater part of the normal demand for working capital comes from building, from textiles in process, and from that part of the produce of the earth which is subject to seasonal harvests but is consumed at a steady rate through the year—much out of proportion to the importance given to these in many index numbers of wholesale prices. A slump in textiles and a relatively low price for farm products (unless due to abundant harvests), such as was experienced in 1921–23, which meant low wages to the Factors of Production, taken as a whole, in these industries, must have greatly diminished the demand for working capital. The revival of wheat prices (and of cereals generally) in 1924 must have greatly increased it.
+
+Changes in the relative wages of the Factors of Production in different industries and changes in the volume of production are probably the two preponderant causes, as a rule, in bringing about sharp fluctuations in the money-cost for working capital. But there [122]{#v2p122 .pagenum}are also the fluctuations arising out of changes in the amount of seasonal stocks to be carried, which we must now consider.
+
+\(5) According to the definitions of this chapter, Working Capital has to provide for carrying seasonal stocks between harvests (for such carrying is a form of "process") and also for fluctuations in the
+
+carry-over" from one harvest to another, in so far as such carry-over is required by the unavoidable variations of individual harvests round the mean harvest. On the other hand, a net prospective surplus, taking one season with another, due to a mistake involving a relative over-production, belongs to liquid capital. Since, however, a good harvest tends to diminish, and a bad harvest to increase, the relative price of the crop affected, the aggregate value of the working capital required to carry the crop may or may not move in the same direction as the size of the crop. To illustrate this, let us suppose that a normal wheat harvest is 100 and a normal carry-over 20, that the amount of wheat consumed has to be carried for six months on the average and that the carry-over has to be carried for twelve months. With a normal carry-over and a normal harvest of 100 let the price be p, with a 110 harvest p₁ and with a 90 harvest p.. Let us assume that consumption is constant at 100 in all these cases. Then the amount of £-months working capital required is:
+
+> Normal harvest
+
+Good harvest following
+
+> normal position
+
+Bad harvest following
+
+> normal position
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 122: reconstruct from the page image -->
+```
+7
+```
+:::
+
+6 × 100 × p + 12 × 20 × p = 840 p 6 × 100 × p₁ + 12 × 30 × p₁ = 960 P1
+
+> 6 × 100 × p₂ + 12 × 10 × p₂ = 720 p2
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 122: reconstruct from the page image -->
+```
+7
+```
+:::
+
+Suppose p₁ = p and pa=ip: in that event the demand for working capital is the same in each case. If the variability of price, in relation to supply, is less, [123]{#v2p123 .pagenum}then the good harvest takes most capital (whether working or liquid); if the variability of price is greater, then the bad harvest takes most capital. For simplicity of illustration it is here assumed that the prices p, p₁ and p. rule throughout the season. Prior to harvest, however, the cost of production, which may not vary much between the three cases, will in fact govern the cost of working capital, and the prices assumed will primarily affect the value of working capital required between harvest and consumption. Further, the fluctuations in the value of working capital required may be partly supplied out of the corresponding windfall profits or losses accruing to farmers.
+
+Some interesting statistics for wheat in the United States, which have a bearing on the above, have been compiled by the Food Research Institute of Stanford, California (Wheat Studies, Feb. 1928, "Disposition of American Wheat since 1896, with special reference to changes in year-end stocks"). Over a period of thirty years the Institute finds that in the thirteen large crop years, with an average excess of 80 million bushels, 38 million went into increased exports, 4 million into increased consumption, and 38 million into increased stocks; whilst in the seventeen small crop years, with an average deficiency of 63 million bushels, 30 million came from decreased exports, 4 million from decreased consumption,[^v2p123n1] and 29 million from decreased stocks. Since the average crop during this period was 777 million bushels and the average end-year stock 166 million, the average large crop was 113 per cent, the average small crop 92 per cent, and the average end-year stock 21 per cent of the average crop. The maximum end-year stock over the thirty years, apart from the abnormalities of the war years, was 25 per [124]{#v2p124 .pagenum}cent and the minimum was 8 per cent of an average crop.[^v2p124n1]
+
+## (iii.) Productive and Unproductive Consumption {.unnumbered}
+
+The substitution of the production of fixed capital for the production of consumption goods necessitates investment; and the previous decisions, which have resulted in this increase of fixed capital, since they have caused more income to emerge from the process of production in a non-available form and less in an available form than would otherwise have been the case, require a reduction in the level of current consumption below what it need have been otherwise.
+
+An increase in working capital resulting from an increased volume of production and employment (and not from a lengthening of the productive process) also necessitates investment; but in this case investment does not require any reduction in the level of consumption below what it would have been if the increase in production had not taken place.
+
+That is to say, an increase in working capital due to increased employment does not involve an equal abstention from, or a reduction of, current consumption by the community as a whole, as does an increase in fixed capital, but mainly a redistribution of consumption from the rest of the community to the [125]{#v2p125 .pagenum}newly employed. Investment, which requires a redistribution of current consumption but no reduction in its aggregate, may be said to substitute productive consumption for unproductive consumption.
+
+Thus we may define "unproductive consumption as consumption which could be forgone by the consumer without reacting on the amount of his productive effort, and "productive consumption as consumption which could not be forgone without such a reaction. Further, it may be possible to redistribute consumption in a way which increases production, whenever the unfavourable reaction on the producer whose consumption is reduced is less than the favourable reaction on the producer whose consumption is increased.
+
+Thus whenever available income is transferred from an individual qua unproductive or relatively unproductive consumer to an individual qua productive or relatively productive consumer, it follows that the amount of production is increased, and vice versa. When, therefore, such a transference is effected, there is, in spite of there being no decreased consumption of available income, an increment to the wealth of the community in the shape of an increment of non-available income which serves to increase the volume of net investment—this increment being brought about by increased production and not by diminished consumption.
+
+Nevertheless, this too requires diminished consumption on the part of particular individuals, namely, those who would otherwise have consumed what is actually being consumed by the newly employed factors of production. This reduction of unproductive consumption and substitution of productive consumption instead may be brought about, as we have seen, either by individuals voluntarily saving a part of their money-incomes or by a reduction in the purchasing power of these money-incomes as the result of a [126]{#v2p126 .pagenum}rise in prices which transfers some part of their real-incomes into the control of individuals who will direct it towards productive consumption.
+
+At any time, therefore, a community has two sets of decisions to make the one as to what proportion of future income shall be available for consumption and what proportion shall consist of fixed capital, the other as to what proportion of present income shall be consumed productively and what proportion shall be consumed unproductively. The first set of decisions is that which is ordinarily in mind when we think of saving and of investment. But it is on the second set that employment and unemployment depend. Full employment of the factors of production requires a redistribution, not a reduction, of the aggregate of consumption. It would seem obvious that circumstances can conceivably exist in which-failing any other method of redistributing consumption—it would be better to redistribute it by a Profit Inflation (an Income Inflation, be it noticed, is quite useless for this purpose, unless it is used for the purpose of granting a direct dole to a particular industry or locality to enable a wage to be paid to productive labour greater than the marginal value of its product) than to allow Unemployment to continue; in which, that is to say, the evil of not creating wealth would be greater than the evil that the wealth, when created, should not accrue to those who have made the sacrifice, namely, to the consumers whose consumption has been curtailed by the higher prices consequent on the Profit Inflation.
+
+Additions to fixed capital, to liquid capital and to working capital are, all of them, only possible as the result of allowing an interval of time to elapse for the community as a whole between the date of the disutility of doing work and the date of the actual enjoyment of income. But the form of investment which results from additional employment of the factors of production [127]{#v2p127 .pagenum}without immediate additional consumption for the community as a whole does not, nevertheless, consist in the community's abstaining from the consumption of available income, but in their allowing it to be consumed by persons who are engaged in a productive process which will not yield its income in return until after the lapse of a certain length of time.
+
+So long as unemployment and unproductive consumption are allowed to exist side by side, present total net income and future available income are less than they might be; and nothing is required to mend the situation except a method of transferring consumption from one set of individuals to another.
+
+## (iv.) The True Wages Fund {.unnumbered}
+
+In a static equilibrium of production there is no need for any net addition to working capital. For working capital is a revolving fund, the maintenance of which requires no new saving or investment, when once it has been established at the requisite level. Even when a steady addition is needed to working capital year by year, to provide for increased population or for a longer technique of production, such gradual additions are not likely to absorb a large proportion of current savings.[^v2p127n1] Nor in a state of perfectly balanced equilibrium between production and consumption is there a need for any liquid capital. Thus it is natural to measure new investment mainly by reference to the net additions to fixed capital.
+
+Counsel has been darkened in this matter by a famous confusion of the Classical Economists and by the failure of their successors, who detected the confusion, to perceive the truth which lay, nevertheless, at the centre of the confusion. The Classical Economists [128]{#v2p128 .pagenum}emphasised the distinction between fixed capital and what they called "circulating capital". But they did not clearly distinguish my third category of capital, namely, "goods in process or working capital, which is not identical with their "circulating capital ". They appreciated the necessity of a fund to support labour during the period of production; but they overlooked the continuous character of production and out-put, and confused the working capital, which is provided by continuously feeding the flow of available income back into the machine of process, with the liquid capital or goods in stock at the commencement of any period of process. They did not clearly perceive that the capital to keep labour in employment is found, not in the stocks of goods already available, nor by abstention from the consumption of available income, but by decisions which have the effect (a) of determining what proportions of the goods emerging from the machine of process are in fixed and in liquid form respectively, and (b) of applying the flow of available income in one way instead of in another, namely, by supporting productive consumers instead of unproductive consumers.
+
+According to their doctrine of the "Wages Fund", as it is generally called, it was impossible to set labour to work upon the handling of "goods in process", or rather to pay wages to labour for such work, in excess of the "circulating capital" or fund of ready goods which had been previously saved and was, therefore, available to support labour during the interval of time which must elapse before the goods in process could emerge in the form of income, ready for use.[^v2p128n1][^v2p128n2][^v2p128n3]
+
+::: {.ocr-display}
+<!-- OCR of displayed material (equation/table/diagram) from p. 128: reconstruct from the page image -->
+```
+3
+```
+:::
+
+[129]{#v2p129 .pagenum}Mill's statement, that wages mainly depend on the proportion between "the number of the labouring class who work for hire" and "the aggregate of what may be called the Wages Fund which consists of that part of circulating capital which is expended in the direct hire of labour", was incorrect, mainly because, in Marshall's words,[^v2p129n1] "it suggested a correlation between the stock of capital and the flow of wages, instead of the true correlation between the flow of the products of labour aided by capital and the flow of wages". But it has proved injurious to clearness of thought to demolish this doctrine without putting anything into its place.
+
+For if "circulating capital" is identified not merely with liquid capital or goods in stock", but with liquid stocks plus the flow of available income accruing during the period of process, then the Doctrine of the Wages Fund embodies an important truth, without which the nature of the productive process through time and its relation to capital and to saving cannot be understood. It is the flow of income, available for consumption by the factors of production, which constitutes the true Wages Fund; and it is the distribution of this Fund between relatively productive and relatively unproductive consumption which determines the volume of employment and of output. ،،
+
+[^v2p103n1]: As Mr. Hawtrey maintains; vide Trade and Credit, pp. 126 and 156.
+
+[^v2p105n1]: These figures are based on calculations made by Mr. W. C. D. Whetham and published by him in the Economic Journal, December 1925. In the case of a mixed farm his figures in months are: For the Mixed Farm. For the Dairy Farm. Cereals 13–6 to 14–5 Milk 7–65 Cattle 17–7 Fat pigs: 3–9 Milk 8–3 Poultry and eggs 3.0 Sheep and wool 15–0 Weighted average 7–01 Pigs 8–6 Weighted average 13–77
+
+[^v2p105n2]: W\. R. Ingalls, Wealth and Income of the American People, 1923, p. 150, quoted by Wesley Mitchell, Business Cycles, p. 96.
+
+[^v2p106n1]: Cf. Flux, "The National Income", Stat. Journ., 1929, Parts I. and II.
+
+[^v2p108n1]: Published by the London and Cambridge Economic Service. To preserve the continuity of record I have given Mr. Rowe's figures as originally published. He has since revised materially the figures for the later years. This index has not been corrected for secular trend.
+
+[^v2p108n2]: Snyder, Business Cycles and Measurements, p. 239. This index is based on 87 items and is uncorrected for trend.
+
+[^v2p111n1]: Dr. Ingalls (quoted by Wesley Mitchell, op. cit. p. 154) thinks that in 1920–22 savings (probably meaning what I call investment) in the United States shrank to about half their normal figure-say from 14 to 15 per cent of the national income to a figure of 7 to 8 per cent.
+
+[^v2p113n1]: Professor Wesley Mitchell's tabulations (Business Cycles, p. 338) indicate that the mean duration of a period of advance is just under two years and the maximum duration about three years.
+
+[^v2p115n1]: In Great Britain the greater part of the fall in real wages was in fact postponed until the middle of 1922.
+
+[^v2p117n1]: "Wages" here includes the remuneration of all the Factors of Production.
+
+[^v2p117n2]: I am neglecting, in the next few paragraphs, the working capital required to carry seasonal stocks. 3" Employment" here means the employment of all the Factors of Production.
+
+[^v2p119n1]: Although I am no longer assuming in this example that the rate of in-put is steady, I am still making the simplifying assumption that the intensity of employment is steady at each stage of the process.
+
+[^v2p123n1]: Incidentally this shows a very inelastic demand on the part of consumers, maximum consumption being only one per cent above minimum consumption in spite of wide fluctuations of price.
+
+[^v2p124n1]: Those who pay attention to the correlations between harvests and credit cycles may be interested in the following. Taking July stocks of wheat of less than 100 million bushels as abnormally small, and of more than 150 million as abnormally large, the July's of minimum stocks are 1898, 1905, 1908 and 1909, and the July's of maximum stocks are 1896, 1899, 1900, 1907 and 1923 (leaving out the war years). All of the former dates are on the upward phase of a credit cycle, and all of the latter, except 1899, are on a downward phase. The result is paradoxical, and I do not know what conclusion, if any, to draw from it. It might be found, however, that, as a result of the disproportionate influence of a large crop on prices owing to the necessity of bringing exports down to a price attractive to the world market, the purchasing power of the agricultural community is markedly superior in small stock years.
+
+[^v2p127n1]: If working capital is increasing at 3 per cent per annum, this is probably not more than 10 per cent of the annual savings. Vide p. 112 above.
+
+[^v2p128n1]: For the precise meanings which Adam Smith, Ricardo, and J. S. Mill severally attached to this term, see Marshall's Principles of Economics, p. 75.
+
+[^v2p128n2]: For a critical account of the history of this doctrine see Marshall's Principles of Economics, Appendix J.
+
+[^v2p128n3]: This doctrine, besides the mistake of confusing "working capital" with "liquid stocks", also involved a secondary error, in that it confused the fund available for supporting and rewarding all the factors of production with the fund available for the payment of wages in particular-overlooking the fact that, even though the Fund remained constant, its proportionate division between the several factors of production could, nevertheless, be varied. Indeed it was criticism of this mistake, rather than of its more fundamental error, which finally led J. S. Mill to abandon the Wages Fund.
+
+[^v2p129n1]: Principles of Economics, p. 545.

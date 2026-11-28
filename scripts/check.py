@@ -30,7 +30,12 @@ def main(vol):
     checks = []
     for n in nums:
         path = os.path.join(ROOT, "text", f"vol{vol}", f"ch{n:02d}.qmd")
-        s = open(path, encoding="utf-8").read()
+        if os.path.exists(path):
+            s = open(path, encoding="utf-8").read()
+        else:
+            # a chapter temporarily split into halves (ch30a.qmd, ch30b.qmd)
+            parts = sorted(glob.glob(os.path.join(ROOT, "text", f"vol{vol}", f"ch{n:02d}?.qmd")))
+            s = "\n\n".join(open(x, encoding="utf-8").read() for x in parts)
         out = []
         status = re.search(r"^status:\s*(\S+)", s, re.M)
         status = status.group(1) if status else "?"

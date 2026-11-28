@@ -1,0 +1,151 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Proportion of Savings-Deposits to Cash-Deposits {#ch-23}
+
+[7]{#v2p7 .pagenum}
+
+[The]{.smallcaps} meanings of Savings-deposits and of Cash-deposits have been defined in Chapter 3, and their relationships to the Financial Circulation and the Industrial Circulation in Chapter 15. Since the two together make up the total deposits, it follows that a fluctuation in the proportion of the Savings-deposits to the total deposits is liable to react on the volume of the Cash-deposits, and in particular on that of the Income-deposits, unless it is deliberately counteracted by a corresponding fluctuation in the volume of the total deposits. In this chapter we shall consider, on the basis of the statistical evidence, the extent to which the proportion of the Savings-deposits fluctuates in actual experience, so as to be in a position to consider the magnitude of the reaction of these fluctuations on the general monetary situation.
+
+We saw in Chapter 3 that Deposit Accounts in England and Time Deposits in the United States roughly correspond to the Savings-deposits, whilst Current Accounts in England and Demand Deposits in the United States roughly correspond to the Cash-deposits. In the United States the law requires that the amounts of Time Deposits and Demand Deposits respectively shall be separately published, so that there is no difficulty in obtaining statistical *data*—provided we can regard fluctuations in Time Deposits as approximately representative of the Savings-deposits.[8]{#v2p8 .pagenum} But in England it has been impossible hitherto to obtain any reliable indications, except by the courtesy of the banks themselves.
+
+1\. *England*.—As a result, however, of inquiries, which, though not exhaustive, represent a fair sample, I have obtained indications which are very interesting indeed and will serve to illustrate the practical, as well as the theoretical, importance under the present British banking system of transferences backwards and forwards between the deposit and the current accounts. At the same time we must remember, what has been pointed out in Chapter 3, that in England the dividing line between deposit and current accounts is decidedly blurred. The bulk of the deposits are held at quite short notice—seven to fourteen days—and as a matter of actual practice are often repaid on demand, a few days' interest being deducted in lieu of notice. The deposits definitely fixed for longer periods are said to be not above a quarter to a third of the total deposit accounts.
+
+In pre-war days the normal percentage of fixed deposit to total deposits in England was generally assumed to have approached 50 per cent.[^v2p8n1] During the war deposit accounts were (relatively to the increase of deposits generally) very greatly depleted, and by 1919 they seem to have stood at not much more than one-third of the total deposits instead of one-half. On the basis of such information as I have been able to obtain from bankers,[^v2p8n2] the annual percentages of deposit and current accounts to total deposits seem to have moved as follows:
+
+[9]{#v2p9 .pagenum}[Percentage of Deposit Accounts and Current Accounts to Total Deposits in England]{.smallcaps}
+
+|  | Deposit Accounts. | Current Accounts. |
+|:--|:-:|:-:|
+|  | Per Cent. | Per Cent. |
+| 1913 | 48 | 52 |
+| 1919 | 34 | 66 |
+| 1920 | 38 | 62 |
+| 1921 | 44 | 56 |
+| 1922 | 44 | 56 |
+| 1923 | 43 | 57 |
+| 1924 | 44 | 56 |
+| 1925 | 45 | 55 |
+| 1926 | 46 | 54 |
+| 1927 | 46 | 54 |
+| 1928 | 47 | 53 |
+| 1929 | 48 | 52 |
+
+Thus there has been a progressive restoration in the proportion of deposit accounts towards the pre-war figure almost uninterruptedly from 1919 to 1929.
+
+Since the Midland Bank and Lloyds Bank now publish their percentage figures month by month—examples which will, I hope, be followed by the other banks—it will be useful to quote these figures alongside the more comprehensive estimate given above:
+
+[Percentage of Deposit Accounts to Total Deposits]{.smallcaps}
+
+|  | Midland Bank. | Lloyds Bank. |
+|:--|:-:|:-:|
+|  | Per Cent. | Per Cent. |
+| 1919 | 28.6 | 39.3 |
+| 1920 | 33.8 | 43.3 |
+| 1921 | 39.7 | 49.3 |
+| 1922 | 40.0 | 50.3 |
+| 1923 | 40.2 | 48.5 |
+| 1924 | 41.5 | 49.0 |
+| 1925 | 42.7 | 50.4 |
+| 1926 | 43.7 | 51.4 |
+| 1927 | 44.3 | 52.6 |
+| 1928 | 44.7 | 53.6 |
+| 1929 | 46.8 | 54.8 |
+| 1930 (6 mos.) | 48.3 | 55.5 |
+
+[10]{#v2p10 .pagenum}These figures show that the changes in the relative proportions of deposit and current accounts have been sufficiently large to cause the movements in total deposits to be a very misleading guide to the movements in current accounts—as is clearly brought out by the following table:
+
+|  | Average Total Deposits of Nine Clearing Banks. 1924 = 100. | Assumed Proportion of Current Accounts to Total Deposits. | Calculated Total of Current Accounts. 1924 = 100. |
+|:--|:-:|:-:|:-:|
+| 1919 | 90\* | 66 | 106 |
+| 1920 | 100\* | 62 | 111 |
+| 1921 | 108 | 56 | 108 |
+| 1922 | 106 | 56 | 106 |
+| 1923 | 100 | 57 | 102 |
+| 1924 | 100 | 56 | 100 |
+| 1925 | 99 | 55 | 97 |
+| 1926 | 100 | 54 | 96 |
+| 1927 | 103 | 54 | 99 |
+| 1928 | 106 | 53 | 100 |
+| 1929 | 108 | 52 | 100 |
+
+\* Estimated figures. The actual figures have never been published.
+
+Thus, if these estimates are correct,[^v2p10n1] whilst total deposits may have been no higher in 1920 than in 1926, current accounts were 16 per cent higher. The continual transference from current to deposit account, brought about by the gradual recovery of the deposit accounts after their war depletion to their normal pre-war proportion, was, in fact, operating as a concealed measure of deflation, sufficient—assuming that it affected the Business-deposits and the Income-deposits equally—to explain a drop in the price-level of about 20 per cent without the [11]{#v2p11 .pagenum}help of any change in the volume of the total deposits.
+
+These figures are particularly helpful towards explaining the magnitude of the fall of price-levels between 1920 and 1923, which was quite out of proportion to the fall, if any, in the total deposits, and also their subsequent history between 1923 and 1926. Between 1923 and 1926 the total Bank Deposits, as published, were unchanged, whilst the Consumption Index was also almost unchanged. The Total of Current Accounts, however, as is shown by the above table, fell from 102 to 96. Since the Volume of Output was almost certainly less in 1926 than in 1923, the decrease of Current Accounts during this period supplies an important missing part of the explanation of the course of monetary events.
+
+The most striking contribution to the explanation of the course of monetary events which is supplied by the separation of the figures of Current Accounts from Total Deposits in England relates, however, to the War Period. It will be remembered that after the failure of the first War Loan in 1914, which had to be largely subscribed by the Bank of England and other Banks, there was an intensive campaign of propaganda to secure subscriptions to subsequent War Loans from the public. It was argued that subscriptions by the Banks were inflationary, whereas subscriptions from the public were not; and this argument was held to cover even the case where members of the public took money off deposit-account to pay for their subscriptions to War Loans—indeed the Banks made special "patriotic" arrangements to facilitate this course. I do not think that it was noticed at the time by anyone that this procedure was capable of becoming a potent instrument of inflation. Actually such subscriptions had the same effect as if the Banks had subscribed directly themselves[12]{#v2p12 .pagenum} and had increased their current accounts by the full amount of these subscriptions. The transference of money held on deposit-account by the public, where it was not functioning as cash at all, to the current account of the Government by whom it was expended, thus swelling other current accounts, increased the quantity of active money quite out of proportion to any observable movement in the total deposits of the banks. Some of the deposit accounts thus disturbed were probably amongst the oldest standing and most reliable accounts of this kind which the banks held. If we were to suppose that no more than one-third of the pre-war deposit accounts were invested in War Loans under the influence of patriotic propaganda, then (supposing deposit accounts to have accounted for half the total deposits before the war) current accounts would be swollen by 33 per cent and would be sufficient to support price-levels this much higher than before. The character of the Government expenditure was, in fact, such that by far the greater part of it found its way rapidly into the Income-deposits, with the result that the transferences from Savings-deposits had their full effect in diminishing the purchasing power of money. The course of monetary events in Great Britain in 1915 and 1916 is, indeed, almost a perfect illustration of the manner in which such transferences can affect prices.
+
+It is probable, therefore, that this unobserved factor of transferences backwards and forwards between deposit and current accounts played a considerable part both in the rise of British prices between 1914 and 1920 and in their fall between 1920 and 1926. We should, however, be able to judge of this more precisely as regards the past, and also to adjust our policy in the future, so as to take account of this factor, if all the Banks would agree to publish separately the figures of their deposit and of their [13]{#v2p13 .pagenum}current accounts, both retrospectively and henceforward.
+
+There is, moreover, a reform of banking practice, as well as of banking publicity, which is indicated as desirable. The present practice of the British banks is to keep the same proportion of reserves against their deposit accounts as against their current accounts. In the United States, on the other hand, this is not so. The Member Banks of the Federal Reserve System are required by law to keep a reserve of only 3 per cent against their time deposits as compared with figures of from 7 to 13 per cent against their demand deposits. This greatly mitigates the inflationary or deflationary influence on the Industrial Circulation of fluctuations in that part of the Financial Circulation which is represented by the Savings-deposits. It would tend to a smoother working of the British Banking System in its effects on industry if the banks were to work to a very low reserve percentage against deposit accounts instead of to the same percentage as against current accounts.[^v2p13n1]
+
+If, indeed, we could be assured that deposit accounts accurately corresponded to the Savings-deposits, it would be justifiable from some points of view to maintain no reserves at all against them—which would ensure that changes in the volume of the Savings-deposits need involve no changes in the aggregate of Cash-deposits. The practical argument against this course, and even against allowing a lower reserve ratio for deposit accounts than for current accounts, is the risk of encouraging banks to make private arrangements with, and concessions to, their customers, by which what were really Cash-deposits would masquerade as Savings-deposits, and so avoid [14]{#v2p14 .pagenum}the necessity of providing a reserve. It is stated (see p. 17 below) that this evasion has in fact occurred to a certain extent in the United States. If this objection is held to be a good one on practical grounds, much the same result could be reached by the Central Bank having regard to the proportion of the Member Banks' deposits held on deposit- and on current-account respectively in deciding the appropriate level at which the aggregate of the reserves of the Member Banks might be allowed to stand. At present in Great Britain it is probable that the Bank of England does not even know the proportion, and much more probable that it does not appreciate its relevance.
+
+Granted that it is often desirable that the Central Bank should pay attention to the volume of the Financial Circulation with a view to avoiding Capital Inflations or Deflations, which are liable to react sooner or later on the volume of Investment, nevertheless any change is desirable which would make it easier for the Central Bank to consider and deal separately with the Industrial and the Financial Circulations.
+
+2\. *The United States*.—This brings us to a study of the same phenomenon in the United States—though for the reason given above it cannot be as disturbing a factor there as it is in Great Britain. Nevertheless it is significant to notice that it was the growth of time deposits in the Federal Reserve System between 1925 and 1929 which made possible the great increase in the loans and investments of the Member Banks without a corresponding increase in their reserve requirements and, at the same time, without an increase in commodity prices.
+
+The statistics of the Federal Reserve System is a separate study in itself, upon which I am not qualified to embark. The following table, however, of Demand and Time Deposits respectively will serve to illustrate the significance of fluctuations, in the United States [15]{#v2p15 .pagenum}equally with Great Britain, of the ratio between Savings-deposits and Cash-deposits:
+
+[Percentage to Total Deposits]{.smallcaps}[^v2p15n1]
+
+|  | Time Deposits. | Demand Deposits. |
+|:--|:-:|:-:|
+| 1918 | 23 | 77 |
+| 1919 | 24 | 76 |
+| 1920 | 28 | 72 |
+| 1921 | 32 | 68 |
+| 1922 | 32 | 68 |
+| 1923 | 35 | 65 |
+| 1924 | 36 | 64 |
+| 1925 | 37 | 63 |
+| 1926 | 38 | 62 |
+| 1927 | 40 | 60 |
+| 1928 | 42 | 58 |
+
+Thus the upward tendency of the ratio of time to demand deposits has been more or less the same in direction and in amount in the United States as in Great Britain. Owing to the much lower percentage of reserves required against Time Deposits, this movement has permitted a substantially greater growth of available Bank Credit on a given basis of Reserves than could have existed otherwise. Moreover, if there had not been so great a growth of Time Deposits, there could not have been so great an extension of Bank Credit without raising prices. This has been a healthy development. But if the same reserve practices had been observed as in Great Britain, this growth of Time Deposits would have exercised a severe deflationary influence. Even [16]{#v2p16 .pagenum}as it is (with the requirement of a 3 per cent reserve), it has been an influence towards lower price-levels on a given basis of reserves than those reserves would have supported otherwise.
+
+The different effects of the British and American banking practices respectively as regards the percentage reserves held against Time Deposits can be illustrated by the following calculation. Taking the average reserves held in America against Demand Deposits at 11 per cent and against Time Deposits at 3 per cent, and the reserves held in Great Britain against Total Deposits at 11 per cent; then if 10 per cent of the total deposits are transferred from demand account to time account, so that time deposits increase from 30 per cent to 40 per cent of total deposits, the effect on price-levels in the United States is to bring about, other influences apart, a tendency towards a fall of 4 per cent, whilst a similar transference in Great Britain would produce a tendency for price-levels to fall 14 per cent.
+
+In fact the great growth of Time Deposits in the United States, which doubled between 1920 and 1929, allowed the Financial Circulation to increase during those years to an extent which, with British reserve usages, would have involved either a severe fall of prices resulting from the contraction of the Industrial Circulation or a proportionate increase in reserves. The British system in its anxiety to prevent the possibility of inflationary activities on the part of the banks as purveyors of money for industrial purposes allows them no elasticity in the performance of their other function, namely, of meeting the far more fluctuating requirements of the Financial Circulation. The American system, on the other hand, puts only a slight break on the expansion of the Financial Circulation.
+
+For preserving industrial stability the American system functions with the greater wisdom and effectiveness. It can be objected on the other side that this [17]{#v2p17 .pagenum}system may be capable, for this very reason, of allowing Capital Inflation to proceed to lengths which would be impossible on the British system. But if the maintenance of industrial stability and the optimum output is to be—as, on the whole, I think it ought to be—our main objective, then the American system is, nevertheless, preferable.
+
+I should add that the American statistics must be read, quantitatively speaking, with caution. The increase in Time Deposits, according to the *Report of the Federal Reserve Board* (1926), p. 8, "to some extent represents merely a transfer from demand to time deposits caused by the lower percentages of reserves required against time deposits and the greater efforts made by member banks to encourage savings accounts".[^v2p17n1] This is balanced, however, by the stringent character of the provision which reckons all funds held at less than thirty days' notice in the demand category—an excellent provision in itself, since a system is to be welcomed which encourages as strict a segregation as possible between savings deposits and cash deposits.
+
+Further, the rate of growth of Time Deposits in the United States since the war is partly due to the greater efforts now made by the Member Banks, under the stimulus of the low reserve proportion required to be held against them, to secure this business at the expense of the Mutual Savings Banks. The following table, given by Mr. W. R. Burgess (*The Reserve Banks and the Money Market*, p. 38), shows the result of combining the two classes of Savings-deposits:
+
+[18]{#v2p18 .pagenum}(In millions of dollars)
+
+| Year. | Savings Deposits. — Mutual Savings Banks. | Savings Deposits. — Time Deposits in Commercial Banks. | Savings Deposits. — Total. | Total Individual Deposits. | Per cent of Savings and Time Deposits to Total. |
+|:--|--:|--:|--:|--:|:-:|
+| 1911 | 3,459 | 4,504 | 7,963 | 15,604 | 51 |
+| 1914 | 3,910 | 4,802 | 8,712 | 18,891 | 46 |
+| 1916 | 4,102 | 5,357 | 9,459 | 22,065 | 43 |
+| 1918 | 4,382 | 7,153 | 11,535 | 24,518 | 47 |
+| 1920 | 5,058 | 10,256 | 15,314 | 32,361 | 47 |
+| 1922 | 5,818 | 11,761 | 17,579 | 36,336 | 48 |
+| 1924 | 6,693 | 14,496 | 21,189 | 41,064 | 51 |
+| 1926 | 7,525 | 17,171 | 24,696 | 47,472 | 52 |
+
+This table is chiefly interesting, perhaps, for the remarkable stability of social practices in changing circumstances which it shows; and also for the remarkable proximity between the corresponding American and British figures,—for if, to make them more nearly comparable with the above, we were to include in the case of Great Britain the Post Office Savings Bank deposits, the British pre-war and post-war percentages corresponding to the last column above would both be about 54,[^v2p18n1] as compared with 51 and 52 for the United States.
+
+3\. *Elsewhere*.—It is evident that the normal percentage of Savings-deposits to total bank-deposits will vary widely from country to country in accordance with the varying customs and traditions of the banking public. I do not venture to quote figures for European countries with any confidence, since banking statistics are apt to mean different things in different countries. Some comprehensive figures are available, however, for Germany. On March 31, 1928, [19]{#v2p19 .pagenum}83 credit banks (including the 6 principal Berlin banks) 22 State and provincial banks, and 17 Giro-zentralen, having altogether deposits of £688,000,000 (exclusive of cheques in transit), held 39 per cent of these at call within seven days, 50 per cent at more than seven days' and less than three months' notice, and 11 per cent at more than three months' notice. In the case of Australia the fixed deposits at interest, many of them fixed for one or two years, were estimated in 1927 at 60 per cent of the total deposits of £285,000,000.
+
+[^v2p8n1]: Annual averages have been given by Lloyds Bank back to 1902. The percentages of fixed to total deposits were 41.8 in 1902, about 44 from 1903 to 1905, 46.4 in 1906, and about 48.5 from 1907 to 1914. This is very similar to post-war experience. The fixed deposits seem to have been depleted by the Boer War, to have recovered steadily thereafter towards 50 per cent, and to have had this recovery sharply stimulated by the collapse of "bull" markets in 1906–7.
+
+[^v2p8n2]: The figures given are the average of indications supplied to me by three of the "Big Five". More recently two of these have published their figures.
+
+[^v2p10n1]: If they are not, I hope that the bankers who are in a position to know will correct them.
+
+[^v2p13n1]: The Royal Commission on Indian Currency (1926) has recommended (§ 161) the American arrangement for the proposed new Central Bank for India. Indian Banks are to keep 10 per cent of their demand liabilities and 3 per cent of their time liabilities with the Central Bank. Moreover, this arrangement has been in force in South Africa since 1923.
+
+[^v2p15n1]: These figures are based on the average of the amounts held on the "call" dates (3 to 5 a year); see *Thirteenth Annual Report of the Federal Reserve Roard* (1926), p. 142. The Time Deposits include postal-savings deposits. Very slightly different figures would result from taking "net demand deposits" instead of "demand deposits".
+
+[^v2p17n1]: This is confirmed by Professor Parker Willis, "Great Changes in American Banking" (*The Banker*, May 1927, p. 385), where he attributes the growth of time deposits to excessive competition between the banks, which leads them, not only to offer high rates of interest, but also to encourage customers to shift over into the time category funds which would normally have been held on demand.
+
+[^v2p18n1]: The inclusion of the Trustee Savings Banks would raise the figure by 1 or 2 per cent.

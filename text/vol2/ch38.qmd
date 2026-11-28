@@ -1,0 +1,211 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# Problems of Supernational Management {#ch-38}
+
+[388]{#v2p388 .pagenum}
+
+[In]{.smallcaps} Chapter 36 we have reached the tentative conclusion that, subject to certain safeguards and compromises for securing a reasonable measure of domestic autonomy, the ideal currency of the immediate future should probably conform to an international standard.
+
+If this be granted, then there are great and obvious advantages in retaining gold as our international standard, provided, as we have previously expressed it, that we can retain the metal as a constitutional monarch, wholly subject to the will of a cabinet of Central Banks who would hold the sovereign power. For by this means we shall—though at some expense, measured by the annual cost of mining monetary gold—give confidence to the timid and perhaps accelerate the adoption of scientific methods by several decades.
+
+The ultimate problem before us is, therefore, the evolution of a means of managing the value of gold itself through the agency of some kind of supernational institution.
+
+In an earlier draft of this chapter, prepared in June 1929, I had written that, if the falling tendency of wholesale Index-Numbers were to be continued much further, the evil would reach the dimensions of a catastrophe. It is horrible, I continued, to contemplate the waste of wealth and retardation of progress[389]{#v2p389 .pagenum} which it is fair to attribute already to the muddle, confusion and division of purpose with which the Central Banks of the world have conducted their common affairs in the years which have passed since the Resolutions of the Genoa Conference of 1922 voiced the reasonable fears and wise counsels of the most prudent opinion in Europe. The international gold standard cannot, surely, last for long, unless the Central Banks develop and practise a measure of the public spirit of which the Bank of England (however mistaken it may have been in some things) has given, under the leadership of Mr. Montagu Norman, a shining example.
+
+Since I wrote these lines the further fall in the price-level which I then feared has taken place. For that reason, perhaps, the public opinion of the world may be getting readier to consider with a friendly eye proposals for radical change, than it was in 1925.
+
+## (i.) The Dual Problem of Supernational Management {.unnumbered}
+
+The management of the long-period trend of the international value of gold and the avoidance of short-period fluctuations on either side of this trend are two distinct problems. At least, they are distinct in the sense that methods which secured its long-period stability would not necessarily avoid the oscillations of the Credit Cycle; though the two are sometimes connected in that a long-period trend, which requires induced changes in the price-level to bring it about, is one of the possible causes of short-period fluctuations, because it can only realise itself by setting up a series of oscillations round the long-period trend.
+
+We must, therefore, distinguish sharply between these two objectives of Supernational Management. If our primary purpose is to make our present economic machine work as efficiently as possible for the [390]{#v2p390 .pagenum}production of wealth, the aim of avoiding investment disequilibria is the more important of the two. This is a reason why it might be expedient to choose for our long-period trend that type of movement which was least likely to require induced changes, and therefore least likely to interfere with the task of maintaining equality between saving and investment. But since some money-contracts are necessarily of longer duration or more resistant to induced changes than others, the question of the long-period trend also raises some problems of its own affecting expediency and equity in the distribution of incomes. With what criteria, therefore, can we furnish our Supernational Authority to guide it in the long run, over and above the daily task, with which we shall also charge it, of maintaining as close a balance as it can between Saving and Investment the world over? We shall best answer this question by gathering together the results of various discussions scattered through this Treatise.
+
+It is much more important that the long-period movements in price-levels should be slow and steady, than that any one of the various plausible claimants to the throne should be chosen rather than another. It is a case, therefore, where, for my own part, I should be ready to bow to the majority and accept that choice which could command the largest body of support. As soon, however, as we have decided that our standard is to be international in character, the number of plausible claimants is, I think, very much reduced.
+
+For, having settled this point, we must, it seems to me, discard all those standards of value which aim at preserving the stability of the money-value of a unit of human effort, *e.g.* at stabilising hourly-earnings rather than efficiency-earnings or earnings per unit of output. It is reasonable that an international standard should relate to the money-value of some international [391]{#v2p391 .pagenum}aggregate or collectivity of objects. But since the efficiency of human effort varies widely in different parts of the world and changes in different degrees in different places between one decade and another, there is no one standard of this type which is capable of an international application. Those who feel strongly in favour of stabilising the Earnings Standard (cf. Vol. i. p. 63) must, therefore, be advocates of a national or local standard, and not of an international standard.
+
+The same argument serves also to dismiss any detailed or accurate version of the Consumption Standard or Purchasing Power of Money as our international standard. For this also will vary from locality to locality; and, again, we have to admit that there is no standard of this type which is capable of an international application.
+
+We are driven back, therefore, on some more rough-and-ready international aggregate of objects. I do not think we can do better than take (say) sixty of the standardised foods and raw materials of world-wide importance, and combine them into a weighted index-number, the aggregate importance of each article being determined by the money-value of the world output of it calculated in the producing countries, and its price by the weighted average of its f.o.b. price in these countries, each year being compared with the next by the chain-method or link relatives.
+
+I am proposing, that is to say, that the long-period trend in the value of gold should be so managed as to conform to a somewhat crude international Tabular Standard. In the Production Index of the Economic and Financial Section of the League of Nations sixty-two commodities are taken into consideration.[^v2p391n1] These, with the addition perhaps of sea-freights, provide a rough indication of the broad [392]{#v2p392 .pagenum}character of the sort of Tabular Standard which I have in mind. The list of commodities is as follows:
+
+|  |  |
+|:--|:--|
+| Wheat. | Wool. |
+| Rye. | Raw silk. |
+| Barley. | Artificial silk. |
+| Oats. | Raw rubber. |
+| Maize. | Mechanical pulp. |
+| Rice. | Chemical pulp. |
+| Potatoes. | Cement. |
+| Beet-sugar. | Coal. |
+| Cane-sugar. | Lignite. |
+| Beef and veal. | Petroleum. |
+| Pork. | Pig-iron and ferro-alloys. |
+| Mutton and lamb. | Steel (ingots and castings). |
+| Coffee. | Copper. |
+| Cocoa. | Lead. |
+| Tea. | Zinc. |
+| Hops. | Tin. |
+| Tobacco. | Aluminium. |
+| Cotton-seed. | Nickel. |
+| Linseed. | Silver. |
+| Rape-seed. | Natural phosphates. |
+| Hemp-seed. | Potash. |
+| Sesame-seed. | Sulphur. |
+| Soya beans. | Natural guano. |
+| Ground-nuts. | Chilian nitrate of soda. |
+| Copra. | Nitrate of lime (Norwegian and ammoniated). |
+| Palm and palm-kernel oil (raw). | Cyanamide of calcium. |
+| Olive oil (raw). | Sulphate of ammonia. |
+| Cotton. | Superphosphates of lime. |
+| Flax. | Basic slag. |
+| Hemp. | Sulphate of copper. |
+| Manila hemp. |  |
+| Jute. |  |
+
+It may be interesting to add that the figures given in the League of Nations' Memorandum indicate that the value of this Tabular Standard in terms of gold fell about 7 per cent between 1926 and 1928.
+
+The Tabular Standard would measure with accuracy neither the Consumption Standard nor the Earnings Standard, *i.e.* neither the Purchasing Power of [393]{#v2p393 .pagenum}Money nor its Labour Power. But apart from its simplicity and its international character, it has, I think, three other features to recommend it.
+
+As we have seen in Book II., the prices of commodities are likely, with the progress of technical discovery, to fall relatively to the price of services, and the wholesale standard is likely to fall relatively to the retail standard, because the latter includes a larger proportion of services of a kind not likely to be much affected by technical improvements. Consequently, stability of the Tabular Standard will mean a tendency of the Consumption Standard to rise, and, besides, the Earnings Standard will rise more than the Consumption Standard; *i.e.* money-incomes will increase and the cost of living will tend upwards, but not as much as money-incomes. I say that this is a recommendation of the Tabular Standard, because such movements are likely on the whole to fit in with the "spontaneous" tendency of earnings, and, if so, will help to avoid the necessity of "induced" changes to counteract the "spontaneous" tendency and the short-period disequilibrium associated with such changes. For human nature is such that the urge towards higher money incomes, left to itself, will tend to be ahead of the equilibrium position.
+
+The second reason for favouring a downward, rather than an upward, tendency of the Purchasing Power of Money and of the Labour Power of Money appeals to me, but not so much, possibly, to those who value more highly than I do the vested interest of the past. I think it desirable that obligations arising out of past borrowing, of which National Debts are the most important, should, as time goes on, gradually command less and less of human effort and of the results of human effort; that progress should loosen the grip of the dead hand; that the dead hand should not be allowed to grasp the fruits of improvements made long after the live body which once directed it [394]{#v2p394 .pagenum}has passed away. Thus the divergence between the Tabular Standard and the other standards will be beneficial in the long run, whilst over short periods it is not likely to be considerable. Even if the movement were fully foreseen and fully allowed for in the rate of interest obtained by lenders, no harm would be done;—it would merely mean that the current yield on long-term securities would include a small element of sinking fund to pay off the capital sum.[^v2p394n1]
+
+The third attraction which I find in the Tabular Standard lies in the way in which the aim of stabilising this standard over long periods fits in with the aim of avoiding investment disequilibria over short periods. For the wholesale index, which the International Tabular Standard would closely resemble, is the most sensitive and responds most quickly to investment disequilibria; so that a managing authority which has its eye on the Tabular Standard as its long-period norm will be the less likely to overlook its parallel short-period responsibilities.
+
+For the task of abolishing the Credit Cycle must be the preponderating responsibility of our Supernational Authority, and—in the present state of knowledge and opinion throughout the world—its most difficult, perhaps its too difficult, problem. This is a task in which it must collaborate with, and aid the individual efforts of, its adherent Central Banks. It can do little or nothing without them; and how much it can do with them will depend on their collective wisdom and public spirit. Some suggestions as to the machinery which might be employed are made in the next section.
+
+[395]{#v2p395 .pagenum}
+
+## (ii.) Methods of Supernational Management {.unnumbered}
+
+Is the system of supernational Currency Management of the future to be born ready-made or gradually evolved? Probably the latter. Nevertheless, sitting down to outline the ideal system, one naturally imagines something complete. I will, therefore, first describe what appears to me to be the minimum degree of management which would be useful, and then proceed to a more complete system. Since there is at the present time an unquestionable downward trend of gold prices, we shall primarily assume in what follows that the immediate object is to economise gold. Nevertheless, the opposite contingency might easily arise at some future time—more probably through a revolutionary discovery in the metallurgy of gold than through an abundance of new gold mines.
+
+1\. *The Minimum.*—A conference of Central Banks, convened in accordance with the long-ago recommendation of the Genoa Conference, might be asked to agree to the following broad principles of common action:
+
+\(1) All countries must agree not to admit gold (or gold certificates) into their active circulations and to retain it solely as reserve-money for Central Banks.
+
+We have already seen (p. 297 above) that gold has been largely withdrawn from the active circulation throughout the world, more than 90 per cent of monetary gold being now held by Governments and Central Banks.[^v2p395n1] In the United States gold coin is still admitted to the active circulation, and gold certificates amount to practically the same thing.[^v2p395n2] In [396]{#v2p396 .pagenum}the new French Currency law there is a dangerous clause permitting the introduction of gold into the active circulation by decree, but it has not yet been acted upon. In other quarters there is in this respect little or nothing to alter.
+
+\(2) All Central Banks must agree to accept some substitute for gold as a part of their own reserve-money, reducing—or at least varying in accordance with circumstances—the quantity of gold which they think it necessary to hold in their own vaults as a backing for a given quantity of the Central Bank-money which they create. Just as Current Money gradually became representative during the nineteenth century, so Reserve Money must gradually become representative during the twentieth.
+
+The use of something other than gold as a part of Central Bank Reserve-money has been beginning to creep in through the employment of Exchange Standards and Exchange Management.[^v2p396n1] We have already discussed in Chapter 33 (pp. 262 *et seq.*) the part which foreign balances are allowed to play in the legal reserves of Central Banks. It is not possible, however, to give an exact statement of the part which they actually play in the total reserves of these Banks, inasmuch as they are not in every case separately stated. For example, the Bank of England does not, if and when it holds foreign bills or balances, state the amount of them, and the "Reserves in foreign exchange" published in the weekly statements of the Reichsbank do not represent the whole amount. The following figures, however—to which there would have been nothing comparable before the war—will illustrate the magnitude of the part now played by "bills and balances abroad."
+
+In June 1929[^v2p396n2] the Central Banks of Europe published holdings of "bills and balances abroad" amounting[397]{#v2p397 .pagenum} to about £400,000,000, of which the major items were the following:
+
+|  | £1,000,000 |
+|:--|--:|
+| Bank of France | 208 |
+| Bank of Italy | 53 |
+| Reichsbank | 18 |
+| Austrian National Bank | 16 |
+| Bank of Greece | 15 |
+| Bank of Belgium | 13 |
+| Bank of Poland | 12 |
+| Swiss National Bank | 11 |
+| Bank of Czechoslovakia | 11 |
+
+It might appear, therefore, that there is already a decided evolutionary trend in the desired direction. But I am afraid, nevertheless, that this appearance is a little deceptive. Partly for the reasons given in Chapter 21 (Vol. i. pp. 350 *et seq.*), the popularity of methods of Gold Exchange management seem to be waning. Partly, also, this may be due to the feeling that the use of these methods is a sign of weakness or is characteristic of countries which do not aspire to be financial centres on their own account. In order, therefore, to set a standard and a fashion it is desirable that *all* Central Banks should be expressly allowed a discretion to hold up to at least a half of their legal reserve-requirements in the shape of balances with other Central Banks or, preferably, with the Bank of International Settlements.
+
+\(3) The legal reserve-requirements of all Central Banks should be subject to variation by an amount not exceeding 20 per cent of the normal upwards or downwards on the recommendation of a Committee of the Central Banks.
+
+Some provision of this kind would be of great importance as providing a means by which the collectivity of Central Banks could increase or decrease, when necessary, the effective supply of gold.
+
+\(4) In all countries the margin between the Central Bank's minimum buying price and its maximum selling[398]{#v2p398 .pagenum} price for gold should be widened to 2 per cent. The usefulness of this provision has been already explained in Chapter 36 above.
+
+None of these provisions, with the exception of the first, which does not depart materially from existing practice, *compels* any Central Bank to alter its behaviour. They would not be forced to keep a part of their reserves in foreign balances; there is no limitation on the excess reserves which they might keep in practice; and there is nothing to prevent them from announcing their readiness for the time being to buy and sell gold at closer prices. The object is, rather, to free Central Banks from a compulsory conformity to rigid rules, the strict observance of which is neither in their own interest nor in the common interest. A joint recommendation of general rules on the above lines, as being something which conforms to the requirements of safety, respectability and public spirit, might serve to allay the timidity or nervousness which a single bank acting in isolation might feel in adopting them, even if it was convinced in its own mind that the direction was a right one.
+
+Such rules would not prevent individual banks from making the situation difficult for their neighbours by absorbing and hoarding more than their reasonable share of the world's supply of gold; I see no way of doing that. But they would set up certain standards the adoption of which would at least render major fluctuations in the purchasing power of gold less probable and diminish the likelihood of an instability of credit. For the first three rules would make possible so great an economy of gold as to remove the risk of a shortage for many years to come; whilst the fourth rule would allow Central Banks sufficient latitude of action—which they have not got at present—to handle their short-period domestic credit situations, when these domestic situations were not of a uniform character the world over.
+
+[399]{#v2p399 .pagenum}2. *The Maximum.*—A satisfactory system of supernational management of the value of gold would need, however, to go much further than this—especially if we are to find any effective remedy against the Credit Cycle. The ideal arrangement would surely be to set up a Supernational Bank to which the Central Banks of the world would stand in much the same relation as their own member banks stand to them. It is a waste of time to draw up an elaborate paper constitution for such a Bank long in advance of its entering the field of practical politics. But an outline constitution may be the best way of indicating the kind of thing that is desirable:
+
+\(1) I see no necessity for the Bank to have any initial capital, but its liabilities should be guaranteed by the adherent Central Banks.
+
+\(2) It should do no business except with Central Banks. Its assets should consist of gold, securities and advances to Central Banks, and its liabilities of deposits by Central Banks. Such deposits we will call Supernational Bank-money (or S.B.M. for short).
+
+\(3) S.B.M. should be purchasable for gold and encashable for gold at fixed prices differing from one another by 2 per cent.
+
+\(4) The amount of the Bank's gold reserve should be determined at its own discretion and should not be compelled to exceed any fixed minimum percentage of its liabilities.
+
+\(5) The national moneys of all Central Banks adhering to the Supernational Bank should be compulsorily purchasable and encashable in terms of S.B.M. on the same terms as gold, *i.e.* at a difference of 2 per cent between the buying and the selling price. Furthermore, it would be very desirable that national moneys should *only* be encashable in terms of S.B.M.; so that S.B.M. would become the international standard of first instance, with gold, into which S.B.M. would be itself encashable, as the ultimate standard.
+
+[400]{#v2p400 .pagenum}(6) S.B.M. would reckon equally with gold for the purposes of the legal reserves of the adherent Central Banks.
+
+\(7) The adherent banks would be expected at the start to set up an account with the Supernational Bank by the deposit of a substantial amount of gold; thereafter their holdings of S.B.M. would be replenished by further deposits of gold, by transfer of S.B.M. from other Central Banks, and by borrowing from the Supernational Bank.
+
+\(8) The Supernational Bank would establish a Bank-rate at which the adherent Central Banks could borrow from it for periods not exceeding three months at a time. The extent to which any adherent Bank would be allowed to avail itself of these discount facilities might be determined by reference to the amount of that Bank's average deposits with the Supernational Bank over (say) the previous three years, and initially by the amount of gold which it had deposited. For example, Banks might be entitled to discount initially up to an amount equal to that of their initial gold deposit, and after three years to the amount of their average deposits over the previous three years. But the maximum permissible proportion should, just like the Bank-rate, be re-fixed from time to time, according to the need of increasing or diminishing the total quantity of S.B.M. in the interests of the stability in its value. Thus the Supernational Bank would control the terms of credit to Central Banks in two directions—that of the Bank-rate and that of the Discount Quota, as we may call it. It would be desirable that the adherent Central Banks should normally be borrowers from the Supernational Bank and not only in emergency.
+
+\(9) The Supernational Bank should also have a discretionary power to conduct open-market operations, by the purchase or sale on its own initiative either of long-term or short-term securities, with the [401]{#v2p401 .pagenum}assent, in the case of a purchase though not necessarily in the case of a sale, of the adherent Central Bank in whose national money the securities in question are payable. There would, however, be nothing to prevent the issue of international loans in terms of S.B.M., and this might tend to become more usual as time went on. Then the Supernational Bank would be free to buy or sell entirely at its own discretion.
+
+\(10) The Constitution of the Bank is a matter of detail which need not be entered upon here. But presumably the management should be independent, and have a high degree of authority and discretion in daily management, subject to the ultimate control of a Board of Supervision consisting of representatives of the adherent Banks.
+
+\(11) The profits of the Bank might be divided into two parts, one of which would be placed to reserve, and the other distributed to the adherent Banks in proportion to their average deposits.
+
+\(12) So far I have said nothing as to the objectives of the Bank's management. I should prefer to leave this a matter of general directions rather than of specific obligation. The principal directions would be two in number. It would be the first duty of the management of the Supernational Bank to maintain, so far as possible, the stability of the value of gold (or S.B.M.) in terms of a Tabular Standard based on the principal articles of international commerce, as proposed above. Its second duty should be the avoidance, so far as possible, of general Profit Inflations and Deflations of an international character. Its methods of attaining these ends would be partly by means of its Bank-rate, its Discount Quota and its open-market policy, but largely by consultation and joint action with and between its adherent Central Banks, who would be expected to discuss their own credit policies at monthly meetings of the Board of the Supernational [402]{#v2p402 .pagenum}Bank and to act, so far as possible, on lines jointly agreed.
+
+It is plain that one can ensure nothing by the terms of a paper constitution. The desirable objectives can only be attained through the exercise of daily wisdom by the monetary authorities of the world. But if something on the lines of the above were to be instituted, the Central Banks of the world would, I think, have an instrument to their hands with which the major objectives could be attained if they chose, and knew how, to use it.
+
+## (iii.) The Bank of International Settlements {.unnumbered}
+
+The Report on German Reparations by the experts assembled in Paris early in 1929, under the chairmanship of Mr. Owen Young, included an Annex outlining the scope and organisation of a proposed "Bank for International Settlements". A Bank along the lines proposed has since been set up, and is in its initial months of operation as these pages go to press.
+
+The primary purpose of this Bank is to facilitate the payment and transfer of Inter-governmental Debts arising out of the war—German Reparations, inter-allied<!-- CHECK p. 402: "inter-/allied" broken at line end; no other occurrence in the book; hyphen kept by analogy with "Inter-governmental" in the same sentence --> Debts, and payments due from European Governments to the Government of the United States. But it is evidently intended—Sir Josiah Stamp, one of its progenitors, has publicly said as much—to be capable of exercising wider functions, and perhaps to fulfil the same rôle as that which I have indicated above in relation to the Supernational Management of Money. It is therefore relevant to examine its structure from this point of view.
+
+The Annex outlining the Bank and the Statutes establishing it are long and complicated.[^v2p402n1] But the salient points can be summarised shortly:
+
+[403]{#v2p403 .pagenum}(1) "The objects of the Bank are to promote the co-operation of Central Banks and to provide additional facilities for international financial operations; and to act as Trustee or Agent in regard to international financial settlements entrusted to it under agreements with the parties concerned."
+
+\(2) "The operations of the Bank shall be in conformity with the monetary policy of the central banks of the countries concerned."
+
+\(3) "The entire administrative control of the bank shall be vested in the Board of Directors", who shall also have power by a two-thirds majority to alter certain of its statutes and the remaining statutes if "sanctioned by a law supplementing the charter of the Bank".[^v2p403n1]
+
+\(4) The Directors shall consist of, or be nominated by, the Governors of the Central Banks of Great Britain, France, Belgium, Italy, Japan, Germany and the United States, which shall have two members each, except that Germany and France shall have an additional representative, and about a third of the Board shall be selected from a panel proposed by the Central Banks of certain other countries.
+
+\(5) The Bank may accept deposits from Central Banks on current account or on deposit account, may make advances to Central Banks, and shall be free to buy and sell gold, foreign exchange, bills and securities. But no financial operation shall be carried out (except the withdrawal of funds to the introduction of which no objection had been raised) if the Central Bank concerned disapproves.
+
+\(6) The Bank is not limited in its transactions to dealing with Central Banks, provided that the Central Bank with whose nationals the transactions are made does not object.
+
+\(7) The Bank may not (*a*) issue notes, (*b*) accept bills, (*c*) make advances to governments (but it may [404]{#v2p404 .pagenum}buy their Treasury Bills and Securities) or open current accounts in their name, (*d*) acquire a predominant interest in any business concern or own real property, not required for its own business, except temporarily.
+
+\(8) "The Bank shall be administered with particular regard to maintaining its liquidity", but it is not required to hold any specified proportion of gold or bills.
+
+\(9) The Bank has a subscribed capital, and the profits are divided in prescribed proportions between its reserves, its shareholders, Central Banks which maintain long-period time-deposits with it, and the German Reparation account.
+
+It is evident that the clauses have been drafted in wide terms, and that they would be consistent with the Bank's evolving into an organ of Supernational Monetary Management on the lines suggested above. But in this case there is a certain difficulty arising out of its constitution. The preponderant representation given to the Reparation Powers is quite out of place in a truly international institution; yet the constitution is such that it might not be easy to alter this later on.
+
+Criticism might also be directed against the powers allowed to the Bank to do general financial business not limited to Central Bank customers. It would be better, I think, that the Bank should be strictly confined, so far as deposits and discounts are concerned, to doing business with Central Banks and should not enter into direct relations with any other parties; just as it is probably better that a Central Bank should be confined, apart from open-market operations, to doing business with its own Member Banks and other Central Banks. If the International Bank enters into the field of general financial business, competitive jealousies will be uselessly provoked.
+
+We may hope, nevertheless, that we have here the [405]{#v2p405 .pagenum}nucleus out of which a Supernational Bank for monetary management may be eventually evolved. At the least, it provides a meeting-place where the governors of the Central Banks of the world can acquire habits of confidential discussion and familiarity with one another's methods and ideas, out of which collaboration and joint action may gradually grow. The future usefulness of the Bank of International Settlements must, however, largely depend—like that of several other immature international institutions—on the support it receives from the United States. So long as the American Administration feels it necessary to clear itself before its domestic public opinion of the slightest suggestion of unselfish action, progress must be slow. But we may expect Americans to grow out of an attitude which is not really due to selfishness—quite the opposite; but to a sort of suspicion towards the older centres of civilisation.
+
+## (iv.) Conclusion {.unnumbered}
+
+In recent years most people have become dissatisfied with the way in which the world manages its monetary affairs. Yet they distrust the remedies which are suggested. We do badly; but we do not know how to do better. I do not think that practical bankers are primarily blameworthy for this. There is a famous passage by Bagehot where, after complaining that the directors of the Bank of England were not acquainted with right principles, he continues: "They could not be expected themselves to discover such principles. The abstract thinking of the world is never to be expected from persons in high places; the administration of first-rate current transactions is a most engrossing business, and those charged with them are usually but little inclined to think on points of theory, even when such thinking most nearly concerns those transactions." Yet when we turn to the [406]{#v2p406 .pagenum}work of economists, whose proper business is "the abstract thinking of the world", it is noticeable how little serious writing on monetary theory there is to be found anywhere, prior to the stirrings of the last few years. The events of recent years have—it is true—stirred up much thinking on these matters, which will yield its fruit in due time. But it is characteristic of economics that valuable and interesting work may be performed and steady progress made for many years, and yet that the results will be almost useless for practical purposes until a certain degree of exactness and perfection has been reached. Half-baked theory is not of much value in practice, though it may be half-way towards final perfection. Thus it would not be true to say that there has been sound instruction available, the conclusions of which practical men have neglected.
+
+Is monetary theory now ready to take the critical leap forward which will bring it into effective contact with the real world? I believe that the atmosphere in which active economists are now working in Great Britain, the United States, Scandinavia, Germany and Austria, is favourable to such a result. And not only in monetary theory. Marshall's *Principles of Economics* was published forty years ago, and most of the thinking in it was done more than fifty years ago. For thirty years after its publication the progress of economic theory was very slight. By 1920 Marshall's theory of economic equilibrium had been absorbed but not materially improved. Unfortunately Marshall, in his anxiety to push economic theory on to the point where it regains contact with the real world, was a little disposed sometimes to camouflage the essentially static character of his equilibrium theory with many wise and penetrating *obiter dicta* on dynamical problems. The distinction between the long period and the short period is a first step towards the theory of a moving system. But now at last we are, I think, [407]{#v2p407 .pagenum}on the eve of a new step forward, which, if it is made successfully, will enormously increase the applicability of theory to practice;—namely, an advance to an understanding of the detailed behaviour of an economic system which is not in static equilibrium. This Treatise, in contrast to most older work on monetary theory, is intended to be a contribution to this new phase of economic science.
+
+But before we can either perfect our theory or apply it with safety to practical issues, there is another kind of knowledge which we need to increase;—namely, exact quantitative information concerning contemporary economic transactions. In this respect—in Great Britain at least—the practical bankers are open to much more blame. All the pioneer work—and in the last five years much of it of the highest quality—has been done in the United States, under the auspices sometimes of the Federal Reserve Board (directed by Dr. Stewart, Dr. Goldenweiser and others) and sometimes of semi-private bodies such as the National Bureau of Economic Research, the Harvard Bureau of Business Research and the Harvard Economic Society. The collection and arrangement of comprehensive statistics is of vast importance "in order to eliminate impressionism", as Dr. Miller of the Federal Reserve Board has expressed it.[^v2p407n1] In Great Britain, on the other hand, our banks—the Bank of England and the Big Five alike—have, until recently, looked on the economic inquirer as though he were the policeman in the pantomime who warns the fellow under arrest that "everything he says will be taken down, altered and used in evidence against him". [408]{#v2p408 .pagenum}Or I would liken them to doctors refusing to collect or supply statistics of birth and of mortality and of the incidence of health and of disease, partly on the ground that to disclose such information would be a breach of confidence towards their patients, and partly lest use might be made of the information to assist their competitors or to reflect on their professional competence. They have not merely maintained a reasonable reserve towards the fluctuating conclusions of an imperfect and undeveloped science; they have—until recently—done little or nothing to facilitate its improvement. Elsewhere, at Geneva, the Economic and Financial Section of the League of Nations and the International Labour Office have made brave efforts, but they have been limited by their dependence on what figures happen to have been collected by authorities other than themselves; whilst in Whitehall the statistical departments of the Board of Trade and the Ministry of Labour have been hampered by inadequate staff and resources.
+
+In the case of monetary science there is a special reason why statistics are of fundamental importance to suggest theories, to test them and to make them convincing. Monetary Theory, when all is said and done, is little more than a vast elaboration of the truth that "it all comes out in the wash". But to show this to us and to make it convincing, we must have a complete inventory. That the amount of money taken by the shops over the counter is equal, in the aggregate, to the amount of money spent by their customers; that the expenditure of the public is equal, in the aggregate, to the amount of their incomes *minus* what they have put on one side;—these simple truths and the like are those, apparently, the bearing and significance of which it is most difficult to comprehend.
+
+[^v2p391n1]: *Memorandum on Production and Trade, 1923 to 1928–29.*
+
+[^v2p394n1]: I believe that it might be a sound principle of finance that all loans at a fixed rate of interest for a term exceeding (say) ten years should be compelled by law to take on the character of terminable annuities for a term not exceeding (say) fifty years, so that nothing would be repayable at the end of the term.
+
+[^v2p395n1]: This includes U.S. Gold Certificates in the total of "held by Governments." If we reckon Gold Certificates in the active circulation as the equivalent—which they are—of gold coins, the above "ninety per cent" becomes "eighty per cent."
+
+[^v2p395n2]: Recently there have been circulating in the United States outside the reserves of the Federal Reserve Banks about \$375,000,000 in gold coin and \$950,000,000 in Gold Certificates, or a total of (say) £265,000,000, which exceeds by more than 50 per cent the gold reserves of the Bank of England.
+
+[^v2p396n1]: Cf. Vol. i. pp. 350 *et seq.*, and Vol. ii. pp. 316 *et seq.*
+
+[^v2p396n2]: The amounts were not materially changed a year later.
+
+[^v2p402n1]: The details are conveniently set forth in Einzig's *The Bank for International Settlements*.
+
+[^v2p403n1]: It is not stated who or what the law-making body is for this purpose.
+
+[^v2p407n1]: "Impressions", he went on to say, giving evidence before the Committee on Stabilisation (U.S. Congress, 1927), p. 700, "inevitably play a very large rôle in human affairs, but in my judgment they play too big a rôle in some of our administrative proceedings in America. And it is desirable for everyone concerned with the business of administration who can set up competent scientific apparatus, to do so, in order to be relieved of guess-work." Impressions, I would add, play a still greater rôle in every other country.

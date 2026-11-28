@@ -197,3 +197,40 @@ things the scan settles.
 - **Misprints in the 1930 text** ("entrepeneurs", "from a a reduction",
   "willhave") are kept as printed. Flag one with CHECK only if the reading
   itself is in doubt.
+
+## Volume II notes
+
+- Page scans are `source/pages/v2/pNNN.png`. `pagezoom.py 2 PAGE TOP BOTTOM`
+  takes printed page numbers and finds the right scan through
+  `source/v2-pagemap.json`. Never use seq numbers.
+- Footnote labels are `[^v2pNNNnK]` and page markers `[N]{#v2pN .pagenum}`.
+- Many yellow blocks are statistical tables, often split into several blocks
+  (one per column or row group). Rebuild each table once, from the scan, as a
+  single pipe table, and delete all of its fragments.
+- **The Index** (`text/vol2/keynes-index.qmd`): check each entry against the
+  scans (pp. 409–424).
+  - Main entries are `- text` and sub-entries are `    - text`. Join turnover
+    lines into their entry.
+  - Keep "*see*" and "*See also*" in italics and "—*continued*" headings as
+    printed.
+  - Check every page number. The links are generated from
+    `[ii. 105](ch28.qmd#v2p105)` patterns; a corrected number needs its link
+    target corrected too (vol1 targets are `../vol1/chNN.qmd#v1pNNN`).
+  - Then run `python3 -I scripts/check.py 2` and render to confirm that
+    nothing broke.
+
+## Decisions made while proofreading Volume II
+
+- **Negative figures in tables** use the true minus sign "−", not a hyphen.
+- **Ditto marks** in tables are ",," as printed (not „).
+- **Flattened spanning headers** join their levels with " — "; indented row
+  labels in tables use `&emsp;`.
+- **Run-in numbered sections** ("1. *England*.—As a result …") stay run-in
+  paragraphs (escaped `1\. *England*.—`). Only numbered sections printed as
+  separate, centred headings (e.g. Ch. 24 "2. *The United States*") are
+  `###` headings.
+- **Labels printed without a full stop**, "(i)" or "(vi)", are kept so.
+- **Redrawn charts** get a bracketed `.ed-note` under them saying they are
+  redrawn and approximate.
+- **Tables that interrupt a paragraph** in the print go after the paragraph,
+  so the paragraph stays whole.

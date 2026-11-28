@@ -37,3 +37,12 @@ h2 { font-variant: small-caps; letter-spacing: 0.02em; }
 
 /* Keynes's footnotes attached to a chapter title */
 .title-note { margin-top: -1.2em; margin-bottom: 0.5em; font-size: 0.9em; }
+
+/* Keynes's Index: main entries flush, sub-entries indented, no bullets */
+.book-index ul { list-style: none; padding-left: 0; margin: 0; }
+.book-index ul ul { padding-left: 1.5em; }
+.book-index li { padding-left: 1.5em; text-indent: -1.5em; margin: 0.1em 0; font-size: 0.92em; }
+@media (min-width: 992px) {
+  .book-index > ul { columns: 2; column-gap: 2.5em; }
+  .book-index > ul > li { break-inside: avoid-column; }
+}

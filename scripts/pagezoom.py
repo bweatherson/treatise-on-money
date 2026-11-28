@@ -30,7 +30,7 @@ def main():
         seq = int(page[1:])
         name = f"s{seq:03d}"
     else:
-        seq = int(page) + S.SEQ_OFFSET
+        seq = S.PAGE_MAP[int(page)] if getattr(S, "PAGE_MAP", None) else int(page) + S.SEQ_OFFSET
         name = f"p{int(page):03d}"
     pdf = glob.glob(os.path.join(ROOT, "source", "pdf", f"v{vol}-*.pdf"))[0]
     pdfpage = seq + 1

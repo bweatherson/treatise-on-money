@@ -4,7 +4,7 @@ project:
 
 book:
   title: "A Treatise on Money"
-  subtitle: "Volume I: The Pure Theory of Money"
+  subtitle: "In Two Volumes"
   author: "John Maynard Keynes"
   date: "1930"
   date-format: "YYYY"
@@ -41,6 +41,30 @@ book:
         - text/vol1/ch19.qmd
         - text/vol1/ch20.qmd
         - text/vol1/ch21.qmd
+    - part: "Book V. Monetary Factors and their Fluctuations"
+      chapters:
+        - text/vol2/ch22.qmd
+        - text/vol2/ch23.qmd
+        - text/vol2/ch24.qmd
+        - text/vol2/ch25.qmd
+        - text/vol2/ch26.qmd
+    - part: "Book VI. The Rate of Investment and its Fluctuations"
+      chapters:
+        - text/vol2/ch27.qmd
+        - text/vol2/ch28.qmd
+        - text/vol2/ch29.qmd
+        - text/vol2/ch30.qmd
+    - part: "Book VII. The Management of Money"
+      chapters:
+        - text/vol2/ch31.qmd
+        - text/vol2/ch32.qmd
+        - text/vol2/ch33.qmd
+        - text/vol2/ch34.qmd
+        - text/vol2/ch35.qmd
+        - text/vol2/ch36.qmd
+        - text/vol2/ch37.qmd
+        - text/vol2/ch38.qmd
+    - text/vol2/keynes-index.qmd
 # END GENERATED CHAPTERS
 
 number-sections: true

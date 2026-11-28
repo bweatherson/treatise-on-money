@@ -1,0 +1,210 @@
+---
+status: proofread  # set to 'in-progress' or 'proofread' once edited by hand;
+              # scripts/build.py only regenerates files whose status is 'ocr'
+---
+
+# The Activity of Business {#ch-26}
+
+[79]{#v2p79 .pagenum}
+
+## (i.) The Influence of Business Activity on the Velocity of the Business-deposits {.unnumbered}
+
+It has long been held that, when business is brisk, cash is turned over quicker. Indeed the velocity may increase in such circumstances *more* than in proportion to the transactions; so that an increase of transactions, instead of being associated with a falling price-level as it would be if "other things remained equal", is in fact regularly associated in the minds of business men with a rising price-level. We have seen in Chapter 24 that there are obvious reasons why this conclusion should be plausible. When business is brisk the whole process of exchange is accelerated, and this acceleration diminishes the average amount of time for which it is necessary or convenient to retain cash between transactions: receipts and disbursements follow hotter on one another's heels. Moreover, when markets are good, satisfactory sales can be foreseen with greater confidence, so that, at least in the belief of the business world, there is less need for provision against the contingencies of frozen stocks or debts which cannot be collected. There is also the further reason that when business is brisk there may be more strain on the resources of traders for the provision of working capital, so that they economise their holdings of cash to the utmost possible extent. The [80]{#v2p80 .pagenum}argument may nevertheless rely too much on the mere fact that in actual experience brisker business is generally accompanied by a rising, not by a falling, price-level. For this fact may be better explained by over-investment causing the second term of the Fundamental Equation to increase, than by influences which directly affect true velocities.
+
+The conclusion, that an expansion in the real volume of transactions tends to be accompanied by an increase in velocity *more* than in proportion, is a view often held. But there is a class of writers who maintain that the variations in the two factors tend to be *equal*—*i.e.* that there is an almost strict proportionality in their movements. Professor Angell has quoted Wieser as an early adherent of this doctrine, and Baron Charles Mourne as a recent advocate of it in France.[^v2p80n1] The exposition on these lines most familiar to contemporary students[^v2p80n2] is, however, that of Mr. Carl Snyder of the New York Federal Reserve Bank.[^v2p80n3]
+
+Mr. Snyder's conclusions are empirical and are based on a computation of the variability of the ratio of American Bank Debits (*i.e.* Bank Clearings) to Demand Deposits in past years, or, in my terminology, of the velocity of the Cash-deposits. He compares this not with the volume of "transactions" but with that of "trade". Since Mr. Snyder's tables represent the fullest investigation yet made of the [81]{#v2p81 .pagenum}variability of the velocity of the Cash-deposits, it will be useful to reproduce them, whether or not we accept the generalisation which he bases on them.
+
+The following table shows the average annual percentage variability from the normal velocity (defined as the ratio of Clearings (or Debits) to Demand Deposits) for 141 cities, including New York City, as compared with the volume of "trade":
+
+| Annual Average. | Velocity of Circulation. (100 = 1919–1925 average.) | Volume of U.S. Trade. |
+|:-:|:-:|:-:|
+| 1919 | 102 | 104 |
+| 1920 | 102 | 101 |
+| 1921 | 94 | 92 |
+| 1922 | 98 | 102 |
+| 1923 | 99 | 108 |
+| 1924 | 99 | 105 |
+| 1925 | 105 | 111 |
+
+Even if we take this table at its face value, there does not seem to be very much in the alleged correlation, except as regards the drop in both of them in the slump of 1921. If, however, we take the velocity of the Cash-deposits for the whole country, instead of 141 cities, the alleged correlation becomes even less impressive, as is shown in the table below, no correlation whatever having been apparent since 1922. If, on the other hand, we take the figures for New York City, also shown below, there is a fair degree of correspondence as regards the *direction* of the movements:
+
+[82]{#v2p82 .pagenum}(100 = 1919–1925 average)
+
+|  | Velocity of Cash-deposits. — For Whole Country. | Velocity of Cash-deposits. — For New York City. | Volume of Trade, U.S. |
+|:--|:-:|:-:|:-:|
+| 1919 | 110 | 98 | 104 |
+| 1920 | 106 | 96 | 101 |
+| 1921 | 94 | 89 | 92 |
+| 1922 | 99 | 98 | 102 |
+| 1923 | 98 | 103 | 108 |
+| 1924 | 97 | 103 | 105 |
+| 1925 | 96 | 114 | 111 |
+
+Thus it might be that if Mr. Snyder had alleged a correspondence between the velocity of the Business-deposits, instead of the velocity of the Cash-deposits, and the volume of Trade, he would have been nearer the truth. On the other hand, this statement also might be too loose; for, as we have seen, the Business-deposits are employed not only for the handling of "trade" but also for financial and Stock Exchange transactions, the real volume of which may sometimes move with that of trade, but may often not.[^v2p82n1] Thus the statistical foundation of the theory is scarcely sufficient to support it.
+
+## (ii.) The Relation between the Bank Clearings and the Volume of Trade {.unnumbered}
+
+Can we obtain out of the Bank Clearings a satisfactory index to the volume of trade or output? It [83]{#v2p83 .pagenum}depends on whether we can isolate transactions relating to the Industrial Circulation from those relating to the Financial Circulation, or at least obtain an approximate index of changes in the former.
+
+Let us write
+
+$$
+B \text{ (the volume of Bank Clearings)} = Q_1 R_1 + Q_2 R_2
+$$
+
+| where $R_1 =$ volume of Wages and current production of goods (finished and unfinished) traded,
+|             $R_2 =$ volume of Bonds, Shares, Real Estate, and other financial obligations changing hands,
+
+each weighted in proportion to its cash-using importance; and $Q_1$ and $Q_2$, the price-levels of each of these, weighted on the same system.
+
+It is then seen that $B$ is only a reliable index to $Q_1 R_1$ in so far as $Q_2 R_2$ is small compared with $Q_1 R_1$, or in so far as it varies in the same way. For the bank clearings of the country as a whole there is no justification for regarding $Q_2 R_2$ as small. But it is sometimes possible to isolate a particular section of the bank clearings for which this assumption is more nearly justified. For example, it used to be a common practice to exclude the London Stock Exchange clearing days from the total clearings in order to obtain a figure which might be a useful indication of the state of British trade; but since there are now no special settling days in the London gilt-edged market, this correction is no longer sufficient. The most serviceable means of partially isolating $Q_1 R_1$ in England at the present time is to take the Country Clearings and the Provincial Clearings (namely, the inter-Bank Clearings in the chief provincial towns), since by this means the bulk of the purely financial transactions are probably excluded, inasmuch as they pass through London.
+
+Nor does $Q_1 R_1$ vary in the same way as $Q_2 R_2$. The price-index of shares, may, it is true, tend to [84]{#v2p84 .pagenum}move in the long run with $Q_1$, the price-index of wages and commodities, and an exceptional activity of the share market will often accompany an exceptional activity of trade. But at times of a rapidly changing price-level the index of gilt-edged securities will tend to move, not in the same, but in the *opposite* direction from $Q_1$. This can be illustrated from the post-war price and banking statistics of England. In the following table $A$ is the price of fixed-interest securities and $B$ is the price of industrial Ordinary Shares, as calculated by the London and Cambridge Economic Service; $C$ is the Consumption Index Number for Great Britain (see Vol. i. p. 62); and $D$ is the Board of Trade Index Number of wholesale prices:
+
+(1913 = 100)
+
+|  | A. | B. | C. | D. |
+|:-:|:-:|:-:|:-:|:-:|
+| 1919 | 73 | 168 | 215 | 258 |
+| 1920 | 64 | 169 | 257 | 308 |
+| 1921 | 66 | 116 | 223 | 198 |
+| 1922 | 79 | 132 | 181 | 159 |
+| 1923 | 82 | 162 | 170 | 159 |
+| 1924 | 81 | 158 | 172 | 165 |
+| 1925 | 80 | 180 | 172 | 159 |
+| 1926 | 79 | 187 | 169 | 148 |
+| 1927 | 79 | 201 | 166 | 141 |
+| 1928 | 81 | 237 | 164 | 139 |
+
+Since, moreover, the activity of financial transactions is far more variable than that of industrial transactions, it seems clear that the *total* volume of bankers' clearings will be almost worthless as an index to the volume of trade transactions arising out of current production and consumption, unless we exclude Stock Exchange transactions. This conclusion is confirmed by the figures of the total clearings. The [85]{#v2p85 .pagenum}total bank clearings ($B$), corrected for price by the Board of Trade Index-Number of wholesale prices ($D$), give the following result:
+
+| Year. | B. | D. | B/D. |
+|:-:|:-:|:-:|:-:|
+| 1913 | 45 | 63 | 71 |
+| 1920 | 110 | 194 | 57 |
+| 1921 | 96 | 125 | 77 |
+| 1922 | 101 | 100 | 101 |
+| 1923 | 100 | 100 | 100 |
+| 1924 | 108 | 104 | 104 |
+| 1925 | 110 | 100 | 110 |
+| 1926 | 109 | 93 | 117 |
+| 1927 | 113 | 89 | 127 |
+| 1928 | 120 | 88 | 136 |
+
+Now if we were to argue from the Fisher equation $MV = PT$ that, since $B = MV$, $B/D$ is an index to the volume of trade, we should arrive at absurd results. For we should find that the so-called "volume of trade" was 50 to 100 per cent greater during the slump of 1921–22 than it had been during the boom of 1919–20; that it was nearly 50 per cent greater in 1925–26 than before the war; that it was 7 per cent greater in the great strike year, 1926, than in 1925; and that it is nearly double to-day what it was before the war. This is a *reductio ad absurdum* of calculations on these lines. Clearly the inclusion of all kinds of financial transactions and the correction of the price-level by reference to the Wholesale Standard have made enough difference to vitiate the results completely.
+
+Let us, however, consider whether, if we confine our calculations to the Country and Provincial Clearings in which Stock Exchange transactions do not play an important part, the result of correcting their money volume by an appropriate index-number of prices will conform with what we know from other sources about the fluctuations in the volume of trade.
+
+[86]{#v2p86 .pagenum}What is the most appropriate index-number for this purpose? I believe that an index made up mainly of wholesale prices for a period three months earlier and of wages for the current period would be serviceable, though something much better could be contrived by the Board of Trade with the whole apparatus of Government statistics behind it. For present purposes, however, we may take the Consumption Index, the method of compilation of which has been explained above (p. 61), and then obtain a "Clearings Index" of the Volume of Production by dividing the Country and Provincial Clearings (compiled as on p. 40 above) by this Consumption Index.
+
+If now we compare the annual average of the Clearings Index, thus arrived at, with Mr. Rowe's Index of Production, compiled for the London and Cambridge Economic Service, which is mainly based on the consumption of raw materials, and with Mr. Rokeling's[^v2p86n1] Index of the Volume of Employment, the result is as shown in the table opposite.
+
+Generally speaking, the agreement between the fluctuations of these entirely independent calculations—they have not a single direct constituent the same—is remarkable. I believe that the most comprehensive Index of Production for Great Britain might be obtained by taking an average of these three indexes, as shown in the last column opposite. For the somewhat slower rate of recent growth in the Clearings Index compared with the other two, more purely industrial, indexes may be a necessary corrective where we are dealing with the economic activities of the country as a whole; whilst the recent tendency of the Raw Material Index to outstrip the Employment Index may reflect an increase of efficiency.
+
+[87]{#v2p87 .pagenum}(1924 = 100)
+
+|  | Clearings Index (Keynes). | Employment Index\* (Rokeling). | Raw Material Index (Rowe). | Composite Production Index (average of the three). |
+|:--|:-:|:-:|:-:|:-:|
+| 1920 | 101.5 | 103 | 104.5 | 103 |
+| 1921 | 78 | 89.5 | 75.5 | 81 |
+| 1922 | 91.5 | 93.5 | 89.5 | 91.5 |
+| 1923 | 97 | 97 | 91 | 95 |
+| 1924 | 100 | 100 | 100 | 100 |
+| 1925 | 101 | 101 | 101 | 101 |
+| 1926 | 95 | 95.5 | 90 | 93.5 |
+| 1927 | 101.5 | 104.5 | 110 | 105 |
+| 1928 | 102.5 | 104.5 | 108.5 | 105 |
+| 1929 | 104 | 106 | 116.2 | 108.7 |
+
+\* These figures have been kindly supplied to me by Mr. Rokeling, and are slightly revised from those published by him in the *Economist*. They represent $A + B - C - D - E$, where $A =$ number of agricultural labourers, $B =$ number of insured workers aged 16–64, $C =$ number of insured workers unemployed, $D =$ number of insured workers absent from sickness, accident, etc., $E =$ number of persons directly involved in trade disputes. They make no allowance for increased efficiency on the one hand, or for short time on the other.
+
+An Index of the Volume of Trade based on the Country and Provincial Clearings corrected for price may indeed be superior in some respects to indexes based on statistics of production and output; since, as Mr. Snyder has pointed out in dealing with similar statistics for the United States,[^v2p87n1] most indexes of production are overweighted with the basic commodities, whereas the volume of cheque transactions offers a more comprehensive picture embracing all those numerous miscellaneous activities which, whilst they are too small individually to be caught in the mesh of the statistician's net, are nevertheless very important in the aggregate. It is a further advantge of such an index that the figures are available [88]{#v2p88 .pagenum}promptly without the necessity for any special calculation.
+
+Mr. Snyder's calculations for the United States confirm the value of the Bank Clearings, outside the chief financial centre, corrected for price (meaning, however, by "price"—as in my own calculations above—not the Wholesale Index but the Consumption Index) as an index of the Volume of Trade. The following table is based on a three months' moving average of the Bank Debits for 140 cities outside New York City[^v2p88n1] corrected for price by Mr. Snyder's "General Price-Level", and on his independently compiled index of the Total Volume of Trade.
+
+|  | Bank Debits outside N.Y.C. corrected for price. | Volume of Trade. |
+|:--|:-:|:-:|
+| 1919 | 105 | 104 |
+| 1920 | 102 | 101 |
+| 1921 | 92 | 92 |
+| 1922 | 101 | 102 |
+| 1923 | 105 | 108 |
+| 1924 | 102 | 105 |
+| 1925 | 110 | 111 |
+
+## (iii.) Statistical Summary {.unnumbered}
+
+The estimates of the preceding chapters are summed up in the following table. Although the reader must not overlook the large element of guess-work, approximation and probable error which this table involves in the present deplorable state of our banking and other statistics, it has, I think, some value [89]{#v2p89 .pagenum}as a general indicator of the variability of the different factors involved.
+
+I have no doubt that in a few years' time such guesses will appear hopelessly amateurish and inaccurate, and will be replaced by scientific estimates. But by indicating what figures it would be interesting to know and by making doubtful attempts at their value, I may stimulate others, who are in a position to get better *data*, to correct me. The compilation of official figures has generally been preceded in England by the rash and imperfect efforts of individuals.
+
+(1924 = 100)
+
+|  | Total Deposits,\* $M$. | Proportion of Cash-deposits to Total Deposits,† $w$. | Cash-deposits, $Mw$. | Velocity, $V$.‡ | Industrial Cash Turnover, $MVw$.§ | Volume of Production, $O$. (Rowe and Rokeling.)[^v2p89n1] |
+|:--|:-:|:-:|:-:|:-:|:-:|:-:|
+| 1920 | 100 | 111 | 111 | 137 | 152 | 104 |
+| 1921 | 108 | 100 | 108 | 93 | 101 | 82 |
+| 1922 | 106 | 100 | 106 | 91 | 96 | 91.5 |
+| 1923 | 100 | 102 | 102 | 94 | 96 | 94 |
+| 1924 | 100 | 100 | 100 | 100 | 100 | 100 |
+| 1925 | 99 | 98 | 97 | 104 | 101 | 101 |
+| 1926 | 100 | 96 | 96 | 97 | 93 | 93 |
+| 1927 | 103 | 96 | 99 | 99 | 98 | 107 |
+| 1928 | 106 | 94.5 | 100 | 98 | 98 | 106.5 |
+| 1929 | 108 | 93 | 100 | 98 | 98 | 111 |
+
+\* As computed on p. 10.
+
+† As computed on p. 10.
+
+‡ As computed on p. 40.
+
+§ This has brought us back again to the index of the Country and Provincial Bank Clearings as computed on p. 40, since we arrived at $V$ by dividing this by $Mw$.
+
+If we assume that the variations in the amount and in the velocity of the cash-deposits applicable to income[90]{#v2p90 .pagenum} transactions and current business, apart from financial transactions, are approximately measured by $Mw$ and $V$ respectively, *i.e.* that the turnover of the Industrial Circulation is measured by the Country and Provincial clearings, then, if there is no Profit Inflation or Deflation, $MVw$ should furnish us with an index to the aggregate cost of current output, and $MVw/O$ should give us an index of the price-level of current output. If, therefore, our statistics could be relied on, the divergence between $MVw/O$ and the actual price-level of output would be a partial indication of the divergence between cost and value, *i.e.*, of the degree of Profit Inflation or Deflation. For with Profit Inflation (or Deflation) present we should expect the actual price-level to be higher (or lower) than the price-level indicated by $MVw/O$. As a first approximation, therefore, for deducing the degree of Profit Inflation (or Deflation) let us set side by side the theoretical price-level given by $MVw/O$, the Consumption Price-Index (Vol. i., p. 61) and the Wholesale Price-Index (Board of Trade Index):
+
+|  | $MVw/O$. | Consumption Price Index. | Wholesale Price Index. | Profit Inflation or Deflation.\* |
+|:--|:-:|:-:|:-:|:-:|
+| 1920 | 146 | 150 | 186 | 127 |
+| 1921 | 123 | 132 | 120 | 98 |
+| 1922 | 105 | 106 | 96 | 91 |
+| 1923 | 102 | 99 | 96 | 94 |
+| 1924 | 100 | 100 | 100 | 100 |
+| 1925 | 100 | 101 | 96 | 96 |
+| 1926 | 100 | 98 | 89 | 89 |
+| 1927 | 91 | 96 | 86 | 94.5 |
+| 1928 | 92 | 95 | 85 | 94.5 |
+| 1929 | 88 | 94 | 82 | 93 |
+
+\* Given by dividing the Wholesale Index by $MVw/O$.
+
+Unfortunately the Consumption Index is not appropriate for the present purpose, because our Index [91]{#v2p91 .pagenum}of Output excludes services,[^v2p91n1] whereas we have expressly weighted the Consumption Price Index so as to include them. On the other hand, the Wholesale Price Index is too much concerned with imported raw materials and too little with finished goods. If, however, failing anything better, we take the latter as our index of the price-level of output exclusive of services, the degree of Profit Inflation (or Deflation) will be very roughly indicated by dividing this index by $MVw/O$, as in the table above. By taking 1924 as our base year, we have, it must be noticed, tacitly assumed that this was a year of equilibrium in which neither Profit Inflation nor Profit Deflation was present in any sensible degree.
+
+The possible sources of error have piled up by now to such an extent that I am scarcely entitled to attach any serious value to the final column of the above table. But at least it does not contradict the conclusions of the fundamental argument of Book III. For the degree of Profit Inflation or Deflation, as here shown, is quite in accordance with our reasonable expectations. The boom of 1920, persisting into the first half of 1921 but balanced by the slump of the latter half of that year, the continuing slump of 1922–23, the acute distresses of 1926, and the long drawn out profit deflation of 1927–29 display themselves appropriately.
+
+[92]{#v2p92 .pagenum}
+
+[^v2p80n1]: *The Theory of International Prices*, p. 327 and p. 279. This volume is a most valuable source for the history of monetary doctrines.
+
+[^v2p80n2]: Professor Angell (*op. cit.* p. 180) quotes Professor Worthing ("Prices and the Quantity of Circulating Medium," *Quarterly Journal of Economics*, 1923) as the first recent American writer on these lines.
+
+[^v2p80n3]: See his articles "New Measures in the Equation of Exchange" (*American Economic Review*, 1924), "A New Index of Business Activity" (*Journal of the American Statistical Association*, 1924), and "A New Index of the General Price Level from 1875" (*Journal of the American Statistical Association*, 1924); and his book *Business Cycles and Business Measurements*, of which chapter vii. summarises these articles. Mr. Snyder seems to claim somewhat less validity for his generalisations in his book than in the articles which preceded it.
+
+[^v2p82n1]: Mr. Snyder points out that the influence of Stock Exchange transactions on the Clearings is not, even in New York, so great as might have been supposed, since 80 per cent or more of the transactions on the New York Stock Exchange is cleared by the Stock Exchange's own clearing corporation (*Review of Economic Statistics*, Feb. 1928, p. 41). Nevertheless, allowing for cheques between brokers and their clients, the influence must be very considerable.
+
+[^v2p86n1]: This index is part of an Index of Production for Great Britain compiled by Mr. Rokeling (*Economist*, Oct. 6, 1928) as follows:
+
+    |  |  |  |  |  |  |
+    |:--|--:|:--|--:|:--|--:|
+    | 1920 | 101 | 1923 | 93 | 1926 | 90 |
+    | 1921 | 75 | 1924 | 100 | 1927 | 105 |
+    | 1922 | 88 | 1925 | 99 |  |  |
+
+[^v2p87n1]: *Business Cycles and Measurements*, p. 79.
+
+[^v2p88n1]: The Harvard Economic Service now exclude, in addition to New York City, the Debits of seven other important cities which are more or less financial, as well as business, centres, for the purposes of their B curve, which is intended to reflect business conditions.
+
+[^v2p89n1]: I have taken the mean of the indexes of Rowe and Rokeling given on p. 87, since to introduce the Clearings Index in this context would be begging the question—though in fact it would not make much difference to the result.
+
+[^v2p91n1]: This also vitiates $MVw/O$ for the above purpose to some extent; but not too much, since the amount of monetary turnover corresponding to the remuneration of services is relatively small.
