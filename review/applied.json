@@ -1,0 +1,30 @@
+{
+ "entries": {
+  "brian-weatherson-old-dashboard:5f3e2e45": {
+   "at": "2026-11-29T15:57:35+00:00",
+   "by": "Claude for Brian",
+   "comment": "'used' was mistakenly put on the previous page; I've added it back",
+   "file": "text/vol1/ch01.qmd",
+   "hash_after": "0b6237a17aa8",
+   "hash_before": "0cc84e4707bc",
+   "how": "clean",
+   "key": "v1p6",
+   "reviewer": "Brian Weatherson (old dashboard)",
+   "status": "applied"
+  },
+  "brian-weatherson-old-dashboard:ea200d72": {
+   "at": "2026-11-29T15:57:35+00:00",
+   "by": "Claude for Brian",
+   "comment": "'used' at the end should be moved to the next page",
+   "file": "text/vol1/ch01.qmd",
+   "hash_after": "46084bede2b8",
+   "hash_before": "17587bdfdf59",
+   "how": "clean",
+   "key": "v1p5",
+   "reviewer": "Brian Weatherson (old dashboard)",
+   "status": "applied"
+  }
+ },
+ "format": "proofreader-applied",
+ "version": 1
+}

@@ -48,51 +48,34 @@ Every chapter file starts with front matter `status: ocr`. **Before editing a
 chapter by hand, change it to `status: in-progress`** (or `proofread` when
 done). `build.py` only overwrites files whose status is still `ocr`.
 
-## Page-by-page review dashboard
+## Page-by-page proofreading
 
-Open <http://localhost:4322/>. It shows each printed page's scan beside the
-text made from it. It only listens on localhost.
+Proofreading is done in the Proofreader app, which now lives in its own
+repository: `~/Documents/proofreader` (github.com/bweatherson/proofreader).
+Its README covers building the app and a whole round of proofreading.
 
-- **Running it:** a macOS LaunchAgent,
-  `~/Library/LaunchAgents/local.treatise-on-money.review.plist`, starts the
-  server at login and restarts it if it stops. Its output goes to
-  `~/Library/Logs/treatise-review.log`. The "review" entry in
-  `.claude/launch.json` opens the running server but doesn't start one.
-  - **Editing chapter files** needs no restart: the server rereads a file
-    when it changes.
-  - **Restart it** after changing `scripts/review_server.py`:
-    `launchctl kickstart -k gui/$(id -u)/local.treatise-on-money.review`.
-  - **Stop it** until the next login:
-    `launchctl bootout gui/$(id -u)/local.treatise-on-money.review`. To
-    remove it for good, do that and then delete the plist file.
-  - **Without the agent,** run `python3 -I scripts/review_server.py` from the
-    project folder and leave the terminal open.
-- **Pages:** 777 of them: Preface v–viii, Vol. I 1–363, Vol. II 3–408 and the
-  Index 409–424, leaving out the Book title pages.
-  - **How pages are cut:** each chapter file is cut at its page markers. A
-    page's footnotes are the definitions referenced on it.
-  - **Split tables:** where a page break falls inside a table, the whole
-    table goes with the page that holds most of it. The other page shows it
-    greyed out. This happens at i.46–47, i.236–237, ii.33–34 and ii.160–161.
-- **On each page,** choose one of two actions:
-  - **Correct, next page** (C).
-  - **Suggest a change** (S): a comment, an edit of the page's Markdown, or
-    both, with a preview.
-- **Other keys:**
-  - ← and → turn pages.
-  - N goes to the next unchecked page.
-  - O shows all pages, coloured by status.
-  - G goes to a page (19, i.19, ii.402 or v).
-  - Click the scan to zoom in on that spot.
-- **Saved to `review/state.json`:**
-  - Each mark, with a fingerprint of the page's text. If the text changes
-    later, the page shows as "changed since checked".
-  - Each suggestion: the comment, plus the page's original and proposed text
-    when it was edited.
-- **The server never edits the chapter files.** Applying suggestions is a
-  separate step: each is checked against the current text before it goes in.
-- **Scans** are extracted from the PDFs when first viewed and cached in
-  `source/pages/review/`, which git ignores.
+- **The shared project folder** is `proofing/A Treatise on Money/` (git
+  ignores it: it holds the scans). Make or refresh it with
+  `python3 -I ~/Documents/proofreader/tools/proofproject.py ~/Documents/proofreader/examples/treatise-on-money.json "proofing/A Treatise on Money"`
+  (add `--text-only` after editing the text). Each proofreader's marks and
+  suggestions are in its `reviews/<name>.json`.
+- **Applying suggestions:** `tools/apply_reviews.py` in that repository, with
+  the same config and folder (`list`, `show`, `apply … --write`). What has
+  been applied or rejected is recorded in `review/applied.json`, which is
+  committed here.
+- **How pages are cut:** each chapter file is cut at its page markers. A
+  page's footnotes are the definitions referenced on it. Where a page break
+  falls inside a table, the whole table goes with the page that holds most
+  of it (i.46–47, i.236–237, ii.33–34 and ii.160–161). The rules are in
+  `docs/formats.md` in the Proofreader repository.
+- **The old browser dashboard** (`scripts/review_server.py` on port 4322,
+  with its marks in `review/state.json`) was retired on 29 Nov 2026. Its 6
+  marks and 2 suggestions were carried over as the review file
+  `brian-weatherson-old-dashboard.json`, and the 2 suggestions (the word
+  "used" at the foot of i.5, which belongs at the top of i.6) were applied.
+  If its LaunchAgent is still installed:
+  `launchctl bootout gui/$(id -u)/local.treatise-on-money.review` and delete
+  `~/Library/LaunchAgents/local.treatise-on-money.review.plist`.
 
 ## Status (28 Nov 2026)
 
@@ -104,7 +87,8 @@ text made from it. It only listens on localhost.
   - **What `status: proofread` means:** this automatic pass, plus protection
     from `build.py`. It does not mean a person has proofread the chapter.
   - **Manual proofreading** is in progress, page by page, with the review
-    dashboard below. Its progress is recorded in `review/state.json`.
+    Proofreader app (see above). Its progress is in the review files in
+    `proofing/A Treatise on Money/reviews/`.
 - **Volume I is automatically proofread.** All 21 chapters and the Preface
   have been checked page by page against the scans, and every chapter is
   marked `status: proofread`.
