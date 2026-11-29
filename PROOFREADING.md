@@ -195,8 +195,12 @@ things the scan settles.
 - **Upright (roman) symbols** that the scan sets differently from italic ones
   in the same formula: use `\mathrm{}` (Ch. 6 "PT = MV", Ch. 8).
 - **Misprints in the 1930 text** ("entrepeneurs", "from a a reduction")
-  are kept as printed. Flag one with CHECK only if the reading
-  itself is in doubt.
+  are kept as printed and marked `[entrepeneurs]{.sic .query corr="entrepreneurs"}`
+  (add `note="..."` if the reading needs a word of explanation). The editor
+  decides whether each is in the plates (drop `.query`) or a fault of the
+  printing or scan (replace the span by the corrected text). Then run
+  `python3 scripts/misprints.py` to rebuild `review/MISPRINTS.md` and the
+  Transcriber's Note.
 - **A hyphen at a line end** may belong to the word or only to the line
   break. Settle it from the same word printed mid-line elsewhere in the
   Treatise, including the Index. Failing that, use Keynes's other books, the

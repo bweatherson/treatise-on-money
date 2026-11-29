@@ -174,17 +174,21 @@ None at present.
 
 ### Judgement calls made without a CHECK
 
-- **Misprints kept as printed:**
+- **Misprints kept as printed:** marked in the text as
+  `[printed]{.sic .query corr="..."}` and listed, with the arithmetic slips,
+  in `review/MISPRINTS.md` and the Transcriber's Note (both written by
+  `scripts/misprints.py`). All are `.query` until the editor decides whether
+  each is in the plates (keep, drop `.query`) or a printing or scan fault
+  (correct silently).
   - "entrepeneurs" (i.124), "from a a reduction" (i.201), "Federal Reserve
     Roard" (ii.15 n.), "given on page above" (ii.39).
+  - Arithmetic: ii.297, the 1929 column adds to 2068 but is printed as 2078;
+    ii.18, the 1924 percentage is printed 51 where the figures give 51.6.
   - Two Index references with no volume marker (Beveridge "72 n.", Gini
-    "181 n."). These are left unlinked.
-- **Arithmetic slips in Keynes's tables kept as printed:**
-  - ii.297: the 1929 column adds to 2068 but is printed as 2078.
-  - ii.18: one figure is printed as 51 where the calculation gives 51.6.
+    "181 n."). These are left unlinked; noted in `review/tn-notes.md`.
 - **Footnote marks (ii.271):** the table swaps two marks, so Spain's mark
-  points to the note about Holland and vice versa. They are kept as printed.
-  Consider an editorial note.
+  points to the note about Holland and vice versa. They are kept as printed,
+  with an item in the Transcriber's Note (`review/tn-notes.md`).
 
 ### Build-script fixes made for Volume II (learned from Volume I)
 

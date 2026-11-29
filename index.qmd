@@ -45,4 +45,4 @@ errors.
 
 Editorial additions are confined to a few bracketed notes. For example, a note
 under the redrawn chart in Chapter 37 says that its curves are traced by hand.
-Keynes's misprints are kept as printed.
+Misprints that are in the plates, and so in every copy, are kept as printed, marked with a dotted underline, and listed in the [Transcriber's Note](text/transcribers-note.qmd); faults of the printing or of the scan are corrected silently.

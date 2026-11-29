@@ -1,0 +1,2 @@
+- ii.271: in the table of legal and excess reserves the footnote marks for Spain and Holland appear to be exchanged, so that Spain's mark leads to the note about Holland, and Holland's to the note about Spain. They are kept as printed.
+- Index: two references, under Beveridge ("and terms of trade, 72 n.") and Gini ("181 n."), have no volume number in the original, and are left unlinked.

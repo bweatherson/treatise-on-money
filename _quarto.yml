@@ -68,6 +68,7 @@ book:
         - text/vol2/ch38.qmd
     - text/vol2/keynes-index.qmd
 # END GENERATED CHAPTERS
+    - text/transcribers-note.qmd
 
 number-sections: true
 number-depth: 1

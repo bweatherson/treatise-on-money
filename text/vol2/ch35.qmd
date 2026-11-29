@@ -106,7 +106,7 @@ The most usual guess as to the rate of the general economic development of the w
 | Czechoslovakia | .. | .. | .. | 6 | 7 | 8 |
 | Norway | 2 | 2 | 8 | 8 | 8 | 7 |
 | Other countries | 61 | 56 | 65 | 103 | 105 | 85 |
-| Total | 1579 | 965 | 1355 | 1929 | 2022 | 2078 |
+| Total | 1579 | 965 | 1355 | 1929 | 2022 | [2078]{.sic .query corr="2068" note="the column adds to 2068"} |
 
 [298]{#v2p298 .pagenum}The percentage distribution of gold between the leading countries at end of each year was as follows:
 

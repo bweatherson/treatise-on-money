@@ -129,7 +129,7 @@ Further, the rate of growth of Time Deposits in the United States since the war 
 | 1918 | 4,382 | 7,153 | 11,535 | 24,518 | 47 |
 | 1920 | 5,058 | 10,256 | 15,314 | 32,361 | 47 |
 | 1922 | 5,818 | 11,761 | 17,579 | 36,336 | 48 |
-| 1924 | 6,693 | 14,496 | 21,189 | 41,064 | 51 |
+| 1924 | 6,693 | 14,496 | 21,189 | 41,064 | [51]{.sic .query corr="52" note="21,189 is 51.6 per cent of 41,064"} |
 | 1926 | 7,525 | 17,171 | 24,696 | 47,472 | 52 |
 
 This table is chiefly interesting, perhaps, for the remarkable stability of social practices in changing circumstances which it shows; and also for the remarkable proximity between the corresponding American and British figures,—for if, to make them more nearly comparable with the above, we were to include in the case of Great Britain the Post Office Savings Bank deposits, the British pre-war and post-war percentages corresponding to the last column above would both be about 54,[^v2p18n1] as compared with 51 and 52 for the United States.
@@ -144,7 +144,7 @@ This table is chiefly interesting, perhaps, for the remarkable stability of soci
 
 [^v2p13n1]: The Royal Commission on Indian Currency (1926) has recommended (§ 161) the American arrangement for the proposed new Central Bank for India. Indian Banks are to keep 10 per cent of their demand liabilities and 3 per cent of their time liabilities with the Central Bank. Moreover, this arrangement has been in force in South Africa since 1923.
 
-[^v2p15n1]: These figures are based on the average of the amounts held on the "call" dates (3 to 5 a year); see *Thirteenth Annual Report of the Federal Reserve Roard* (1926), p. 142. The Time Deposits include postal-savings deposits. Very slightly different figures would result from taking "net demand deposits" instead of "demand deposits".
+[^v2p15n1]: These figures are based on the average of the amounts held on the "call" dates (3 to 5 a year); see *Thirteenth Annual Report of the Federal Reserve [Roard]{.sic .query corr="Board"}* (1926), p. 142. The Time Deposits include postal-savings deposits. Very slightly different figures would result from taking "net demand deposits" instead of "demand deposits".
 
 [^v2p17n1]: This is confirmed by Professor Parker Willis, "Great Changes in American Banking" (*The Banker*, May 1927, p. 385), where he attributes the growth of time deposits to excessive competition between the banks, which leads them, not only to offer high rates of interest, but also to encourage customers to shift over into the time category funds which would normally have been held on demand.
 
